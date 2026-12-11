@@ -1,0 +1,187 @@
+{
+  "generated_at": "2026-12-11T05:46:33.131314+00:00",
+  "validation_passed": true,
+  "counts": {
+    "total_modules_and_galleries": 8,
+    "exhibition_galleries": 6,
+    "exhibits_and_artifacts": 95,
+    "facilities": 16,
+    "facilities_navigable_3d": 12,
+    "facilities_info_only": 4,
+    "digital_learning_documents": 32,
+    "navigation_destinations": 30,
+    "unique_sources": 94,
+    "total_validated_records": 181
+  },
+  "checks": {
+    "duplicate_ids": [],
+    "missing_gallery_references": [],
+    "invalid_navigation_destination_ids": [],
+    "missing_english_content": [],
+    "missing_tamil_content": [],
+    "missing_source_references": [],
+    "invalid_image_or_model_references": []
+  },
+  "gallery_exhibit_breakdown": [
+    {
+      "gallery_id": "main-gallery",
+      "gallery_name": "Main Gallery",
+      "category": "exhibition",
+      "exhibit_count": 33,
+      "facility_count": 0,
+      "navigation_destination_id": "dest-main-gallery",
+      "world_bounds": {
+        "min": [
+          -7.6,
+          0.0,
+          -74.8
+        ],
+        "max": [
+          7.6,
+          8.0,
+          -49.6
+        ]
+      }
+    },
+    {
+      "gallery_id": "archaeology-bronze",
+      "gallery_name": "Archaeology & Bronze Gallery",
+      "category": "exhibition",
+      "exhibit_count": 6,
+      "facility_count": 0,
+      "navigation_destination_id": "dest-archaeology-bronze",
+      "world_bounds": {
+        "min": [
+          7.6,
+          -0.1,
+          -74.6
+        ],
+        "max": [
+          34.4,
+          6.51,
+          -49.8
+        ]
+      }
+    },
+    {
+      "gallery_id": "digital-experience",
+      "gallery_name": "Digital Experience Gallery",
+      "category": "exhibition",
+      "exhibit_count": 32,
+      "facility_count": 0,
+      "navigation_destination_id": "dest-digital-experience",
+      "world_bounds": {
+        "min": [
+          -24.6,
+          0.0,
+          -74.7
+        ],
+        "max": [
+          -7.6,
+          6.1,
+          -49.7
+        ]
+      }
+    },
+    {
+      "gallery_id": "natural-history",
+      "gallery_name": "Natural History Gallery",
+      "category": "exhibition",
+      "exhibit_count": 28,
+      "facility_count": 0,
+      "navigation_destination_id": "dest-natural-history",
+      "world_bounds": {
+        "min": [
+          45.2,
+          -0.3,
+          -17.78
+        ],
+        "max": [
+          60.76,
+          9.65,
+          7.78
+        ]
+      }
+    },
+    {
+      "gallery_id": "national-art-gallery",
+      "gallery_name": "National Art Gallery",
+      "category": "exhibition",
+      "exhibit_count": 24,
+      "facility_count": 0,
+      "navigation_destination_id": "dest-national-art",
+      "world_bounds": {
+        "min": [
+          -57.73,
+          -0.2,
+          -26.68
+        ],
+        "max": [
+          -44.97,
+          5.2,
+          16.68
+        ]
+      }
+    },
+    {
+      "gallery_id": "cultural-heritage",
+      "gallery_name": "Cultural Heritage Gallery",
+      "category": "exhibition",
+      "exhibit_count": 4,
+      "facility_count": 0,
+      "navigation_destination_id": "dest-cultural-heritage",
+      "world_bounds": {
+        "min": [
+          71.0,
+          -0.2,
+          -26.68
+        ],
+        "max": [
+          83.76,
+          5.2,
+          16.68
+        ]
+      }
+    },
+    {
+      "gallery_id": "museum-facilities",
+      "gallery_name": "Museum Facilities",
+      "category": "visitor_service",
+      "exhibit_count": 0,
+      "facility_count": 16,
+      "navigation_destination_id": "dest-visitor-reception",
+      "world_bounds": {
+        "min": [
+          -51.4,
+          -0.1,
+          32.25
+        ],
+        "max": [
+          -4.6,
+          6.5,
+          63.75
+        ]
+      }
+    },
+    {
+      "gallery_id": "museum-exterior",
+      "gallery_name": "Museum Exterior",
+      "category": "exterior",
+      "exhibit_count": 0,
+      "facility_count": 4,
+      "navigation_destination_id": "dest-ticket-west",
+      "world_bounds": {
+        "min": [
+          -210.0,
+          -0.27,
+          -210.0
+        ],
+        "max": [
+          210.0,
+          34.86,
+          210.0
+        ]
+      }
+    }
+  ]
+}

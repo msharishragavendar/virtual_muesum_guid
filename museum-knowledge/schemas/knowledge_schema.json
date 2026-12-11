@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI-Powered Virtual Museum Canonical Knowledge Base Schema",
+  "version": "2.0.0",
+  "sections": {
+    "museum": {
+      "required": ["museum_id", "name", "name_ta", "overview", "overview_ta", "historical_background", "general_visitor_info", "exhibition_gallery_count", "total_module_count", "sections"]
+    },
+    "galleries": {
+      "required": ["gallery_id", "gallery_name", "gallery_name_ta", "description", "description_ta", "gallery_category", "building", "location_description", "world_bounds", "navigation_destination_id", "exhibit_ids", "available_facilities", "source_references"]
+    },
+    "exhibits": {
+      "required": ["exhibit_id", "exhibit_name", "exhibit_name_ta", "gallery_id", "category", "historical_period", "date_or_date_range", "origin", "material", "technique", "description", "description_ta", "historical_significance", "historical_significance_ta", "interesting_facts", "image_reference", "model_reference", "world_coordinates", "navigation_destination_id", "source_references", "licence", "verification_status"]
+    },
+    "facilities": {
+      "required": ["facility_id", "facility_name", "facility_name_ta", "zone_id", "category", "description", "description_ta", "availability_status", "physical_presence", "navigable", "navigation_destination_id", "coordinates", "accessibility_info", "source_references", "verification_status"]
+    },
+    "digital_learning": {
+      "required": ["learning_id", "topic_type", "title", "title_ta", "gallery_id", "period_or_region", "description", "description_ta", "key_points", "related_exhibit_ids", "navigation_destination_id", "source_references", "verification_status"]
+    },
+    "navigation": {
+      "required": ["destination_id", "node_id", "name", "category", "zone", "coordinates", "gallery_id", "available", "keywords"]
+    }
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "schemaVersion": "1.0.0",
+  "totalQuestions": 12,
+  "questions": [
+    {
+      "id": "q01",
+      "topic": "Bronze Sculptures",
+      "tamilTopic": "வெண்கலச் சிற்பங்கள்",
+      "questionEn": "Which casting technique did South Indian Chola guilds use to create hollow or solid one-of-a-kind bronze icons such as Shiva Nataraja?",
+      "questionTa": "நடராஜர் போன்ற தனித்துவமான சோழர் கால வெண்கலச் சிற்பங்களை உருவாக்க தென்னிந்தியச் சிற்பிகள் பயன்படுத்திய முறை எது?",
+      "optionsEn": [
+        "Lost-wax casting (Madhuchishtha Vidhana / cire-perdue)",
+        "Industrial sand-press stamping",
+        "Electroplating over wooden cores",
+        "Porcelain kiln glazing"
+      ],
+      "optionsTa": [
+        "மெழுகு இழப்பு வார்ப்பு முறை (மதுச்சிஷ்ட விதானம்)",
+        "தொழிற்சாலை மணல் அச்சு முறை",
+        "மரத்தின் மீது மின்னாற்பகுப்பு பூச்சு",
+        "பீங்கான் சூளை மெருகூட்டல்"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Chola artisans hand-sculpted each figure in beeswax, encased it in Kaveri river clay, melted out the wax, and poured molten bronze alloy. Breaking the mold made every icon unique.",
+      "explanationTa": "சிற்பிகள் தேன்மெழுகில் உருவம் செய்து காவிரி களிமண்ணால் மூடி, மெழுகை உருக்கி வெளியேற்றி உருக்கிய வெண்கலத்தை ஊற்றினர்; அச்சு உடைக்கப்படுவதால் ஒவ்வொரு சிற்பமும் தனித்துவமானது.",
+      "exhibitRef": {
+        "gallery": "Main Gallery",
+        "exhibitId": "exhibit_E01_obj0"
+      }
+    },
+    {
+      "id": "q02",
+      "topic": "Archaeology",
+      "tamilTopic": "தொல்லியல்",
+      "questionEn": "In our Archaeology & Bronze Gallery, what is the documented origin of the gilded 'Buddha in Bhumisparsha Mudra' sculpture (`arch_buddha_001`)?",
+      "questionTa": "தொல்லியல் மற்றும் வெண்கலக் கூடத்தில் உள்ள பூமிஸ்பர்ச முத்திரை புத்தர் சிற்பத்தின் (`arch_buddha_001`) சான்றளிக்கப்பட்ட தோற்றம் எது?",
+      "optionsEn": [
+        "15th-century Thai bronze (National Museum of Denmark collection)",
+        "1st-century BCE Harappan terracotta workshop",
+        "Chola bronze unearthed in Tiruchirappalli",
+        "20th-century colonial iron casting"
+      ],
+      "optionsTa": [
+        "15-ஆம் நூற்றாண்டு தாய்லாந்து வெண்கலச் சிற்பம் (டென்மார்க் தேசிய அருங்காட்சியகம்)",
+        "கி.மு. 1-ஆம் நூற்றாண்டு ஹரப்பா சுடுமண் கலை",
+        "திருச்சிராப்பள்ளியில் கிடைத்த சோழர் வெண்கலம்",
+        "20-ஆம் நூற்றாண்டு இரும்பு வார்ப்பு"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "As recorded in the verified source record (CC BY-NC-SA 4.0 by Geoffrey Marchal), the sculpture represents a 15th-century Thai bronze and is displayed explicitly as Southeast Asian comparative context, never misattributed as Tamil.",
+      "explanationTa": "மூல ஆவணத்தின்படி இது 15-ஆம் நூற்றாண்டு தாய்லாந்து வெண்கலச் சிற்பமாகும்; இதன் வரலாற்றுத் தோற்றம் சரியான குறிப்புடன் காட்சிப்படுத்தப்பட்டுள்ளது.",
+      "exhibitRef": {
+        "gallery": "Archaeology & Bronze Gallery",
+        "exhibitId": "arch_buddha_001"
+      }
+    },
+    {
+      "id": "q03",
+      "topic": "Natural History",
+      "tamilTopic": "இயற்கை வரலாறு",
+      "questionEn": "How does a rock (such as granite) scientifically differ from a mineral (such as quartz)?",
+      "questionTa": "பாறைக்கும் (உதா: கிரானைட்) கனிமத்திற்கும் (உதா: குவார்ட்ஸ்) இடையிலான அறிவியல் வேறுபாடு என்ன?",
+      "optionsEn": [
+        "A mineral has a fixed chemical composition and crystal structure; a rock is an aggregate of one or more minerals",
+        "A rock is always synthetic while minerals are organic",
+        "Minerals only exist underwater while rocks form in air",
+        "There is no difference; both terms mean identical materials"
+      ],
+      "optionsTa": [
+        "கனிமம் குறிப்பிட்ட வேதியியல் அமைப்பும் படிக வடிவமும் கொண்டது; பாறை என்பது ஒன்று அல்லது பல கனிமங்களின் தொகுப்பாகும்",
+        "பாறை செயற்கையானது, கனிமம் உயிரினங்களால் ஆனது",
+        "கனிமம் கடலுக்குள் மட்டுமே உருவாகும்",
+        "இரண்டிற்கும் எந்த வேறுபாடும் இல்லை"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Quartz is a single crystalline mineral (SiO2), whereas granite is an intrusive igneous rock interlocking crystals of quartz, feldspar, and dark mica.",
+      "explanationTa": "குவார்ட்ஸ் (SiO2) என்பது ஒரு தனிப் படிகக் கனிமம்; ஆனால் கிரானைட் என்பது குவார்ட்ஸ், ஃபெல்ட்ஸ்பார், மைக்கா ஆகிய கனிமங்கள் இணைந்த பாறை ஆகும்.",
+      "exhibitRef": {
+        "gallery": "Natural History Gallery",
+        "exhibitId": "nh_chart_rock_cycle_01"
+      }
+    },
+    {
+      "id": "q04",
+      "topic": "Natural History",
+      "tamilTopic": "இயற்கை வரலாறு",
+      "questionEn": "Which of these Indian species displayed in Zone 3 of the Natural History Gallery is strictly endemic to the Western Ghats rainforest canopy and currently IUCN Endangered?",
+      "questionTa": "இயற்கை வரலாற்றுக் கூடத்தில் காட்சிப்படுத்தப்பட்டுள்ளவற்றில், மேற்குத் தொடர்ச்சி மலை மழைக்காடுகளில் மட்டுமே வாழும் அழியும் நிலையில் உள்ள உயிரினம் எது?",
+      "optionsEn": [
+        "Lion-tailed Macaque (Macaca silenus)",
+        "Indian Peafowl (Pavo cristatus)",
+        "Common Banded Peacock Butterfly",
+        "Devonian Phacops Trilobite"
+      ],
+      "optionsTa": [
+        "சிங்கவால் குரங்கு (Macaca silenus)",
+        "இந்திய மயில் (Pavo cristatus)",
+        "மயில் வண்ணத்துப்பூச்சி",
+        "டெவோனியன் ட்ரைலோபைட்"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Lion-tailed macaques live exclusively in fragmented evergreen canopies of Tamil Nadu, Kerala, and Karnataka's Western Ghats and are classified as Endangered by the IUCN.",
+      "explanationTa": "சிங்கவால் குரங்கு தமிழ்நாடு, கேரளா மற்றும் கர்நாடகாவின் மேற்குத் தொடர்ச்சி மலைப் பசுமைமாறாக் காடுகளில் மட்டுமே வாழும் IUCN 'Endangered' இனமாகும்.",
+      "exhibitRef": {
+        "gallery": "Natural History Gallery",
+        "exhibitId": "nh_wildlife_macaque"
+      }
+    },
+    {
+      "id": "q05",
+      "topic": "Indian Paintings",
+      "tamilTopic": "இந்திய ஓவியங்கள்",
+      "questionEn": "What three hallmarks distinguish traditional Thanjavur (Tanjore) panel painting?",
+      "questionTa": "பாரம்பரிய தஞ்சாவூர் ஓவியத்தின் மூன்று தனித்துவ அடையாளங்கள் யாவை?",
+      "optionsEn": [
+        "Raised limestone chalk-gesso relief, 22-karat gold foil overlay, and wood-panel support",
+        "Spray acrylic on stretched fibreglass",
+        "Charcoal sketches directly on palm leaves with no colour",
+        "Oil glaze on unprimed canvas"
+      ],
+      "optionsTa": [
+        "சுண்ணாம்புப் பசை (*சுக்கான்*) புடைப்பு, 22 காரட் தங்கத் தகடு ஒட்டுதல் மற்றும் மரப்பலகை அடித்தளம்",
+        "கண்ணாடி இழையில் ஸ்ப்ரே பெயிண்ட்",
+        "நிறமற்ற கரித்துண்டுக் கோடுகள் மட்டும்",
+        "எண்ணெய் வண்ணம் மட்டும்"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Flourishing under Thanjavur Nayak and Maratha patronage, artists sculpt decorative gesso (*sukkān*) arches and burnish 22k gold leaf over natural mineral pigments.",
+      "explanationTa": "நாயக்கர்-மராட்டியர் காலத்தில் வளர்ந்த தஞ்சாவூர் ஓவியங்களில் மரப்பலகையில் சுண்ணாம்புப் பசை புடைப்பு செய்து தங்கத் தகடுகள் பதிக்கப்படுகின்றன.",
+      "exhibitRef": {
+        "gallery": "National Art Gallery",
+        "exhibitId": "nag_tanjore_001"
+      }
+    },
+    {
+      "id": "q06",
+      "topic": "Indian Paintings",
+      "tamilTopic": "இந்திய ஓவியங்கள்",
+      "questionEn": "How does imperial Mughal miniature painting under Akbar differ noticeably from earlier schematic wall painting?",
+      "questionTa": "அக்பர் கால முகலாய நுண்ணோவியங்கள் முந்தைய தட்டையான சுவரோவியங்களிலிருந்து எவ்வாறு வேறுபட்டன?",
+      "optionsEn": [
+        "Individualized portraits, subtle shading depth, and atmospheric botanical/architectural realism",
+        "Absence of human figures in all folios",
+        "Strict restriction to black-and-white cave charcoal",
+        "Oil paint applied in thick palette-knife slabs"
+      ],
+      "optionsTa": [
+        "தனிப்பட்ட முகபாவனைகள், முப்பரிமாண ஒளி-நிழல் ஆழம் மற்றும் இயற்கை-கட்டிடக்கலை துல்லியம்",
+        "மனித உருவங்கள் முழுமையாகத் தவிர்க்கப்பட்டது",
+        "கருப்பு-வெள்ளை கோடுகள் மட்டுமே பயன்பாடு",
+        "எண்ணெய் வண்ணப் பூச்சு"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "As seen in Basavana's c. 1589 folio (*A Feast for Babur*, CMA 2013.300), Akbar's workshop synthesized Persian ornament with natural perspective, tailored portraits, and fine brushwork.",
+      "explanationTa": "பசாவனா போன்ற ஓவியர்கள் பாரசீக நுணுக்கத்துடன் இயல்புநிலை முகபாவனைகளையும் காட்சி ஆழத்தையும் நுண்ணோவியங்களில் இணைத்தனர்.",
+      "exhibitRef": {
+        "gallery": "National Art Gallery",
+        "exhibitId": "nag_miniature_mughal_001"
+      }
+    },
+    {
+      "id": "q07",
+      "topic": "Indian Paintings",
+      "tamilTopic": "இந்திய ஓவியங்கள்",
+      "questionEn": "Who founded the Bengal School of Art movement in early 20th-century Kolkata, championing luminous watercolour 'wash' paintings?",
+      "questionTa": "20-ஆம் நூற்றாண்டின் தொடக்கத்தில் வங்காளக் கலைப்பள்ளியை (Bengal School) நிறுவி 'வாஷ்' நீர்வண்ண நுட்பத்தை வளர்த்தவர் யார்?",
+      "optionsEn": [
+        "Abanindranath Tagore (1871–1951)",
+        "Captain Linnaeus Tripe",
+        "Basavana of the Mughal Court",
+        "Harihara I of Vijayanagara"
+      ],
+      "optionsTa": [
+        "அபநீந்திரநாத் தாகூர் (1871–1951)",
+        "கேப்டன் லினேயஸ் ட்ரைப்",
+        "முகலாய ஓவியர் பசாவனா",
+        "விஜயநகர மன்னர் ஹரிஹரர்"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Abanindranath Tagore combined Mughal and Ajanta heritage with Japanese watercolour washes, inspiring Nandalal Bose, Gaganendranath Tagore, and K. Venkatappa.",
+      "explanationTa": "அபநீந்திரநாத் தாகூர் அஜந்தா மற்றும் முகலாய மரபுகளுடன் ஜப்பானிய நீர்வண்ணக் கழுவல் நுட்பத்தை இணைத்து வங்காளக் கலைப்பள்ளியை உருவாக்கினார்.",
+      "exhibitRef": {
+        "gallery": "National Art Gallery",
+        "exhibitId": "nag_artist_abanindranath_001"
+      }
+    },
+    {
+      "id": "q08",
+      "topic": "Cultural Heritage",
+      "tamilTopic": "பண்பாட்டு மரபு",
+      "questionEn": "Which South Indian coastal dynasty carved the granite Shore Temple, Pancha Rathas, and Simha Yazhi sculptures at Mahabalipuram (7th–8th century CE)?",
+      "questionTa": "கி.பி. 7–8-ஆம் நூற்றாண்டுகளில் மாமல்லபுரத்தில் கடற்கரைக் கோயில், பஞ்ச ரதங்கள் மற்றும் சிம்ம யாழி சிற்பங்களைச் செதுக்கிய தென்னிந்திய மரபு எது?",
+      "optionsEn": [
+        "The Pallava Dynasty",
+        "The Mauryan Empire",
+        "The Eastern Ganga Dynasty",
+        "The Mughal Empire"
+      ],
+      "optionsTa": [
+        "பல்லவப் பேரரசு",
+        "மௌரியப் பேரரசு",
+        "கிழக்கு கங்க வம்சம்",
+        "முகலாயப் பேரரசு"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Pallava kings including Narasimhavarman I (Mamalla) and Rajasimha pioneered monolithic granite *rathas*, cave temples, and coastal shrines at Mahabalipuram—represented in the Cultural Heritage Gallery.",
+      "explanationTa": "நரசிம்மவர்ம பல்லவன் (மாமல்லன்) மற்றும் இராஜசிம்ம பல்லவன் காலத்தில் மாமல்லபுரம் கருங்கல் சிற்பக்கலை செழித்தது.",
+      "exhibitRef": {
+        "gallery": "Cultural Heritage Gallery",
+        "exhibitId": "cult_simma_yazhi_001"
+      }
+    },
+    {
+      "id": "q09",
+      "topic": "Cultural Heritage",
+      "tamilTopic": "பண்பாட்டு மரபு",
+      "questionEn": "In traditional Coromandel Kalamkari textile art, what natural tool and dye agent create permanent hand-drawn black outlines on cotton cloth?",
+      "questionTa": "பாரம்பரிய கலம்காரி துணி ஓவியத்தில் பருத்தித் துணியில் நிலையான கருப்புக் கோடுகள் வரையப் பயன்படும் கருவி மற்றும் சாயம் எது?",
+      "optionsEn": [
+        "Sharpened bamboo reed pen (*kalam*) with fermented iron-jaggery ink over myrobalan tannin",
+        "Laser etching before synthetic polyester printing",
+        "Charcoal pencil wiped off with cold water",
+        "Melting wax sprayed with titanium oxide"
+      ],
+      "optionsTa": [
+        "மூங்கில் எழுதுகோல் ('கலம்') மூலம் கடுக்காய்-பால் பதப்படுத்தப்பட்ட துணியில் நொதிக்க வைத்த இரும்பு-வெல்ல மை",
+        "செயற்கை பாலியெஸ்டர் லேசர் அச்சு",
+        "கரித்துண்டுக் கோடுகள்",
+        "மெழுகுத் தெளிப்பு"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Myrobalan tannins react chemically with iron acetate in fermented jaggery water to bind deep black lines fast into cotton cellulose fibers.",
+      "explanationTa": "கடுக்காய் டானினுடன் இரும்பு-வெல்லக் கரைசல் வேதியியல் வினைபுரிந்து துணியில் அழியாத கருப்புக் கோடுகளைப் பதிக்கிறது.",
+      "exhibitRef": {
+        "gallery": "National Art Gallery",
+        "exhibitId": "nag_kalamkari_001"
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "Indian History",
+      "tamilTopic": "இந்திய வரலாறு",
+      "questionEn": "Which two urban Bronze Age settlements mapped in Zone 2 were excavated along the Indus basin with baked-brick streets, covered drains, and cubical stone weights?",
+      "questionTa": "சிந்து சமவெளிப் படுகையில் சுட்ட செங்கல் வீதிகள், மூடிய வடிகால்கள் மற்றும் சீரான எடைக்கற்களுடன் அகழ்வாராயப்பட்ட இரண்டு முக்கிய பண்டைய நகரங்கள் யாவை?",
+      "optionsEn": [
+        "Harappa and Mohenjo-daro",
+        "Hampi and Thanjavur",
+        "Konark and Sanchi",
+        "Ajanta and Ellora"
+      ],
+      "optionsTa": [
+        "ஹரப்பா மற்றும் மொஹஞ்சதாரோ",
+        "ஹம்பி மற்றும் தஞ்சாவூர்",
+        "கொனார்க் மற்றும் சாஞ்சி",
+        "அஜந்தா மற்றும் எல்லோரா"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Dating to c. 3300–1300 BCE (Mature Phase c. 2600–1900 BCE), Harappa and Mohenjo-daro showcase advanced South Asian urban engineering millennia before medieval empires.",
+      "explanationTa": "கி.மு. 3300–1300 காலத்தைச் சேர்ந்த ஹரப்பா மற்றும் மொஹஞ்சதாரோ ஆகியவை இந்தியத் துணைக்கண்டத்தின் பழமையான நகர்ப்புற நாகரிகத் தலங்களாகும்.",
+      "exhibitRef": {
+        "gallery": "Digital Experience Wing",
+        "exhibitId": "tl_indus_valley"
+      }
+    },
+    {
+      "id": "q11",
+      "topic": "Indian History",
+      "tamilTopic": "இந்திய வரலாறு",
+      "questionEn": "Emperor Rajaraja Chola I completed the towering granite Brihadishvara Temple around 1010 CE in which historic Tamil capital?",
+      "questionTa": "இராஜராஜ சோழன் கி.பி. 1010-இல் மாபெரும் கருங்கல் பிரகதீஸ்வரர் ஆலயத்தை எந்த வரலாற்றுத் தலைநகரில் கட்டினார்?",
+      "optionsEn": [
+        "Thanjavur (Tanjore)",
+        "Sanchi",
+        "Pataliputra",
+        "Harappa"
+      ],
+      "optionsTa": [
+        "தஞ்சாவூர்",
+        "சாஞ்சி",
+        "பாடலிபுத்திரம்",
+        "ஹரப்பா"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Thanjavur served as the imperial Chola heartland before flourishing later under the Nayak and Maratha dynasties; Brihadishvara is preserved in Captain Linnaeus Tripe's 1858 plate inside the National Art Gallery.",
+      "explanationTa": "சோழப் பேரரசின் தலைநகரான தஞ்சாவூரில் பிரகதீஸ்வரர் கோயில் கட்டப்பட்டது; இதன் 1858-ஆம் ஆண்டு அரிய புகைப்படம் தேசிய கலைக்கூடத்தில் உள்ளது.",
+      "exhibitRef": {
+        "gallery": "National Art Gallery",
+        "exhibitId": "nag_heritage_temple_001"
+      }
+    },
+    {
+      "id": "q12",
+      "topic": "Archaeology",
+      "tamilTopic": "தொல்லியல்",
+      "questionEn": "Why are sandstone rock-cut cave shrines at Ellora (such as Kailasa Cave 16) remarkable architectural feats?",
+      "questionTa": "எல்லோரா குகை-16-இல் உள்ள கைலாசநாதர் கோயில் கட்டிடக்கலையில் ஏன் வியக்கத்தக்க சாதனையாகக் கருதப்படுகிறது?",
+      "optionsEn": [
+        "It was excavated top-down out of a single living basalt cliff monolith",
+        "It was floated on timber rafts across the Indian Ocean",
+        "It was cast in molten brass in a single furnace",
+        "It was assembled solely from unfired mud bricks"
+      ],
+      "optionsTa": [
+        "ஒரே கருங்கல் (பசால்ட்) மலையிலிருந்து மேலிருந்து கீழாகக் குடைந்து உருவாக்கப்பட்ட ஒற்றைக்கல் கோயில்",
+        "கடலில் மரத்தெப்பத்தில் கொண்டுவரப்பட்டது",
+        "உருக்கிய பித்தளையில் வார்க்கப்பட்டது",
+        "சூளையிடாத களிமண் செங்கற்களால் கட்டப்பட்டது"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Built under Rashtrakuta King Krishna I (8th century CE), sculptors removed roughly 200,000 tons of volcanic basalt from the top cliff downward to leave courtyards, halls, and elephant friezes standing free.",
+      "explanationTa": "ராஷ்டிரகூட மன்னர் முதலாம் கிருஷ்ணன் காலத்தில் சுமார் 2 இலட்சம் டன் பாறையை மேலிருந்து கீழாகக் குடைந்து கோயில் கோபுரம், தூண்கள் மற்றும் முற்றம் செதுக்கப்பட்டது.",
+      "exhibitRef": {
+        "gallery": "Digital Experience Wing",
+        "exhibitId": "site_ellora"
+      }
+    }
+  ]
+}

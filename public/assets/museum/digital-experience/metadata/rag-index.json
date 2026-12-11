@@ -1,0 +1,436 @@
+{
+  "schemaVersion": "1.0.0",
+  "galleryId": "digital-experience",
+  "totalDocuments": 20,
+  "sampleSupportedQuestions": [
+    "What are the important periods in Indian history?",
+    "Where is Mahabalipuram located?",
+    "What is the historical importance of the Chola dynasty?",
+    "Which galleries contain bronze sculptures?",
+    "Show me artifacts related to the Indus Valley Civilization.",
+    "Give me a short tour of the museum.",
+    "Explain the museum's exhibits in Tamil."
+  ],
+  "documents": [
+    {
+      "docId": "tl_indus_valley",
+      "galleryId": "digital-experience",
+      "zone": "Zone 1: Interactive Museum Timeline",
+      "title": "Indus Valley Civilization (c. 3300 – 1300 BCE (Mature Phase c. 2600 – 1900 BCE))",
+      "tamilTitle": "சிந்து சமவெளி நாகரிகம்",
+      "category": "Indian Historical Period",
+      "englishContent": "One of the ancient world's three earliest urban civilizations alongside Egypt and Mesopotamia, spanning the Indus and Ghaggar-Hakra basins with sophisticated sanitation, kiln-fired brickwork, terracotta crafts, and civic organization. Key events: Planned brick-grid cities with covered drainage at Harappa and Mohenjo-daro. Standardized cubical chert weights, steatite unicorn seals, and bead workshops. Lothal tidal dockyard and maritime trade reaching Mesopotamia.",
+      "tamilContent": "எகிப்து மற்றும் மெசபடோமியாவுடன் சமகாலத்தில் செழித்த பண்டைய நகர்ப்புற நாகரிகம். சுட்ட செங்கல் கட்டிடங்கள், குளியல் தொட்டிகள், முத்திரைகள் மற்றும் மட்பாண்டக் கலை இதன் சிறப்பாகும். ஹரப்பா மற்றும் மொஹஞ்சதாரோவில் திட்டமிடப்பட்ட நகர அமைப்பும் மூடிய கழிவுநீர் வடிகால்களும். சீரான எடைக்கற்கள், சிந்து முத்திரைகள் மற்றும் லோத்தல் துறைமுக வணிகம்.",
+      "relatedExhibitIds": [
+        "arch_pottery_001"
+      ],
+      "keywords": [
+        "important periods in indian history",
+        "indus valley civilization",
+        "history timeline",
+        "c. 3300 – 1300 bce (mature phase c. 2600 – 1900 bce)"
+      ],
+      "source": "Archaeological Survey of India (ASI) / Britannica",
+      "sourceUrl": "https://www.britannica.com/topic/Indus-civilization"
+    },
+    {
+      "docId": "tl_vedic_period",
+      "galleryId": "digital-experience",
+      "zone": "Zone 1: Interactive Museum Timeline",
+      "title": "Vedic Period (c. 1500 – 500 BCE)",
+      "tamilTitle": "வேத காலம்",
+      "category": "Indian Historical Period",
+      "englishContent": "Spanning early oral Sanskrit hymns to the late iron-age rise of territorial kingdoms (*mahajanapadas*) and Upanishadic philosophy, alongside contemporary Megalithic Black-and-Red Ware traditions across peninsular South India. Key events: Composition of the four Vedas across Punjab and Indo-Gangetic plains. Transition from pastoral republics (*janapadas*) to iron-age agrarian towns (*mahajanapadas*). Parallel Painted Grey Ware, Northern Black Polished Ware, and South Indian Megalithic iron-age pottery.",
+      "tamilContent": "வாய்மொழி வேத மரபிலிருந்து இரும்புக் காலப் பேரரசுகளும் (மகாஜனபதங்கள்) தத்துவ உபநிடதங்களும் வளர்ந்த காலகட்டம்; இதே காலத்தில் தென்னிந்தியாவில் கருப்பு-சிவப்பு மட்பாண்டப் பண்பாடு நிலவியது. வேத இலக்கியங்களின் தொகுப்பும் ஜனபத அரசுகளின் தோற்றமும். இரும்புக் கால வேளாண் நகரமயமாக்கலும் தென்னிந்தியப் பெருங்கற்கால மட்பாண்டங்களும்.",
+      "relatedExhibitIds": [
+        "wallart_06_east_canvas"
+      ],
+      "keywords": [
+        "important periods in indian history",
+        "vedic period",
+        "history timeline",
+        "c. 1500 – 500 bce"
+      ],
+      "source": "Britannica — Vedic Period",
+      "sourceUrl": "https://www.britannica.com/topic/Vedic-religion"
+    },
+    {
+      "docId": "tl_mauryan_empire",
+      "galleryId": "digital-experience",
+      "zone": "Zone 1: Interactive Museum Timeline",
+      "title": "Mauryan Empire (322 – 185 BCE)",
+      "tamilTitle": "மௌரியப் பேரரசு",
+      "category": "Indian Historical Period",
+      "englishContent": "India's first pan-subcontinental imperial administration, famed for Ashoka's multilingual stone edicts (Prakrit in Brahmi script, Greek, and Aramaic) and mirror-polished Chunar sandstone pillars including India's national emblem at Sarnath. Key events: Chandragupta Maurya unifies northern and central India from Pataliputra (322 BCE). Emperor Ashoka (r. c. 268–232 BCE) inscribes rock & pillar edicts across India championing *Dhamma*. Erection of polished Chunar sandstone capitals (Sarnath Lion Capital) and early Sanchi stupas.",
+      "tamilContent": "இந்தியத் துணைக்கண்டத்தின் பெரும் பகுதியை ஒருங்கிணைத்த முதல் பேரரசு. அசோகரின் தம்மக் கல்வெட்டுகளும் மெருகேற்றப்பட்ட மணற்கல் தூண்களும் இதன் வரலாற்றுச் சான்றுகளாகும். சந்திரகுப்த மௌரியரால் பாடலிபுத்திரத்தைத் தலைமையிடமாகக் கொண்டு பேரரசு நிறுவப்பட்டது. மாமன்னர் அசோகரின் கல்வெட்டுகளும் சாஞ்சி ஸ்தூபி மற்றும் சாரநாத் சிங்கத் தூணும்.",
+      "relatedExhibitIds": [
+        "relief_east_01"
+      ],
+      "keywords": [
+        "important periods in indian history",
+        "mauryan empire",
+        "history timeline",
+        "322 – 185 bce"
+      ],
+      "source": "UNESCO World Heritage — Sanchi & Mauryan Heritage",
+      "sourceUrl": "https://whc.unesco.org/en/list/524"
+    },
+    {
+      "docId": "tl_gupta_period",
+      "galleryId": "digital-experience",
+      "zone": "Zone 1: Interactive Museum Timeline",
+      "title": "Gupta Period (c. 320 – 550 CE)",
+      "tamilTitle": "குப்தர் பொற்காலம்",
+      "category": "Indian Historical Period",
+      "englishContent": "Often noted for milestones in astronomy, Sanskrit literature, and classical iconography, the Gupta era alongside contemporary Vakataka patrons in western Deccan produced serene stone Buddha imagery and luminous Ajanta cave paintings. Key events: Patronage of classical Sanskrit drama (Kalidasa), decimal positional astronomy (Aryabhata). Zenith of Sarnath Buddhist stone sculpture and Ajanta Vakataka-era cave murals. Standardization of temple structural sanctums (*garbhagriha*).",
+      "tamilContent": "கணிதம், வானியல், சமஸ்கிருத இலக்கியம் மற்றும் சிற்ப-ஓவியக் கலைகள் உச்சத்தை எட்டிய காலகட்டம். தக்காணத்தின் அஜந்தா குகை ஓவியங்களும் இக்காலத்தைச் சேர்ந்தவையே. காளிதாசர் இலக்கியம் மற்றும் ஆரியபட்டரின் கணித-வானியல் சாதனைகள். சாரநாத் சிற்பக்கலை மற்றும் அஜந்தா குகை சுவரோவியங்களின் பொற்காலம்.",
+      "relatedExhibitIds": [
+        "nag_heritage_ajanta_001"
+      ],
+      "keywords": [
+        "important periods in indian history",
+        "gupta period",
+        "history timeline",
+        "c. 320 – 550 ce"
+      ],
+      "source": "Britannica — Gupta Dynasty",
+      "sourceUrl": "https://www.britannica.com/topic/Gupta-dynasty"
+    },
+    {
+      "docId": "tl_chola_period",
+      "galleryId": "digital-experience",
+      "zone": "Zone 1: Interactive Museum Timeline",
+      "title": "Chola Period (c. 850 – 1279 CE (Imperial Zenith 985 – 1070 CE))",
+      "tamilTitle": "சோழப் பேரரசு காலம்",
+      "category": "Indian Historical Period",
+      "englishContent": "Centered along the fertile Kaveri delta of Tamil Nadu, the Imperial Cholas forged an oceanic trading power while pioneering towering *dravida* granite temples and the lost-wax Chola bronze sculptural tradition celebrated in Chennai and Thanjavur museums. Key events: Rajaraja Chola I constructs the granite Brihadishvara Temple in Thanjavur (c. 1010 CE). Rajendra Chola I expands maritime expeditions across the Bay of Bengal and Southeast Asia. Masterpieces of lost-wax *panchaloha* bronze casting—including Nataraja and Somaskanda.",
+      "tamilContent": "காவிரிப் படுகையை மையமாகக் கொண்டு ஆட்சி செய்த சோழப் பேரரசு, கடல் கடந்த வணிகம், தஞ்சை பெரிய கோயில் கட்டுமானம் மற்றும் உலகப் புகழ்பெற்ற பஞ்சலோக வெண்கலச் சிற்பக் கலைக்குப் பெயர் பெற்றது. இராஜராஜ சோழனால் கி.பி. 1010-இல் தஞ்சாவூர் பிரகதீஸ்வரர் ஆலயம் கட்டப்பட்டது. உலகப் புகழ்பெற்ற நடராஜர் மற்றும் சோமாஸ்கந்தர் ஐம்பொன் வெண்கலச் சிற்பங்கள்.",
+      "relatedExhibitIds": [
+        "exhibit_E01_obj0"
+      ],
+      "keywords": [
+        "important periods in indian history",
+        "chola period",
+        "history timeline",
+        "c. 850 – 1279 ce (imperial zenith 985 – 1070 ce)"
+      ],
+      "source": "Government Museum Chennai / UNESCO Great Living Chola Temples",
+      "sourceUrl": "https://whc.unesco.org/en/list/250"
+    },
+    {
+      "docId": "tl_vijayanagara_empire",
+      "galleryId": "digital-experience",
+      "zone": "Zone 1: Interactive Museum Timeline",
+      "title": "Vijayanagara Empire (1336 – 1646 CE)",
+      "tamilTitle": "விஜயநகரப் பேரரசு",
+      "category": "Indian Historical Period",
+      "englishContent": "A cosmopolitan South Indian empire with its stone capital at Hampi, connecting inland Deccan granite architecture with Tamil Nayak temple towns—laying the direct groundwork for Thanjavur and Mysore painting styles. Key events: Founded by Harihara I and Bukka Raya I on the Tungabhadra River at Hampi (1336 CE). High zenith under Krishnadevaraya (r. 1509–1529 CE) fostering Telugu, Kannada, Tamil & Sanskrit arts. Monumental pillared *kalyana mandapas* and precursor traditions of Mysore & Thanjavur Nayak painting.",
+      "tamilContent": "ஹம்பியைத் தலைநகராகக் கொண்டு தென்னிந்தியாவைக் காத்த பேரரசு. இதன் நாயக்கர் கிளைகள் தமிழ்நாட்டில் சிற்ப மண்டபங்களையும் தஞ்சை-மைசூர் ஓவிய மரபுகளையும் வளர்த்தன. ஹம்பியைத் தலைநகராகக் கொண்டு ஹரிஹரர் மற்றும் புக்கரால் 1336-இல் நிறுவப்பட்டது. தஞ்சாவூர் மற்றும் மைசூர் ஓவிய மரபுகளுக்கும் பிரம்மாண்ட மண்டபங்களுக்கும் அடித்தளமிட்ட காலம்.",
+      "relatedExhibitIds": [
+        "nag_tanjore_001"
+      ],
+      "keywords": [
+        "important periods in indian history",
+        "vijayanagara empire",
+        "history timeline",
+        "1336 – 1646 ce"
+      ],
+      "source": "UNESCO World Heritage — Group of Monuments at Hampi",
+      "sourceUrl": "https://whc.unesco.org/en/list/241"
+    },
+    {
+      "docId": "tl_mughal_period",
+      "galleryId": "digital-experience",
+      "zone": "Zone 1: Interactive Museum Timeline",
+      "title": "Mughal Period (1526 – 1857 CE)",
+      "tamilTitle": "முகலாயப் பேரரசு காலம்",
+      "category": "Indian Historical Period",
+      "englishContent": "Introducing imperial workshops where Iranian, Rajasthani, and Gujarati painters collaborated, the Mughal era reshaped North Indian miniature painting with botanical realism, expressive portraiture, and luminous architectural monuments. Key events: Babur establishes Mughal rule (1526); Akbar expands imperial ateliers & religious dialogue (1556–1605). Illustrated imperial *kitabkhana* manuscripts (Hamzanama, Baburnama, Akbarnama) merge Persian & Indian art. Indo-Islamic architectural landmarks in Delhi and Agra (Humayun's Tomb, Taj Mahal, Red Fort).",
+      "tamilContent": "பாரசீக மற்றும் இந்திய ஓவிய மரபுகளை இணைத்து நுண்ணோவியக் கலையிலும் இந்தோ-இஸ்லாமியக் கட்டிடக்கலையிலும் புதிய பரிமாணங்களைக் கொண்டுவந்த காலகட்டம். 1526-இல் பாபரால் நிறுவப்பட்டு அக்பர் காலத்தில் கலை-நிர்வாக வளர்ச்சி கண்டது. பாபர்நாமா போன்ற முகலாய நுண்ணோவியக் கலை மற்றும் டெல்லி-ஆக்ரா கட்டிடக்கலை.",
+      "relatedExhibitIds": [
+        "nag_miniature_mughal_001"
+      ],
+      "keywords": [
+        "important periods in indian history",
+        "mughal period",
+        "history timeline",
+        "1526 – 1857 ce"
+      ],
+      "source": "Cleveland Museum of Art / Britannica",
+      "sourceUrl": "https://www.britannica.com/topic/Mughal-dynasty"
+    },
+    {
+      "docId": "tl_colonial_period",
+      "galleryId": "digital-experience",
+      "zone": "Zone 1: Interactive Museum Timeline",
+      "title": "Colonial Period (1757 – 1947 CE)",
+      "tamilTitle": "காலனித்துவ காலகட்டம்",
+      "category": "Indian Historical Period",
+      "englishContent": "Marked by British colonial governance, railway networks, and new public museums—including the 1851 Government Museum, Chennai—this period also sparked artistic self-discovery from Raja Ravi Varma's lithographs to Abanindranath Tagore's Bengal School nationalism. Key events: East India Company expansion (1757) and British Crown rule (1858–1947). Establishment of Government Museum, Chennai (1851) and Madras School of Arts (1850). Indo-Saracenic civic architecture alongside Raja Ravi Varma's oil realism and Bengal School *Swadeshi* art.",
+      "tamilContent": "பிரிட்டிஷ் ஆட்சிக் காலத்தில் சென்னை அரசு அருங்காட்சியகம் (1851) போன்ற பொது நிறுவனங்கள் உருவானதோடு, சுதேசி உணர்வு கொண்ட நவீன இந்திய ஓவிய இயக்கங்களும் தோன்றின. 1851-இல் சென்னை அரசு அருங்காட்சியகம் மற்றும் இந்தோ-சரசனிக் கட்டிடக்கலை நிறுவப்பட்டது. ராஜா ரவி வர்மா எண்ணெய் ஓவியங்களும் வங்காளக் கலைப்பள்ளியின் சுதேசி இயக்கமும்.",
+      "relatedExhibitIds": [
+        "nag_artist_ravi_varma_001"
+      ],
+      "keywords": [
+        "important periods in indian history",
+        "colonial period",
+        "history timeline",
+        "1757 – 1947 ce"
+      ],
+      "source": "Government Museum, Chennai Official Heritage",
+      "sourceUrl": "https://govtmuseumchennai.org"
+    },
+    {
+      "docId": "tl_indian_independence",
+      "galleryId": "digital-experience",
+      "zone": "Zone 1: Interactive Museum Timeline",
+      "title": "Indian Independence (1947 CE (Constitution Enacted 1950 CE))",
+      "tamilTitle": "இந்திய சுதந்திரம்",
+      "category": "Indian Historical Period",
+      "englishContent": "A defining constitutional watershed combining ancient heritage motifs (such as the Sarnath Lion Capital emblem and Nandalal Bose's Constitution illuminations covering Mohenjo-daro to Gandhi) with bold post-Independence modern visual identity. Key events: India achieves political independence on 15 August 1947. Nandalal Bose & Santiniketan artists illuminate the original calligraphic Constitution of India (1950). Formation of Bombay Progressive Artists' Group (1947) heralding post-colonial modernism.",
+      "tamilContent": "1947 சுதந்திரத்திற்குப் பின் நமது தொன்மையான பாரம்பரியத்தையும் நவீன சிந்தனையையும் இணைத்து அரசியலமைப்புச் சின்னங்களும் நவீனக் கலை இயக்கங்களும் உருவெடுத்த வரலாற்றுத் திருப்புமுனை. 1947 ஆகஸ்ட் 15-இல் இந்தியா சுதந்திரம் பெற்றது; 1950-இல் அரசியலமைப்பு நடைமுறைக்கு வந்தது. நந்தலால் போஸ் அரசியலமைப்பு நூலுக்கு ஓவியம் தீட்டியதும் முற்போக்குக் கலைஞர்கள் குழு உருவானதும்.",
+      "relatedExhibitIds": [
+        "nag_artist_nandalal_bose_001"
+      ],
+      "keywords": [
+        "important periods in indian history",
+        "indian independence",
+        "history timeline",
+        "1947 ce (constitution enacted 1950 ce)"
+      ],
+      "source": "Britannica — Indian Independence & Constitution",
+      "sourceUrl": "https://www.britannica.com/place/India/History"
+    },
+    {
+      "docId": "tl_modern_india",
+      "galleryId": "digital-experience",
+      "zone": "Zone 1: Interactive Museum Timeline",
+      "title": "Modern India (1947 – Present)",
+      "tamilTitle": "நவீன இந்தியா",
+      "category": "Indian Historical Period",
+      "englishContent": "Contemporary India unites scientific archaeological stewardship, rich living craft traditions (Kalamkari, Madhubani, Tanjore, Kanjeevaram weaving), modern artist collectives, and digital heritage initiatives bringing museum collections to global audiences. Key events: Establishment of National Gallery of Modern Art (New Delhi, 1954) & Cholamandal Artists' Village (Chennai, 1966). UNESCO recognition of Chola temples, Ajanta, Ellora, Hampi, Konark, Mahabalipuram & Sanchi. Digital preservation, high-resolution photogrammetry, and AI/RAG interactive museum education.",
+      "tamilContent": "நவீன இந்தியா பழமையான கைவினை மரபுகளையும் சமகால ஓவிய இயக்கங்களையும் 3D டிஜிட்டல் தொழில்நுட்பம் மற்றும் செயற்கை நுண்ணறிவு மூலம் உலக மக்களுக்குக் கொண்டு சேர்க்கிறது. சென்னை சோழமண்டலம் கலைஞர்கள் கிராமம் (1966) மற்றும் தேசிய நவீனக் கலைக்கூடம் (1954). டிஜிட்டல் ஆவணப்படுத்தல், 3D ஒளிப்பதிவு மற்றும் செயற்கை நுண்ணறிவு அருங்காட்சியக வழிகாட்டுதல்.",
+      "relatedExhibitIds": [
+        "nag_modern_pag_001"
+      ],
+      "keywords": [
+        "important periods in indian history",
+        "modern india",
+        "history timeline",
+        "1947 – present"
+      ],
+      "source": "Ministry of Culture, Government of India",
+      "sourceUrl": "https://www.indiaculture.gov.in/"
+    },
+    {
+      "docId": "site_harappa",
+      "galleryId": "digital-experience",
+      "zone": "Zone 2: Interactive Indian Heritage Map",
+      "title": "Harappa — Punjab, Indus Basin",
+      "tamilTitle": "ஹரப்பா",
+      "category": "Indian Heritage Location",
+      "englishContent": "Harappa (Punjab, Indus Basin, Indus Valley Civilization (c. 3300 – 1300 BCE)): Type-site of the Bronze Age Indus Valley Civilization overlooking an old course of the Ravi River, noted for monumental brick granaries, citadel fortifications, and standardized steatite script seals. Significance: First excavated Harappan site (1921), revealing South Asia's earliest planned Bronze Age urbanism.",
+      "tamilContent": "சிந்து சமவெளி நாகரிகத்தின் முதன்மைத் தளம் (கி.மு. 3300–1300). சுட்ட செங்கல் தானியக் களஞ்சியங்கள், கோட்டைச் சுவர்கள் மற்றும் முத்திரைகளுக்குப் பெயர் பெற்றது.",
+      "relatedExhibitIds": [
+        "arch_pottery_001"
+      ],
+      "keywords": [
+        "where is harappa",
+        "harappa",
+        "punjab, indus basin",
+        "indus valley civilization (c. 3300 – 1300 bce)"
+      ],
+      "source": "UNESCO / ASI / Britannica",
+      "sourceUrl": "https://www.britannica.com/place/Harappa"
+    },
+    {
+      "docId": "site_mohenjo_daro",
+      "galleryId": "digital-experience",
+      "zone": "Zone 2: Interactive Indian Heritage Map",
+      "title": "Mohenjo-daro — Sindh, Indus Basin",
+      "tamilTitle": "மொஹஞ்சதாரோ",
+      "category": "Indian Heritage Location",
+      "englishContent": "Mohenjo-daro (Sindh, Indus Basin, Mature Harappan Phase (c. 2500 – 1900 BCE)): Largest preserved Indus metropolis beside the Indus River, featuring the waterproof bitumen-lined Great Bath, orthogonal brick avenues, domestic wells, and early lost-wax bronze statuettes. Significance: UNESCO World Heritage city exemplifying ancient urban water supply, covered brick drainage, and civic equality.",
+      "tamilContent": "சிந்து நதிக்கரையில் அமைந்த பிரம்மாண்ட பண்டைய நகரம் (கி.மு. 2500–1900). பெருங்குளியல் தொட்டி, நேர்த்தியான வீதிகள் மற்றும் வெண்கலச் சிற்பங்களுக்குப் புகழ்பெற்றது.",
+      "relatedExhibitIds": [
+        "arch_pottery_001"
+      ],
+      "keywords": [
+        "where is mohenjo-daro",
+        "mohenjo-daro",
+        "sindh, indus basin",
+        "mature harappan phase (c. 2500 – 1900 bce)"
+      ],
+      "source": "UNESCO / ASI / Britannica",
+      "sourceUrl": "https://whc.unesco.org/en/list/138"
+    },
+    {
+      "docId": "site_delhi",
+      "galleryId": "digital-experience",
+      "zone": "Zone 2: Interactive Indian Heritage Map",
+      "title": "Delhi Heritage Complex — NCT Delhi, Yamuna Plains",
+      "tamilTitle": "டெல்லி வரலாற்று மரபுத் தலங்கள்",
+      "category": "Indian Heritage Location",
+      "englishContent": "Delhi Heritage Complex (NCT Delhi, Yamuna Plains, Delhi Sultanate (13th c.), Mughal (16th–17th c.) & Modern Capital): Multi-layered imperial capital spanning Qutb Minar (1199–1220), Humayun's Tomb (1570 charbagh forerunner of the Taj Mahal), Shahjahanabad's Red Fort (1648), and Modern India's national institutions. Significance: Illustrates architectural continuity from Sultanate stone craftsmanship and Mughal *charbagh* gardens to independent India.",
+      "tamilContent": "குதுப் மினார் (12–13-ஆம் நூற்றாண்டு), ஹுமாயூன் கல்லறை, முகலாயச் செங்கோட்டை மற்றும் நவீன இந்தியத் தேசிய அருங்காட்சியகங்களைக் கொண்ட வரலாற்றுத் தலைநகரம்.",
+      "relatedExhibitIds": [
+        "nag_miniature_mughal_001"
+      ],
+      "keywords": [
+        "where is delhi heritage complex",
+        "delhi heritage complex",
+        "nct delhi, yamuna plains",
+        "delhi sultanate (13th c.), mughal (16th–17th c.) & modern capital"
+      ],
+      "source": "UNESCO / ASI / Britannica",
+      "sourceUrl": "https://whc.unesco.org/en/list/231"
+    },
+    {
+      "docId": "site_sanchi",
+      "galleryId": "digital-experience",
+      "zone": "Zone 2: Interactive Indian Heritage Map",
+      "title": "Sanchi — Madhya Pradesh",
+      "tamilTitle": "சாஞ்சி ஸ்தூபி",
+      "category": "Indian Heritage Location",
+      "englishContent": "Sanchi (Madhya Pradesh, Mauryan to Medieval Period (3rd c. BCE – 12th c. CE)): Founded by Emperor Ashoka in the 3rd century BCE, the Great Stupa at Sanchi preserves four intricately carved sandstone ceremonial gateways (*toranas*) illustrating Buddhist Jataka tales through aniconic symbols. Significance: Oldest surviving monumental Buddhist sanctuary complex in India (UNESCO World Heritage).",
+      "tamilContent": "கி.மு. 3-ஆம் நூற்றாண்டில் மன்னர் அசோகரால் தொடங்கப்பட்ட சாஞ்சி பெருஸ்தூபி, பௌத்த ஜாதகக் கதைகளைச் செதுக்கிய நான்கு தோரண வாயில்களுக்குப் பெயர் பெற்றது.",
+      "relatedExhibitIds": [
+        "relief_east_01"
+      ],
+      "keywords": [
+        "where is sanchi",
+        "sanchi",
+        "madhya pradesh",
+        "mauryan to medieval period (3rd c. bce – 12th c. ce)"
+      ],
+      "source": "UNESCO / ASI / Britannica",
+      "sourceUrl": "https://whc.unesco.org/en/list/524"
+    },
+    {
+      "docId": "site_ajanta",
+      "galleryId": "digital-experience",
+      "zone": "Zone 2: Interactive Indian Heritage Map",
+      "title": "Ajanta Caves — Maharashtra (Waghora Gorge)",
+      "tamilTitle": "அஜந்தா குகைகள்",
+      "category": "Indian Heritage Location",
+      "englishContent": "Ajanta Caves (Maharashtra (Waghora Gorge), Satavahana & Vakataka Periods (2nd c. BCE – 6th c. CE)): Thirty rock-cut Buddhist monastic halls (*viharas*) and prayer halls (*chaityas*) carved into a horseshoe basalt cliff, housing masterpieces of 5th-century tempera mural painting such as Bodhisattva Padmapani. Significance: Fountainhead of classical Indian narrative mural painting (*vartana* shading) and rock-cut Buddhist monastery design.",
+      "tamilContent": "கி.மு. 2-ஆம் நூற்றாண்டு முதல் கி.பி. 6-ஆம் நூற்றாண்டு வரை செதுக்கப்பட்ட 30 பௌத்தக் குகைகளும் புகழ்பெற்ற அஜந்தா சுவரோவியங்களும்.",
+      "relatedExhibitIds": [
+        "nag_heritage_ajanta_001"
+      ],
+      "keywords": [
+        "where is ajanta caves",
+        "ajanta caves",
+        "maharashtra (waghora gorge)",
+        "satavahana & vakataka periods (2nd c. bce – 6th c. ce)"
+      ],
+      "source": "UNESCO / ASI / Britannica",
+      "sourceUrl": "https://whc.unesco.org/en/list/242"
+    },
+    {
+      "docId": "site_ellora",
+      "galleryId": "digital-experience",
+      "zone": "Zone 2: Interactive Indian Heritage Map",
+      "title": "Ellora Caves — Maharashtra (Charanandri Hills)",
+      "tamilTitle": "எல்லோரா குகைகள்",
+      "category": "Indian Heritage Location",
+      "englishContent": "Ellora Caves (Maharashtra (Charanandri Hills), Kalachuri, Chalukya & Rashtrakuta (c. 600 – 1000 CE)): Thirty-four monumental rock-cut caves spanning Buddhism, Hinduism, and Jainism side by side—crowned by the Rashtrakuta Kailasa Temple (Cave 16), the world's largest single-rock top-down monolithic excavation. Significance: Extraordinary testament to multi-faith coexistence and monolithic top-down basalt quarrying engineering.",
+      "tamilContent": "பௌத்தம், சைவ-வைணவம் மற்றும் சமண சமயங்களின் 34 குகைக்கோயில்கள். ஒரே பாறையிலிருந்து மேலிருந்து கீழாகச் செதுக்கப்பட்ட கைலாசநாதர் கோயில் (குகை 16) உலகப் புகழ்பெற்றது.",
+      "relatedExhibitIds": [
+        "arch_nataraja_001"
+      ],
+      "keywords": [
+        "where is ellora caves",
+        "ellora caves",
+        "maharashtra (charanandri hills)",
+        "kalachuri, chalukya & rashtrakuta (c. 600 – 1000 ce)"
+      ],
+      "source": "UNESCO / ASI / Britannica",
+      "sourceUrl": "https://whc.unesco.org/en/list/243"
+    },
+    {
+      "docId": "site_konark",
+      "galleryId": "digital-experience",
+      "zone": "Zone 2: Interactive Indian Heritage Map",
+      "title": "Konark Sun Temple — Odisha Coast",
+      "tamilTitle": "கொனார்க் சூரியனார் கோயில்",
+      "category": "Indian Heritage Location",
+      "englishContent": "Konark Sun Temple (Odisha Coast, Eastern Ganga Dynasty (13th Century CE, King Narasimhadeva I)): Designed as a colossal stone chariot of Surya pulled by seven spirited horses across twenty-four intricately carved sundial wheels along the Bay of Bengal coast. Significance: Masterpiece of Kalinga sandstone architecture and astronomical sundial ornamentation (UNESCO World Heritage).",
+      "tamilContent": "கி.பி. 13-ஆம் நூற்றாண்டில் கிழக்கு கங்க மன்னர் நரசிம்மதேவனால் கட்டப்பட்ட சூரிய தேர் வடிவக் கற்கோயில். 24 சிற்பச் சக்கரங்கள் இதன் சிறப்பாகும்.",
+      "relatedExhibitIds": [
+        "nag_pattachitra_001"
+      ],
+      "keywords": [
+        "where is konark sun temple",
+        "konark sun temple",
+        "odisha coast",
+        "eastern ganga dynasty (13th century ce, king narasimhadeva i)"
+      ],
+      "source": "UNESCO / ASI / Britannica",
+      "sourceUrl": "https://whc.unesco.org/en/list/246"
+    },
+    {
+      "docId": "site_hampi",
+      "galleryId": "digital-experience",
+      "zone": "Zone 2: Interactive Indian Heritage Map",
+      "title": "Hampi (Vijayanagara) — Karnataka (Tungabhadra Basin)",
+      "tamilTitle": "ஹம்பி (விஜயநகரம்)",
+      "category": "Indian Heritage Location",
+      "englishContent": "Hampi (Vijayanagara) (Karnataka (Tungabhadra Basin), Vijayanagara Empire (14th – 16th Century CE)): Sprawling boulder-strewn capital of the Vijayanagara Empire featuring the Vittala Temple's musical granite pillars and stone chariot, Virupaksha Temple, and royal elephant stables. Significance: Exemplifies grand Dravidian–Deccani synthesis in granite urban planning, hydraulic canals, and court patronage.",
+      "tamilContent": "14–16-ஆம் நூற்றாண்டு விஜயநகரப் பேரரசின் தலைநகரம். விட்டலர் கோயிலின் இசைத் தூண்களும் கற்தேரும் உலகப் புகழ் பெற்றவை.",
+      "relatedExhibitIds": [
+        "nag_mysore_001"
+      ],
+      "keywords": [
+        "where is hampi (vijayanagara)",
+        "hampi (vijayanagara)",
+        "karnataka (tungabhadra basin)",
+        "vijayanagara empire (14th – 16th century ce)"
+      ],
+      "source": "UNESCO / ASI / Britannica",
+      "sourceUrl": "https://whc.unesco.org/en/list/241"
+    },
+    {
+      "docId": "site_mahabalipuram",
+      "galleryId": "digital-experience",
+      "zone": "Zone 2: Interactive Indian Heritage Map",
+      "title": "Mahabalipuram (Mamallapuram) — Coromandel Coast, Tamil Nadu",
+      "tamilTitle": "மாமல்லபுரம் (மகாபலிபுரம்)",
+      "category": "Indian Heritage Location",
+      "englishContent": "Mahabalipuram (Mamallapuram) (Coromandel Coast, Tamil Nadu, Pallava Dynasty (7th – 8th Century CE)): Historic Pallava seaport crowned by the structural granite Shore Temple, monolithic *Pancha Rathas*, carved cave *mandapas*, and the vast *Descent of the Ganges* open-air boulder bas-relief. Significance: Cradle of South Indian Dravidian granite temple architecture (UNESCO World Heritage); directly featured in Cultural Heritage Gallery.",
+      "tamilContent": "கி.பி. 7–8-ஆம் நூற்றாண்டு பல்லவர் துறைமுக நகரம். கடற்கரைக் கோயில், பஞ்ச ரதங்கள், குடைவரை மண்டபங்கள் மற்றும் அருச்சுனன் தபசு சிற்பத் தொகுதிக்குப் புகழ்பெற்றது.",
+      "relatedExhibitIds": [
+        "cult_mahabalipuram_wall_001"
+      ],
+      "keywords": [
+        "where is mahabalipuram (mamallapuram)",
+        "mahabalipuram (mamallapuram)",
+        "coromandel coast, tamil nadu",
+        "pallava dynasty (7th – 8th century ce)"
+      ],
+      "source": "UNESCO / ASI / Britannica",
+      "sourceUrl": "https://whc.unesco.org/en/list/249"
+    },
+    {
+      "docId": "site_thanjavur",
+      "galleryId": "digital-experience",
+      "zone": "Zone 2: Interactive Indian Heritage Map",
+      "title": "Thanjavur (Tanjore) — Kaveri Delta, Tamil Nadu",
+      "tamilTitle": "தஞ்சாவூர்",
+      "category": "Indian Heritage Location",
+      "englishContent": "Thanjavur (Tanjore) (Kaveri Delta, Tamil Nadu, Chola Imperial (10th–13th c.) & Nayak–Maratha (16th–19th c.)): Heartland of Imperial Chola temple architecture (Brihadishvara Temple, c. 1010 CE), world-renowned *panchaloha* bronze casting workshops of Swamimalai, and Maratha-era gold-embossed Tanjore painting. Significance: Living capital of Tamil temple bronze metallurgy, Carnatic music scholarship, and traditional Tanjore panel painting.",
+      "tamilContent": "சோழர் காலப் பிரகதீஸ்வரர் கோயில் (கி.பி. 1010), சுவாமிமலை ஐம்பொன் வெண்கல வார்ப்பு மற்றும் நாயக்கர்-மராட்டியர் காலத் தஞ்சாவூர் ஓவியக்கலையின் தாயகம்.",
+      "relatedExhibitIds": [
+        "nag_heritage_temple_001"
+      ],
+      "keywords": [
+        "where is thanjavur (tanjore)",
+        "thanjavur (tanjore)",
+        "kaveri delta, tamil nadu",
+        "chola imperial (10th–13th c.) & nayak–maratha (16th–19th c.)"
+      ],
+      "source": "UNESCO / ASI / Britannica",
+      "sourceUrl": "https://whc.unesco.org/en/list/250"
+    }
+  ]
+}

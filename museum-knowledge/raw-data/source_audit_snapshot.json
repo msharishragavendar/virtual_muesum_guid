@@ -1,0 +1,117 @@
+{
+  "extracted_at": "2026-12-11T05:46:33.008078+00:00",
+  "glb_module_bounds": {
+    "mod_museum_exterior": {
+      "min": [
+        -210.0,
+        -0.27,
+        -210.0
+      ],
+      "max": [
+        210.0,
+        34.86,
+        210.0
+      ]
+    },
+    "mod_main_gallery": {
+      "min": [
+        -7.6,
+        0.0,
+        -74.8
+      ],
+      "max": [
+        7.6,
+        8.0,
+        -49.6
+      ]
+    },
+    "mod_archaeology_bronze_gallery": {
+      "min": [
+        7.6,
+        -0.1,
+        -74.6
+      ],
+      "max": [
+        34.4,
+        6.51,
+        -49.8
+      ]
+    },
+    "mod_digital_experience": {
+      "min": [
+        -24.6,
+        0.0,
+        -74.7
+      ],
+      "max": [
+        -7.6,
+        6.1,
+        -49.7
+      ]
+    },
+    "mod_natural_history": {
+      "min": [
+        45.2,
+        -0.3,
+        -17.78
+      ],
+      "max": [
+        60.76,
+        9.65,
+        7.78
+      ]
+    },
+    "mod_national_art_gallery": {
+      "min": [
+        -57.73,
+        -0.2,
+        -26.68
+      ],
+      "max": [
+        -44.97,
+        5.2,
+        16.68
+      ]
+    },
+    "mod_cultural_heritage": {
+      "min": [
+        71.0,
+        -0.2,
+        -26.68
+      ],
+      "max": [
+        83.76,
+        5.2,
+        16.68
+      ]
+    },
+    "mod_museum_facilities": {
+      "min": [
+        -51.4,
+        -0.1,
+        32.25
+      ],
+      "max": [
+        -4.6,
+        6.5,
+        63.75
+      ]
+    }
+  },
+  "nav_destination_count": 30,
+  "raw_counts": {
+    "main_paintings": 10,
+    "main_reliefs": 2,
+    "main_exhibits": 21,
+    "arch_3d": 4,
+    "arch_2d": 2,
+    "cult_3d": 2,
+    "cult_2d": 2,
+    "nh_exhibits": 28,
+    "nag_exhibits": 24,
+    "timeline": 10,
+    "heritage_sites": 10,
+    "quiz_questions": 12,
+    "facilities": 16
+  }
+}

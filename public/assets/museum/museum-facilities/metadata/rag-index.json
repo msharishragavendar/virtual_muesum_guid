@@ -1,0 +1,443 @@
+{
+  "galleryId": "museum-facilities",
+  "documents": [
+    {
+      "id": "fac_reception_hub",
+      "galleryId": "museum-facilities",
+      "zone": "reception",
+      "category": "Visitor Information",
+      "title": "Visitor Reception & Campus Orientation Desk",
+      "titleTa": "பார்வையாளர் வரவேற்பு மற்றும் வளாக வழிகாட்டி மையம்",
+      "physicalPresence": "verified_in_glb",
+      "navigable": true,
+      "navDestinationId": "dest-visitor-reception",
+      "coordinates": [
+        -29.0,
+        0.0,
+        42.0
+      ],
+      "englishContent": "Central orientation desk and large campus orientation map inside the north lobby of the Visitor Facilities Pavilion. Visitors can review connected campus galleries, inspect accessibility notes, launch indoor A* navigation to any wing, or consult the AI Museum Guide. Availability: Physically modeled in mod_museum_facilities (mapboard, counter desk & lobby screen). Direct museum phone/email contacts are omitted until verified. Accessibility: Located on level ground (y = 0.0 m) adjacent to the lobby tactile guidance strip.",
+      "tamilContent": "பார்வையாளர் வசதிக் கூடத்தின் வடக்குப் பகுதியில் அமைந்துள்ள முக்கிய வழிகாட்டி மையம். இதன் மூலம் அனைத்து காட்சியகங்களின் அமைவிடத்தையும், உள் வழிசெலுத்தல் (A* Navigation) பாதைகளையும், AI அருங்காட்சியக வழிகாட்டியையும் எளிதாக அணுகலாம். 3D மாதிரியில் நேரடியாக உள்ளது (mapboard & reception counter). சரிபார்க்கப்பட்ட பிறகே அதிகாரப்பூர்வ தொடர்பு எண்கள் சேர்க்கப்படும். தரைத்தளத்தில் (y = 0.0 மீ) தொடு உணர்வு நடைபாதைக்கு அருகில் அமைந்துள்ளது.",
+      "timeSensitiveNotice": null,
+      "sourceUrl": "https://govtmuseumchennai.org/",
+      "keywords": [
+        "reception",
+        "help desk",
+        "visitor center",
+        "orientation",
+        "map",
+        "directory",
+        "ai guide"
+      ]
+    },
+    {
+      "id": "fac_gallery_directory",
+      "galleryId": "museum-facilities",
+      "zone": "reception",
+      "category": "Visitor Information",
+      "title": "Gallery Wayfinding & Pavilion Directory Board",
+      "titleTa": "காட்சியக வழிகாட்டி மற்றும் வசதிகள் பட்டியல் பலகை",
+      "physicalPresence": "verified_in_glb",
+      "navigable": true,
+      "navDestinationId": "dest-visitor-reception",
+      "coordinates": [
+        -22.2,
+        0.0,
+        42.0
+      ],
+      "englishContent": "Wall-mounted directional panel pointing toward the West Bookshop wing, East Cafe and washroom corridor, and the North and South courtyard exits. Provides instant Indoor Navigation links across all six museum exhibition wings. Availability: Physically modeled wall board (dirboard) near north lobby entrance. Accessibility: Level indoor approach across tiled lobby flooring.",
+      "tamilContent": "மேற்குப் புத்தக நிலையம், கிழக்குச் சிற்றுண்டி மற்றும் கழிவறைப் பகுதி, மேலும் வடக்கு/தெற்கு வெளியேறும் வழிகளைச் சுட்டிக்காட்டும் சுவர்ப் பலகை. வடக்கு வாயில் அருகே உள்ள சுவர்ப் பலகையாக (dirboard) 3D மாதிரியில் உள்ளது. தரைத்தள சமதள வழியில் எளிதில் அணுகலாம்.",
+      "timeSensitiveNotice": null,
+      "sourceUrl": "https://govtmuseumchennai.org/",
+      "keywords": [
+        "directory",
+        "galleries",
+        "wayfinding",
+        "directions",
+        "signboard",
+        "map"
+      ]
+    },
+    {
+      "id": "fac_ticket_plaza",
+      "galleryId": "exterior-campus",
+      "zone": "ticketing",
+      "category": "Ticketing",
+      "title": "Ticket Counters & Entry Gate Advisory",
+      "titleTa": "நுழைவுச் சீட்டு மையங்கள் மற்றும் பார்வை தகவல்",
+      "physicalPresence": "verified_in_glb",
+      "navigable": true,
+      "navDestinationId": "dest-ticket-west",
+      "coordinates": [
+        -6.0,
+        0.12,
+        76.2
+      ],
+      "englishContent": "Twin ticket kiosks positioned immediately inside the Main Visitor Gate promenade, serving visitors arriving from the outer gate before entering the central courtyard. Availability: Physically modeled West & East ticket kiosks on the entry plaza. Accessibility: Paved exterior plaza ground level (y = 0.12 m - 0.24 m).",
+      "tamilContent": "பிரதான நுழைவு வாயிலுக்கு உள்ளே, பார்வையாளர் நடைபாதையின் இருபுறமும் அமைந்துள்ள இரட்டை நுழைவுச் சீட்டு மையங்கள். பிரதான வளாக நுழைவுப் பகுதியில் மேற்கு மற்றும் கிழக்கு கவுண்டர்கள் 3D மாதிரியில் உள்ளன. சமதள வெளிப்புற நடைபாதை (y = 0.12 மீ).",
+      "timeSensitiveNotice": "Please check the official Government Museum, Chennai website (https://govtmuseumchennai.org) for current ticket prices, camera fees, holiday closures, and visiting hours.",
+      "sourceUrl": "https://govtmuseumchennai.org/",
+      "keywords": [
+        "ticket",
+        "tickets",
+        "admission",
+        "visiting hours",
+        "timings",
+        "rates",
+        "fees",
+        "holidays",
+        "plaza"
+      ]
+    },
+    {
+      "id": "fac_rates_advisory",
+      "galleryId": "museum-facilities",
+      "zone": "ticketing",
+      "category": "Ticketing",
+      "title": "Admission Guidelines & Visiting Policy Board",
+      "titleTa": "நுழைவு வழிகாட்டுதல்கள் மற்றும் கொள்கைப் பலகை",
+      "physicalPresence": "verified_in_glb",
+      "navigable": true,
+      "navDestinationId": "dest-facilities-rates",
+      "coordinates": [
+        -22.0,
+        0.0,
+        54.0
+      ],
+      "englishContent": "Indoor advisory board presenting visitor entry rules, respectful conduct around sculptures and natural history specimens, and an explicit notice directing visitors to the official museum website for live fee schedules and opening hours. Availability: Physically modeled wall board (rates) in south lobby. Fee figures intentionally omitted so stale prices are never shown. Accessibility: Located on level ground inside the south pavilion lobby.",
+      "tamilContent": "பார்வையாளர் நடத்தை விதிகள், சிலைகள் மற்றும் கண்காட்சிப் பொருட்களைப் பாதுகாக்கும் நெறிமுறைகள் மற்றும் அதிகாரப்பூர்வ கட்டணத் தகவல் அறிவிப்பு. தெற்குப் பகுதியில் rates பலகையாக உள்ளது. தவறான தகவல்களைத் தவிர்க்க கட்டணத் தொகைகள் இதில் சேர்க்கப்படவில்லை. தெற்குப் பகுதி சமதளத்தில் அமைந்துள்ளது.",
+      "timeSensitiveNotice": "Please check the official museum website for current ticket prices and visiting hours.",
+      "sourceUrl": "https://govtmuseumchennai.org/",
+      "keywords": [
+        "rates",
+        "policy",
+        "rules",
+        "guidelines",
+        "hours",
+        "entry procedure",
+        "ticketing"
+      ]
+    },
+    {
+      "id": "fac_restrooms_pavilion",
+      "galleryId": "museum-facilities",
+      "zone": "amenities",
+      "category": "Restrooms",
+      "title": "Restrooms & Central Facilities Corridor",
+      "titleTa": "கழிவறைகள் மற்றும் மத்திய வசதிப் பகுதி",
+      "physicalPresence": "verified_in_glb",
+      "navigable": true,
+      "navDestinationId": "dest-restrooms-facilities",
+      "coordinates": [
+        -29.0,
+        0.0,
+        46.5
+      ],
+      "englishContent": "Central service hub inside the Visitor Facilities Pavilion with directional signs leading toward the East and West washroom wings, indoor rest seating, cafe counter, and museum bookshop. Availability: Central pavilion corridor and directional signage exist in 3D; individual interior toilet stalls are behind closed architectural partitions. Accessibility: Ground-floor corridor (y = 0.0 m); specific accessible-stall interior fixtures are not separately modeled.",
+      "tamilContent": "பார்வையாளர் வசதிக் கூடத்தின் மத்தியப் பகுதியில் உள்ள கழிவறை வழிகாட்டி, ஓய்விடம் மற்றும் துணை வசதி மையம். மத்தியக் கூடம் மற்றும் வழிகாட்டிப் பலகைகள் 3D மாதிரியில் உள்ளன; உள்ளறை கழிவறைப் பகுதிகள் சுவர்களுக்குப் பின்னால் உள்ளன. தரைத்தள நடைபாதை (y = 0.0 மீ); மாற்றுத்திறனாளி சிறப்பு கழிவறை உள்ளமைப்பு தனியாக வடிவமைக்கப்படவில்லை.",
+      "timeSensitiveNotice": null,
+      "sourceUrl": "https://govtmuseumchennai.org/",
+      "keywords": [
+        "restroom",
+        "restrooms",
+        "washroom",
+        "toilet",
+        "wc",
+        "bathroom",
+        "facilities"
+      ]
+    },
+    {
+      "id": "fac_cafe_refreshments",
+      "galleryId": "museum-facilities",
+      "zone": "amenities",
+      "category": "Seating",
+      "title": "Museum Cafe & Refreshment Wing",
+      "titleTa": "அருங்காட்சியக சிற்றுண்டி மற்றும் ஓய்விடம்",
+      "physicalPresence": "verified_in_glb",
+      "navigable": true,
+      "navDestinationId": "dest-museum-cafe",
+      "coordinates": [
+        -12.0,
+        0.0,
+        45.8
+      ],
+      "englishContent": "Indoor refreshment wing on the east side of the Visitor Facilities Pavilion featuring seating tables, a service counter, and the East Wall refreshment information board. Availability: Cafe wing, seating, and menuboard exist in 3D; live menu pricing and daily operating hours are omitted. Accessibility: Level tiled ground floor accessible from Central Lobby via East Doorway.",
+      "tamilContent": "வசதிக் கூடத்தின் கிழக்குப் பகுதியில் இருக்கை மேசைகள் மற்றும் தகவல் பலகையுடன் அமைந்துள்ள சிற்றுண்டி மற்றும் ஓய்வுப் பகுதி. சிற்றுண்டிப் பகுதி மற்றும் இருக்கைகள் 3D மாதிரியில் உள்ளன; உணவுப் பட்டியல் விலைகள் வெளியிடப்படவில்லை. மத்தியக் கூடத்திலிருந்து கிழக்கு வாயில் வழியே சமதளத்தில் அணுகலாம்.",
+      "timeSensitiveNotice": "Please check on-site notices or the official museum website for active refreshment services.",
+      "sourceUrl": "https://govtmuseumchennai.org/",
+      "keywords": [
+        "cafe",
+        "coffee",
+        "refreshments",
+        "seating",
+        "menuboard",
+        "east wing"
+      ]
+    },
+    {
+      "id": "fac_bookshop_wing",
+      "galleryId": "museum-facilities",
+      "zone": "amenities",
+      "category": "Visitor Information",
+      "title": "Museum Bookshop & Publications Counter",
+      "titleTa": "அருங்காட்சியக புத்தக மற்றும் வெளியீடுகள் நிலையம்",
+      "physicalPresence": "verified_in_glb",
+      "navigable": true,
+      "navDestinationId": "dest-museum-bookshop",
+      "coordinates": [
+        -44.5,
+        0.0,
+        46.5
+      ],
+      "englishContent": "West Pavilion publications room stocked with display bookshelves and textile/craft display tables. Availability: Physically modeled West Wing room with bookcases (bk0–bk4) and display counters. Accessibility: Level indoor floor reachable via West Doorway from Central Lobby.",
+      "tamilContent": "வசதிக் கூடத்தின் மேற்குப் பகுதியில் புத்தக அலமாரிகள் மற்றும் கண்காட்சி மேசைகளுடன் அமைந்துள்ள வெளியீடுகள் நிலையம். புத்தக அலமாரிகளுடன் மேற்குப் பகுதியில் 3D மாதிரியாக உள்ளது. மத்தியக் கூடத்திலிருந்து மேற்கு வாயில் வழியாக சமதளத்தில் செல்லலாம்.",
+      "timeSensitiveNotice": null,
+      "sourceUrl": "https://govtmuseumchennai.org/",
+      "keywords": [
+        "bookshop",
+        "books",
+        "publications",
+        "souvenirs",
+        "west wing"
+      ]
+    },
+    {
+      "id": "fac_lounge_seating",
+      "galleryId": "museum-facilities",
+      "zone": "amenities",
+      "category": "Seating",
+      "title": "Indoor Pavilion Rest Lounge & Benches",
+      "titleTa": "உட்புற ஓய்வு இருக்கைகள்",
+      "physicalPresence": "verified_in_glb",
+      "navigable": true,
+      "navDestinationId": "dest-accessible-tactile",
+      "coordinates": [
+        -29.0,
+        0.0,
+        46.5
+      ],
+      "englishContent": "Padded indoor benches and seating groups inside the Visitor Facilities Pavilion providing quiet rest stops between gallery tours. Availability: Physically modeled indoor leather and fabric seating across central pavilion and cafe. Accessibility: Positioned along level ground-floor corridors (y = 0.0 m).",
+      "tamilContent": "காட்சியகப் பார்வைக்கு இடையே ஓய்வெடுக்க வசதிக் கூடத்திற்குள் அமைக்கப்பட்டுள்ள உட்புற இருக்கைகள். வசதிக் கூடத்திற்குள் இருக்கைகள் 3D மாதிரியில் உள்ளன. தரைத்தள சமதளப் பகுதியில் அமைந்துள்ளன.",
+      "timeSensitiveNotice": null,
+      "sourceUrl": "https://govtmuseumchennai.org/",
+      "keywords": [
+        "seating",
+        "lounge",
+        "bench",
+        "rest area",
+        "chairs",
+        "indoor"
+      ]
+    },
+    {
+      "id": "fac_courtyard_benches",
+      "galleryId": "exterior-campus",
+      "zone": "amenities",
+      "category": "Seating",
+      "title": "Courtyard Promenade Seating & Shade Benches",
+      "titleTa": "வளாகத் தோட்ட நடைபாதை இருக்கைகள்",
+      "physicalPresence": "verified_in_glb",
+      "navigable": true,
+      "navDestinationId": "dest-courtyard-seating",
+      "coordinates": [
+        0.0,
+        0.24,
+        62.0
+      ],
+      "englishContent": "Outdoor garden benches lining the central stone promenade along the route connecting the Ticket Plaza, Visitor Facilities Pavilion, and the exhibition buildings. Availability: Physically modeled exterior promenade benches along the central courtyard walk. Accessibility: Open paved courtyard promenade (y = 0.24 m).",
+      "tamilContent": "சீட்டு வளாகம், வசதிக் கூடம் மற்றும் காட்சியகங்களை இணைக்கும் மத்திய நடைபாதையில் உள்ள தோட்ட இருக்கைகள். மத்திய வெளிப்புற நடைபாதையில் இருக்கைகள் 3D மாதிரியில் உள்ளன. சமதள கற்கள் பதிக்கப்பட்ட வெளிப்புற நடைபாதை.",
+      "timeSensitiveNotice": null,
+      "sourceUrl": "https://govtmuseumchennai.org/",
+      "keywords": [
+        "seating",
+        "benches",
+        "courtyard",
+        "garden",
+        "outdoor",
+        "rest"
+      ]
+    },
+    {
+      "id": "fac_drinking_water",
+      "galleryId": "museum-facilities",
+      "zone": "amenities",
+      "category": "Drinking Water",
+      "title": "Drinking Water Stations (Information-Only)",
+      "titleTa": "குடிநீர் வசதி (தகவல் மட்டும் — 3D மாதிரியில் இல்லை)",
+      "physicalPresence": "unavailable_in_model",
+      "navigable": false,
+      "navDestinationId": null,
+      "coordinates": null,
+      "englishContent": "Informational visitor notice regarding drinking water availability. No dedicated drinking water cooler or fountain mesh is modeled inside complete_museum.glb, so no 3D navigation coordinate is assigned. Availability: UNAVAILABLE IN 3D MODEL (Information-Only): Do not navigate to an unverified location. Check on-site staff or official visitor guide during physical visits. Accessibility: Information entry only.",
+      "tamilContent": "குடிநீர் வசதி குறித்த தகவல் அறிவிப்பு. complete_museum.glb 3D மாதிரியில் குடிநீர் குழாய் அல்லது நிலையம் தனியாக வடிவமைக்கப்படவில்லை. 3D மாதிரியில் இல்லை (தகவல் மட்டும்): நேரடி வருகையின்போது வளாகப் பணியாளர்களிடம் குடிநீர் இடத்தைக் கேட்டறியவும். தகவல் பதிவு மட்டும்.",
+      "timeSensitiveNotice": "Check on-site museum signage upon arrival.",
+      "sourceUrl": "https://govtmuseumchennai.org/",
+      "keywords": [
+        "drinking water",
+        "water",
+        "fountain",
+        "refill",
+        "hydration",
+        "unavailable"
+      ]
+    },
+    {
+      "id": "fac_cloakroom_parking",
+      "galleryId": "exterior-campus",
+      "zone": "amenities",
+      "category": "Visitor Information",
+      "title": "Cloakroom, Luggage Storage & Parking (Information-Only)",
+      "titleTa": "பொருள் பாதுகாப்பு அறை மற்றும் வாகன நிறுத்தம் (தகவல் மட்டும்)",
+      "physicalPresence": "unavailable_in_model",
+      "navigable": false,
+      "navDestinationId": null,
+      "coordinates": null,
+      "englishContent": "Informational advisory for visitors planning bag storage or vehicle parking. Neither a cloakroom locker facility nor a vehicle parking zone is included inside complete_museum.glb. Availability: UNAVAILABLE IN 3D MODEL (Information-Only): Listed for planning awareness only; no physical locker or parking coordinate exists in this virtual campus. Accessibility: Information entry only.",
+      "tamilContent": "பொருள் பாதுகாப்பு அறை மற்றும் வாகன நிறுத்துமிடம் குறித்த தகவல். complete_museum.glb 3D மாதிரியில் இவை தனியாக வடிவமைக்கப்படவில்லை. 3D மாதிரியில் இல்லை (தகவல் மட்டும்): மெய்நிகர் வளாகத்தில் இவற்றுக்கான 3D பகுதி இல்லை. தகவல் பதிவு மட்டும்.",
+      "timeSensitiveNotice": "Please check the official Government Museum, Chennai website for baggage rules and parking policies.",
+      "sourceUrl": "https://govtmuseumchennai.org/",
+      "keywords": [
+        "cloakroom",
+        "luggage",
+        "baggage",
+        "lockers",
+        "parking",
+        "unavailable"
+      ]
+    },
+    {
+      "id": "fac_tactile_route",
+      "galleryId": "museum-facilities",
+      "zone": "accessibility",
+      "category": "Accessibility",
+      "title": "Tactile Guidance Strip & Ground-Level Pavilion Access",
+      "titleTa": "தொடு உணர்வு நடைபாதை மற்றும் தரைத்தள அணுகல்",
+      "physicalPresence": "verified_in_glb",
+      "navigable": true,
+      "navDestinationId": "dest-accessible-tactile",
+      "coordinates": [
+        -29.0,
+        0.0,
+        46.5
+      ],
+      "englishContent": "Verified tactile guidance flooring running north–south and east–west inside the Visitor Facilities Pavilion lobby (y = 0.0 m). Ground-level courtyard walkways also reach National Art Gallery and Natural History Gallery without stairs. Important limitation: Main Gallery entrance (ext_b1_steps) uses steps rather than a ramp. Availability: Tactile floor strip is physically modeled in mod_museum_facilities; step-free campus access applies ONLY to ground-level halls (Facilities, National Art, Natural History), NOT Main Gallery stairs. Accessibility: Verified Ground-Level Wings: Visitor Facilities (y=0.0 m), National Art Gallery (y=0.0 m), Natural History Gallery (y=0.0 m). Main Gallery Entrance has steps (y=0.24 m -> 1.0 m -> 0.0 m).",
+      "tamilContent": "வசதிக் கூடத்திற்குள் உள்ள தொடு உணர்வு நடைபாதை (y = 0.0 மீ). தேசிய கலைக் காட்சியகம் மற்றும் இயற்கை வரலாற்றுக் காட்சியகத்தை படிக்கட்டு இன்றி அடையலாம். முக்கிய குறிப்பு: பிரதான காட்சியக நுழைவாயிலில் படிக்கட்டுகள் உள்ளன. தொடு உணர்வுப் பாதை 3D மாதிரியில் உள்ளது; ஆனால் பிரதான காட்சியகத்திற்குச் செல்ல படிக்கட்டுகள் உள்ளன என்பதைக் கவனிக்கவும். தரைத்தள அணுகல்: வசதிக் கூடம், தேசிய கலை மற்றும் இயற்கை வரலாற்றுக் காட்சியகங்கள். பிரதான காட்சியகத்தில் படிக்கட்டு உள்ளது.",
+      "timeSensitiveNotice": null,
+      "sourceUrl": "https://govtmuseumchennai.org/",
+      "keywords": [
+        "accessibility",
+        "wheelchair",
+        "tactile",
+        "step-free",
+        "ramp",
+        "assistance"
+      ]
+    },
+    {
+      "id": "fac_lifts_accessible_wc",
+      "galleryId": "museum-facilities",
+      "zone": "accessibility",
+      "category": "Accessibility",
+      "title": "Elevator / Lift & Dedicated Accessible Restroom (Information-Only)",
+      "titleTa": "மின்தூக்கி (Lift) மற்றும் சிறப்புக் கழிவறை (தகவல் மட்டும்)",
+      "physicalPresence": "unavailable_in_model",
+      "navigable": false,
+      "navDestinationId": null,
+      "coordinates": null,
+      "englishContent": "No passenger lift, mechanical platform, or dedicated accessible restroom interior stall is modeled inside complete_museum.glb. All galleries sit on a single main floor level with stepped exterior podiums only at Building 1 (Main Gallery). Availability: UNAVAILABLE IN 3D MODEL (Information-Only): Visitors seeking wheelchair assistance or ramp/lift support for the physical museum should check official site guidance beforehand. Accessibility: Do not assume ramp access to Building 1 steps; contact official museum helpdesk before physical visits.",
+      "tamilContent": "complete_museum.glb 3D மாதிரியில் மின்தூக்கி (Lift) அல்லது தனி அணுகல் கழிவறை உள்ளமைப்பு வடிவமைக்கப்படவில்லை. 3D மாதிரியில் இல்லை (தகவல் மட்டும்): நேரடி வருகையின்போது அதிகாரப்பூர்வ அணுகல்தன்மை உதவிகளை இணையதளத்தில் சரிபார்க்கவும். பிரதான கட்டிடப் படிக்கட்டுகளில் சாய்தளம் உள்ளதாகக் கருத வேண்டாம்.",
+      "timeSensitiveNotice": "Please check https://govtmuseumchennai.org for verified visitor accessibility arrangements.",
+      "sourceUrl": "https://govtmuseumchennai.org/",
+      "keywords": [
+        "lift",
+        "elevator",
+        "ramp",
+        "accessible restroom",
+        "wheelchair",
+        "unavailable"
+      ]
+    },
+    {
+      "id": "fac_pavilion_exits",
+      "galleryId": "museum-facilities",
+      "zone": "safety",
+      "category": "Safety",
+      "title": "Marked Pavilion Exits & Directional Exit Signs",
+      "titleTa": "வசதிக் கூடத்தின் வெளியேறும் வழிகள் மற்றும் அறிவிப்புப் பலகைகள்",
+      "physicalPresence": "verified_in_glb",
+      "navigable": true,
+      "navDestinationId": "dest-fac-north-exit",
+      "coordinates": [
+        -29.0,
+        0.0,
+        39.2
+      ],
+      "englishContent": "Marked North and South Pavilion exits fitted with ceiling/doorway directional exit signage leading safely out into the open central courtyard promenade. Availability: Physically modeled doorway exits (fac_north_door & fac_south_door) and illuminated signs mesh. Accessibility: Wide unobstructed courtyard exits on ground level (y = 0.0 m).",
+      "tamilContent": "பார்வையாளர் வசதிக் கூடத்திலிருந்து திறந்தவெளி வளாகத்திற்குப் பாதுகாப்பாக வெளியேறும் வடக்கு மற்றும் தெற்கு வாயில்கள். வடக்கு மற்றும் தெற்கு வாயில்களும் வெளியேறும் குறியீட்டுப் பலகைகளும் 3D மாதிரியில் உள்ளன. தரைத்தளத்தில் தடையற்ற அகலமான வெளியேறும் வழிகள்.",
+      "timeSensitiveNotice": null,
+      "sourceUrl": "https://govtmuseumchennai.org/",
+      "keywords": [
+        "exit",
+        "exits",
+        "emergency exit",
+        "safety",
+        "doorway",
+        "egress"
+      ]
+    },
+    {
+      "id": "fac_main_gate_exit",
+      "galleryId": "exterior-campus",
+      "zone": "safety",
+      "category": "Emergency",
+      "title": "Main Campus Gate Egress & Open Assembly Courtyard",
+      "titleTa": "பிரதான வளாக வெளியேறும் வாயில் மற்றும் திறந்தவெளி முற்றம்",
+      "physicalPresence": "verified_in_glb",
+      "navigable": true,
+      "navDestinationId": "dest-main-exit",
+      "coordinates": [
+        0.0,
+        0.24,
+        85.0
+      ],
+      "englishContent": "Primary campus exit archway leading out from the open garden promenade past the Ticket Plaza to the public street edge. Availability: Physically modeled Main Visitor Gate archway (ext_gate_arch). Official emergency assembly signs are not placed in the 3D scene. Accessibility: Open paved promenade leading cleanly to Main Gate.",
+      "tamilContent": "திறந்தவெளித் தோட்ட நடைபாதை மற்றும் சீட்டு வளாகத்தைக் கடந்து வெளியே செல்லும் பிரதான வளாக வாயில். பிரதான வாயில் வளைவு 3D மாதிரியில் உள்ளது; அவசரக் கூடுதல் இடப் பலகைகள் தனியாக இல்லை. பிரதான வாயில் வரை சமதள கற்கள் நடைபாதை.",
+      "timeSensitiveNotice": null,
+      "sourceUrl": "https://govtmuseumchennai.org/",
+      "keywords": [
+        "emergency",
+        "main exit",
+        "gate",
+        "evacuation",
+        "courtyard",
+        "safety"
+      ]
+    },
+    {
+      "id": "fac_first_aid_safety_rules",
+      "galleryId": "museum-facilities",
+      "zone": "safety",
+      "category": "Emergency",
+      "title": "First-Aid Advisory, Prohibited Items & Visitor Conduct",
+      "titleTa": "முதலுதவி வழிகாட்டல் மற்றும் பாதுகாப்பு விதிகள் (தகவல் மட்டும்)",
+      "physicalPresence": "unavailable_in_model",
+      "navigable": false,
+      "navDestinationId": null,
+      "coordinates": null,
+      "englishContent": "Essential safety and preservation rules: (1) Do not touch bronze sculptures, stone reliefs, frames, or display glass; (2) Keep corridors, tactile strips, and exits clear; (3) No food, drink, or flash photography inside exhibition galleries. No dedicated First-Aid room or verified emergency helpline phone number is modeled inside the 3D campus. Availability: UNAVAILABLE IN 3D MODEL (Information-Only): Emergency phone numbers and First-Aid room locations are intentionally not invented. Follow official on-site museum staff in physical emergencies. Accessibility: High-contrast readability notice.",
+      "tamilContent": "முக்கிய பாதுகாப்பு மற்றும் அருங்காட்சியக விதிகள்: (1) சிலைகள், கல்வெட்டுகள் மற்றும் காட்சிப் பெட்டிகளைத் தொடக் கூடாது; (2) நடைபாதைகள் மற்றும் வெளியேறும் வழிகளைத் தடையின்றி வைத்திருக்கவும்; (3) காட்சியகங்களுக்குள் உணவு, பானம் மற்றும் ஃபிளாஷ் புகைப்படம் தவிர்க்கவும். 3D மாதிரியில் தனி முதலுதவி அறை இல்லை. 3D மாதிரியில் இல்லை (தகவல் மட்டும்): அவசரத் தொலைபேசி எண்கள் கற்பனையாகச் சேர்க்கப்படவில்லை. தெளிவான வாசிப்பு வடிவமைப்பு.",
+      "timeSensitiveNotice": "Please verify official emergency & medical assistance contacts via https://govtmuseumchennai.org or gallery security desks on-site.",
+      "sourceUrl": "https://govtmuseumchennai.org/",
+      "keywords": [
+        "first aid",
+        "medical",
+        "emergency",
+        "safety rules",
+        "prohibited",
+        "conduct",
+        "unavailable"
+      ]
+    }
+  ]
+}

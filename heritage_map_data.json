@@ -1,0 +1,293 @@
+{
+  "schemaVersion": "1.0.0",
+  "totalLocations": 10,
+  "viewBox": "0 0 600 620",
+  "locations": [
+    {
+      "id": "site_harappa",
+      "name": "Harappa",
+      "tamilName": "ஹரப்பா",
+      "region": "Punjab, Indus Basin",
+      "historicalPeriod": "Indus Valley Civilization (c. 3300 – 1300 BCE)",
+      "coords": {
+        "lat": 30.63,
+        "lon": 72.87
+      },
+      "svgPoint": [
+        140.2,
+        144.2
+      ],
+      "description": "Type-site of the Bronze Age Indus Valley Civilization overlooking an old course of the Ravi River, noted for monumental brick granaries, citadel fortifications, and standardized steatite script seals.",
+      "tamilDescription": "சிந்து சமவெளி நாகரிகத்தின் முதன்மைத் தளம் (கி.மு. 3300–1300). சுட்ட செங்கல் தானியக் களஞ்சியங்கள், கோட்டைச் சுவர்கள் மற்றும் முத்திரைகளுக்குப் பெயர் பெற்றது.",
+      "significance": "First excavated Harappan site (1921), revealing South Asia's earliest planned Bronze Age urbanism.",
+      "artTraditions": [
+        "Terracotta wheel-turned vessels",
+        "Steatite animal & script seals",
+        "Carnelian & faience beadwork"
+      ],
+      "galleryRef": {
+        "gallery": "Archaeology & Bronze Gallery",
+        "exhibitId": "arch_pottery_001",
+        "navDestId": "dest-archaeology-bronze"
+      },
+      "sourceUrl": "https://www.britannica.com/place/Harappa"
+    },
+    {
+      "id": "site_mohenjo_daro",
+      "name": "Mohenjo-daro",
+      "tamilName": "மொஹஞ்சதாரோ",
+      "region": "Sindh, Indus Basin",
+      "historicalPeriod": "Mature Harappan Phase (c. 2500 – 1900 BCE)",
+      "coords": {
+        "lat": 27.32,
+        "lon": 68.14
+      },
+      "svgPoint": [
+        57.5,
+        206.1
+      ],
+      "description": "Largest preserved Indus metropolis beside the Indus River, featuring the waterproof bitumen-lined Great Bath, orthogonal brick avenues, domestic wells, and early lost-wax bronze statuettes.",
+      "tamilDescription": "சிந்து நதிக்கரையில் அமைந்த பிரம்மாண்ட பண்டைய நகரம் (கி.மு. 2500–1900). பெருங்குளியல் தொட்டி, நேர்த்தியான வீதிகள் மற்றும் வெண்கலச் சிற்பங்களுக்குப் புகழ்பெற்றது.",
+      "significance": "UNESCO World Heritage city exemplifying ancient urban water supply, covered brick drainage, and civic equality.",
+      "artTraditions": [
+        "Early lost-wax bronze metallurgy",
+        "Carved steatite portraiture",
+        "Black-on-red geometric pottery"
+      ],
+      "galleryRef": {
+        "gallery": "Archaeology & Bronze Gallery",
+        "exhibitId": "arch_pottery_001",
+        "navDestId": "dest-archaeology-bronze"
+      },
+      "sourceUrl": "https://whc.unesco.org/en/list/138"
+    },
+    {
+      "id": "site_delhi",
+      "name": "Delhi Heritage Complex",
+      "tamilName": "டெல்லி வரலாற்று மரபுத் தலங்கள்",
+      "region": "NCT Delhi, Yamuna Plains",
+      "historicalPeriod": "Delhi Sultanate (13th c.), Mughal (16th–17th c.) & Modern Capital",
+      "coords": {
+        "lat": 28.61,
+        "lon": 77.21
+      },
+      "svgPoint": [
+        216.2,
+        182.0
+      ],
+      "description": "Multi-layered imperial capital spanning Qutb Minar (1199–1220), Humayun's Tomb (1570 charbagh forerunner of the Taj Mahal), Shahjahanabad's Red Fort (1648), and Modern India's national institutions.",
+      "tamilDescription": "குதுப் மினார் (12–13-ஆம் நூற்றாண்டு), ஹுமாயூன் கல்லறை, முகலாயச் செங்கோட்டை மற்றும் நவீன இந்தியத் தேசிய அருங்காட்சியகங்களைக் கொண்ட வரலாற்றுத் தலைநகரம்.",
+      "significance": "Illustrates architectural continuity from Sultanate stone craftsmanship and Mughal *charbagh* gardens to independent India.",
+      "artTraditions": [
+        "Indo-Islamic sandstone & marble inlay",
+        "Imperial Mughal ateliers",
+        "National Gallery of Modern Art"
+      ],
+      "galleryRef": {
+        "gallery": "National Art Gallery",
+        "exhibitId": "nag_miniature_mughal_001",
+        "navDestId": "dest-national-art"
+      },
+      "sourceUrl": "https://whc.unesco.org/en/list/231"
+    },
+    {
+      "id": "site_sanchi",
+      "name": "Sanchi",
+      "tamilName": "சாஞ்சி ஸ்தூபி",
+      "region": "Madhya Pradesh",
+      "historicalPeriod": "Mauryan to Medieval Period (3rd c. BCE – 12th c. CE)",
+      "coords": {
+        "lat": 23.48,
+        "lon": 77.74
+      },
+      "svgPoint": [
+        225.4,
+        278.0
+      ],
+      "description": "Founded by Emperor Ashoka in the 3rd century BCE, the Great Stupa at Sanchi preserves four intricately carved sandstone ceremonial gateways (*toranas*) illustrating Buddhist Jataka tales through aniconic symbols.",
+      "tamilDescription": "கி.மு. 3-ஆம் நூற்றாண்டில் மன்னர் அசோகரால் தொடங்கப்பட்ட சாஞ்சி பெருஸ்தூபி, பௌத்த ஜாதகக் கதைகளைச் செதுக்கிய நான்கு தோரண வாயில்களுக்குப் பெயர் பெற்றது.",
+      "significance": "Oldest surviving monumental Buddhist sanctuary complex in India (UNESCO World Heritage).",
+      "artTraditions": [
+        "Mauryan sandstone pillar polishing",
+        "Sunga/Satavahana narrative gateway reliefs"
+      ],
+      "galleryRef": {
+        "gallery": "Main Gallery (Amaravati Limestone Tradition)",
+        "exhibitId": "relief_east_01",
+        "navDestId": "dest-main-gallery"
+      },
+      "sourceUrl": "https://whc.unesco.org/en/list/524"
+    },
+    {
+      "id": "site_ajanta",
+      "name": "Ajanta Caves",
+      "tamilName": "அஜந்தா குகைகள்",
+      "region": "Maharashtra (Waghora Gorge)",
+      "historicalPeriod": "Satavahana & Vakataka Periods (2nd c. BCE – 6th c. CE)",
+      "coords": {
+        "lat": 20.55,
+        "lon": 75.7
+      },
+      "svgPoint": [
+        189.8,
+        332.8
+      ],
+      "description": "Thirty rock-cut Buddhist monastic halls (*viharas*) and prayer halls (*chaityas*) carved into a horseshoe basalt cliff, housing masterpieces of 5th-century tempera mural painting such as Bodhisattva Padmapani.",
+      "tamilDescription": "கி.மு. 2-ஆம் நூற்றாண்டு முதல் கி.பி. 6-ஆம் நூற்றாண்டு வரை செதுக்கப்பட்ட 30 பௌத்தக் குகைகளும் புகழ்பெற்ற அஜந்தா சுவரோவியங்களும்.",
+      "significance": "Fountainhead of classical Indian narrative mural painting (*vartana* shading) and rock-cut Buddhist monastery design.",
+      "artTraditions": [
+        "Mineral-earth dry-plaster murals",
+        "Rock-cut chaitya ribs & sculpture"
+      ],
+      "galleryRef": {
+        "gallery": "National Art Gallery",
+        "exhibitId": "nag_heritage_ajanta_001",
+        "navDestId": "dest-national-art"
+      },
+      "sourceUrl": "https://whc.unesco.org/en/list/242"
+    },
+    {
+      "id": "site_ellora",
+      "name": "Ellora Caves",
+      "tamilName": "எல்லோரா குகைகள்",
+      "region": "Maharashtra (Charanandri Hills)",
+      "historicalPeriod": "Kalachuri, Chalukya & Rashtrakuta (c. 600 – 1000 CE)",
+      "coords": {
+        "lat": 20.03,
+        "lon": 75.18
+      },
+      "svgPoint": [
+        180.7,
+        342.5
+      ],
+      "description": "Thirty-four monumental rock-cut caves spanning Buddhism, Hinduism, and Jainism side by side—crowned by the Rashtrakuta Kailasa Temple (Cave 16), the world's largest single-rock top-down monolithic excavation.",
+      "tamilDescription": "பௌத்தம், சைவ-வைணவம் மற்றும் சமண சமயங்களின் 34 குகைக்கோயில்கள். ஒரே பாறையிலிருந்து மேலிருந்து கீழாகச் செதுக்கப்பட்ட கைலாசநாதர் கோயில் (குகை 16) உலகப் புகழ்பெற்றது.",
+      "significance": "Extraordinary testament to multi-faith coexistence and monolithic top-down basalt quarrying engineering.",
+      "artTraditions": [
+        "Monolithic basalt temple excavation",
+        "Tri-faith Buddhist, Hindu & Jain sculptural relief"
+      ],
+      "galleryRef": {
+        "gallery": "Archaeology & Bronze Gallery",
+        "exhibitId": "arch_nataraja_001",
+        "navDestId": "dest-archaeology-bronze"
+      },
+      "sourceUrl": "https://whc.unesco.org/en/list/243"
+    },
+    {
+      "id": "site_konark",
+      "name": "Konark Sun Temple",
+      "tamilName": "கொனார்க் சூரியனார் கோயில்",
+      "region": "Odisha Coast",
+      "historicalPeriod": "Eastern Ganga Dynasty (13th Century CE, King Narasimhadeva I)",
+      "coords": {
+        "lat": 19.89,
+        "lon": 86.09
+      },
+      "svgPoint": [
+        371.6,
+        345.1
+      ],
+      "description": "Designed as a colossal stone chariot of Surya pulled by seven spirited horses across twenty-four intricately carved sundial wheels along the Bay of Bengal coast.",
+      "tamilDescription": "கி.பி. 13-ஆம் நூற்றாண்டில் கிழக்கு கங்க மன்னர் நரசிம்மதேவனால் கட்டப்பட்ட சூரிய தேர் வடிவக் கற்கோயில். 24 சிற்பச் சக்கரங்கள் இதன் சிறப்பாகும்.",
+      "significance": "Masterpiece of Kalinga sandstone architecture and astronomical sundial ornamentation (UNESCO World Heritage).",
+      "artTraditions": [
+        "Kalinga temple architecture",
+        "Narrative chlorite & khondalite stone relief",
+        "Odisha Pattachitra heritage region"
+      ],
+      "galleryRef": {
+        "gallery": "National Art Gallery",
+        "exhibitId": "nag_pattachitra_001",
+        "navDestId": "dest-national-art"
+      },
+      "sourceUrl": "https://whc.unesco.org/en/list/246"
+    },
+    {
+      "id": "site_hampi",
+      "name": "Hampi (Vijayanagara)",
+      "tamilName": "ஹம்பி (விஜயநகரம்)",
+      "region": "Karnataka (Tungabhadra Basin)",
+      "historicalPeriod": "Vijayanagara Empire (14th – 16th Century CE)",
+      "coords": {
+        "lat": 15.34,
+        "lon": 76.46
+      },
+      "svgPoint": [
+        203.0,
+        430.3
+      ],
+      "description": "Sprawling boulder-strewn capital of the Vijayanagara Empire featuring the Vittala Temple's musical granite pillars and stone chariot, Virupaksha Temple, and royal elephant stables.",
+      "tamilDescription": "14–16-ஆம் நூற்றாண்டு விஜயநகரப் பேரரசின் தலைநகரம். விட்டலர் கோயிலின் இசைத் தூண்களும் கற்தேரும் உலகப் புகழ் பெற்றவை.",
+      "significance": "Exemplifies grand Dravidian–Deccani synthesis in granite urban planning, hydraulic canals, and court patronage.",
+      "artTraditions": [
+        "Musical monolithic granite pillars",
+        "Royal bazaar & enclosure relief friezes"
+      ],
+      "galleryRef": {
+        "gallery": "National Art Gallery",
+        "exhibitId": "nag_mysore_001",
+        "navDestId": "dest-national-art"
+      },
+      "sourceUrl": "https://whc.unesco.org/en/list/241"
+    },
+    {
+      "id": "site_mahabalipuram",
+      "name": "Mahabalipuram (Mamallapuram)",
+      "tamilName": "மாமல்லபுரம் (மகாபலிபுரம்)",
+      "region": "Coromandel Coast, Tamil Nadu",
+      "historicalPeriod": "Pallava Dynasty (7th – 8th Century CE)",
+      "coords": {
+        "lat": 12.62,
+        "lon": 80.19
+      },
+      "svgPoint": [
+        268.3,
+        481.1
+      ],
+      "description": "Historic Pallava seaport crowned by the structural granite Shore Temple, monolithic *Pancha Rathas*, carved cave *mandapas*, and the vast *Descent of the Ganges* open-air boulder bas-relief.",
+      "tamilDescription": "கி.பி. 7–8-ஆம் நூற்றாண்டு பல்லவர் துறைமுக நகரம். கடற்கரைக் கோயில், பஞ்ச ரதங்கள், குடைவரை மண்டபங்கள் மற்றும் அருச்சுனன் தபசு சிற்பத் தொகுதிக்குப் புகழ்பெற்றது.",
+      "significance": "Cradle of South Indian Dravidian granite temple architecture (UNESCO World Heritage); directly featured in Cultural Heritage Gallery.",
+      "artTraditions": [
+        "Pallava monolithic granite *ratha* carving",
+        "Simha Yazhi lion pillars",
+        "Living Mamallapuram stone sculpting"
+      ],
+      "galleryRef": {
+        "gallery": "Cultural Heritage Gallery",
+        "exhibitId": "cult_mahabalipuram_wall_001",
+        "navDestId": "dest-cultural-heritage"
+      },
+      "sourceUrl": "https://whc.unesco.org/en/list/249"
+    },
+    {
+      "id": "site_thanjavur",
+      "name": "Thanjavur (Tanjore)",
+      "tamilName": "தஞ்சாவூர்",
+      "region": "Kaveri Delta, Tamil Nadu",
+      "historicalPeriod": "Chola Imperial (10th–13th c.) & Nayak–Maratha (16th–19th c.)",
+      "coords": {
+        "lat": 10.79,
+        "lon": 79.13
+      },
+      "svgPoint": [
+        249.8,
+        515.4
+      ],
+      "description": "Heartland of Imperial Chola temple architecture (Brihadishvara Temple, c. 1010 CE), world-renowned *panchaloha* bronze casting workshops of Swamimalai, and Maratha-era gold-embossed Tanjore painting.",
+      "tamilDescription": "சோழர் காலப் பிரகதீஸ்வரர் கோயில் (கி.பி. 1010), சுவாமிமலை ஐம்பொன் வெண்கல வார்ப்பு மற்றும் நாயக்கர்-மராட்டியர் காலத் தஞ்சாவூர் ஓவியக்கலையின் தாயகம்.",
+      "significance": "Living capital of Tamil temple bronze metallurgy, Carnatic music scholarship, and traditional Tanjore panel painting.",
+      "artTraditions": [
+        "Lost-wax Chola bronzes",
+        "Tanjore gold-leaf gesso painting",
+        "Dravidian granite *vimana* engineering"
+      ],
+      "galleryRef": {
+        "gallery": "National Art Gallery",
+        "exhibitId": "nag_heritage_temple_001",
+        "navDestId": "dest-national-art"
+      },
+      "sourceUrl": "https://whc.unesco.org/en/list/250"
+    }
+  ]
+}

@@ -1,0 +1,586 @@
+{
+  "metrics": {
+    "totalQuestions": 22,
+    "kbDocumentCount": 138,
+    "kbSourceCounts": {
+      "mainGallery": 33,
+      "archaeologyAndHeritage": 10,
+      "naturalHistory": 28,
+      "nationalArt": 24,
+      "digitalTimeline": 10,
+      "digitalHeritageMap": 10,
+      "facilities": 16,
+      "galleryOverviews": 7
+    },
+    "precisionAt1": 1,
+    "recallAt3": 1,
+    "groundednessRate": 1,
+    "sourceCorrectnessRate": 1,
+    "languageCorrectnessRate": 1,
+    "navigationAccuracyRate": 1,
+    "avgLatencyMs": 7.55,
+    "maxLatencyMs": 21.86
+  },
+  "results": [
+    {
+      "id": "Q01",
+      "cat": "Spatial/Ambiguous",
+      "question": "Tell me about Nataraja.",
+      "expectedDocs": [
+        "arch_nataraja_001"
+      ],
+      "retrievedIds": [
+        "arch_nataraja_001",
+        "arch_casting_2d_001",
+        "gallery_overview_arch"
+      ],
+      "primaryDoc": "arch_nataraja_001",
+      "intent": "artifact-qa",
+      "detectedLanguage": "en",
+      "navDestId": "dest-archaeology-bronze",
+      "expectedNav": "dest-archaeology-bronze",
+      "navOk": true,
+      "langOk": true,
+      "sourceOk": true,
+      "groundedOk": true,
+      "precisionAt1": 1,
+      "recallAt3": 1,
+      "latencyMs": 21.86,
+      "sampleAnswer": "Shiva Nataraja (Lord of the Dance) (Archaeology and Bronze Gallery • Period: Unverified (contemporary 3D digital artwork; Chola iconographic style) • Material: Bronze (PBR copper a"
+    },
+    {
+      "id": "Q02",
+      "cat": "Spatial/Ambiguous",
+      "question": "Tell me about Nataraja.",
+      "expectedDocs": [
+        "exhibit_E01_obj0"
+      ],
+      "retrievedIds": [
+        "exhibit_E01_obj0",
+        "gallery_overview_main",
+        "arch_nataraja_001"
+      ],
+      "primaryDoc": "exhibit_E01_obj0",
+      "intent": "artifact-qa",
+      "detectedLanguage": "en",
+      "navDestId": "dest-chola-bronze",
+      "expectedNav": "dest-chola-bronze",
+      "navOk": true,
+      "langOk": true,
+      "sourceOk": true,
+      "groundedOk": true,
+      "precisionAt1": 1,
+      "recallAt3": 1,
+      "latencyMs": 6.68,
+      "sampleAnswer": "Nataraja, Shiva as the Lord of Dance (Chola Bronze) (Main Gallery Hall • Period: 1000s CE (11th century) — South India, Tamil Nadu, Chola period (900–1200s) • Material: Bronze (PBR"
+    },
+    {
+      "id": "Q03",
+      "cat": "Focused Exhibit",
+      "question": "What is this artifact and what material was used?",
+      "expectedDocs": [
+        "nh_mineral_amethyst"
+      ],
+      "retrievedIds": [
+        "nh_mineral_amethyst"
+      ],
+      "primaryDoc": "nh_mineral_amethyst",
+      "intent": "current-exhibit",
+      "detectedLanguage": "en",
+      "navDestId": "dest-mammals-minerals",
+      "expectedNav": "dest-mammals-minerals",
+      "navOk": true,
+      "langOk": true,
+      "sourceOk": true,
+      "groundedOk": true,
+      "precisionAt1": 1,
+      "recallAt3": 1,
+      "latencyMs": 1.12,
+      "sampleAnswer": "Amethyst Cathedrals & Geode Crystals (SiO₂) (Natural History Gallery). Period: Zone 2: Mineral & Geological Collection. Medium/Technique: Quartz Geode Mineral. Amethyst is the viol"
+    },
+    {
+      "id": "Q04",
+      "cat": "Navigation",
+      "question": "Where can I see the ancient coins?",
+      "expectedDocs": [
+        "arch_coins_2d_001"
+      ],
+      "retrievedIds": [
+        "arch_coins_2d_001",
+        "gallery_overview_arch",
+        "exhibit_E10_obj3"
+      ],
+      "primaryDoc": "arch_coins_2d_001",
+      "intent": "artifact-qa",
+      "detectedLanguage": "en",
+      "navDestId": "dest-archaeology-bronze",
+      "expectedNav": "dest-archaeology-bronze",
+      "navOk": true,
+      "langOk": true,
+      "sourceOk": true,
+      "groundedOk": true,
+      "precisionAt1": 1,
+      "recallAt3": 1,
+      "latencyMs": 9.67,
+      "sampleAnswer": "Ancient Indian Coins and Numismatics (Kushan Gold Dinar of Huvishka) (Archaeology and Bronze Gallery • Period: c. 106–149 CE (Kushan Empire, Mathura region) • Material: Struck gold"
+    },
+    {
+      "id": "Q05",
+      "cat": "Artifact Period",
+      "question": "Which period does Somaskanda belong to?",
+      "expectedDocs": [
+        "arch_somaskanda_001"
+      ],
+      "retrievedIds": [
+        "arch_somaskanda_001",
+        "gallery_overview_arch",
+        "arch_casting_2d_001"
+      ],
+      "primaryDoc": "arch_somaskanda_001",
+      "intent": "artifact-qa",
+      "detectedLanguage": "en",
+      "navDestId": "dest-archaeology-bronze",
+      "expectedNav": "dest-archaeology-bronze",
+      "navOk": true,
+      "langOk": true,
+      "sourceOk": true,
+      "groundedOk": true,
+      "precisionAt1": 1,
+      "recallAt3": 1,
+      "latencyMs": 4.18,
+      "sampleAnswer": "Somaskanda (Shiva, Uma and Skanda) (Archaeology and Bronze Gallery • Period: 14th or 15th century CE (as documented in source catalog) • Material: Bronze). Bronze Somaskanda group "
+    },
+    {
+      "id": "Q06",
+      "cat": "Gallery Discovery",
+      "question": "What can I see in this gallery?",
+      "expectedDocs": [
+        "gallery_overview_nag"
+      ],
+      "retrievedIds": [
+        "gallery_overview_nag",
+        "nag_tanjore_001",
+        "nag_mysore_001",
+        "nag_madhubani_001",
+        "nag_pattachitra_001"
+      ],
+      "primaryDoc": "gallery_overview_nag",
+      "intent": "gallery-discovery",
+      "detectedLanguage": "en",
+      "navDestId": null,
+      "expectedNav": null,
+      "navOk": true,
+      "langOk": true,
+      "sourceOk": true,
+      "groundedOk": true,
+      "precisionAt1": 1,
+      "recallAt3": 1,
+      "latencyMs": 0.53,
+      "sampleAnswer": "The National Art Gallery (Building 2 West Campus) presents 24 open-access artworks spanning 5 zones: Traditional Schools (Tanjore, Mysore, Madhubani, Pattachitra, Kalamkari), India"
+    },
+    {
+      "id": "Q07",
+      "cat": "Gallery Discovery",
+      "question": "Which gallery contains bronze sculptures?",
+      "expectedDocs": [
+        "gallery_overview_arch"
+      ],
+      "retrievedIds": [
+        "gallery_overview_arch",
+        "gallery_overview_main",
+        "nag_sculpture_bronze_001"
+      ],
+      "primaryDoc": "gallery_overview_arch",
+      "intent": "gallery-discovery",
+      "detectedLanguage": "en",
+      "navDestId": "dest-archaeology-bronze",
+      "expectedNav": "dest-archaeology-bronze",
+      "navOk": true,
+      "langOk": true,
+      "sourceOk": true,
+      "groundedOk": true,
+      "precisionAt1": 1,
+      "recallAt3": 1,
+      "latencyMs": 4.93,
+      "sampleAnswer": "Archaeology & Bronze Gallery — Gallery Guide & Collection Highlights (Archaeology & Bronze Gallery • Period: Permanent Campus Wing • Material: Connected 3D walkthrough exhibition h"
+    },
+    {
+      "id": "Q08",
+      "cat": "Navigation",
+      "question": "Where is the Natural History Gallery?",
+      "expectedDocs": [
+        "gallery_overview_nh"
+      ],
+      "retrievedIds": [
+        "gallery_overview_nh",
+        "nh_chart_natural_selection_01",
+        "nh_evo_darwins_finches"
+      ],
+      "primaryDoc": "gallery_overview_nh",
+      "intent": "navigation",
+      "detectedLanguage": "en",
+      "navDestId": "dest-natural-history",
+      "expectedNav": "dest-natural-history",
+      "navOk": true,
+      "langOk": true,
+      "sourceOk": true,
+      "groundedOk": true,
+      "precisionAt1": 1,
+      "recallAt3": 1,
+      "latencyMs": 5.46,
+      "sampleAnswer": "Natural History Gallery — Gallery Guide & Collection Highlights (Natural History Gallery • Period: Permanent Campus Wing • Material: Connected 3D walkthrough exhibition hall). The "
+    },
+    {
+      "id": "Q09",
+      "cat": "Navigation",
+      "question": "How do I reach the National Art Gallery?",
+      "expectedDocs": [
+        "gallery_overview_nag"
+      ],
+      "retrievedIds": [
+        "gallery_overview_nag",
+        "nag_modern_pag_001",
+        "nag_madhubani_001"
+      ],
+      "primaryDoc": "gallery_overview_nag",
+      "intent": "navigation",
+      "detectedLanguage": "en",
+      "navDestId": "dest-national-art",
+      "expectedNav": "dest-national-art",
+      "navOk": true,
+      "langOk": true,
+      "sourceOk": true,
+      "groundedOk": true,
+      "precisionAt1": 1,
+      "recallAt3": 1,
+      "latencyMs": 4.58,
+      "sampleAnswer": "National Art Gallery — Gallery Guide & Collection Highlights (National Art Gallery • Period: Permanent Campus Wing • Material: Connected 3D walkthrough exhibition hall). The Nation"
+    },
+    {
+      "id": "Q10",
+      "cat": "Navigation",
+      "question": "Take me to Mahabalipuram carved temple wall relief.",
+      "expectedDocs": [
+        "cult_mahabalipuram_wall_001"
+      ],
+      "retrievedIds": [
+        "cult_mahabalipuram_wall_001",
+        "cult_craftsmanship_2d_001",
+        "nh_rock_granite"
+      ],
+      "primaryDoc": "cult_mahabalipuram_wall_001",
+      "intent": "navigation",
+      "detectedLanguage": "en",
+      "navDestId": "dest-cultural-heritage",
+      "expectedNav": "dest-cultural-heritage",
+      "navOk": true,
+      "langOk": true,
+      "sourceOk": true,
+      "groundedOk": true,
+      "precisionAt1": 1,
+      "recallAt3": 1,
+      "latencyMs": 8.7,
+      "sampleAnswer": "Mahabalipuram Carved Stone Temple Wall Relief (Cultural Heritage Gallery • Period: Pallava architectural heritage tradition (exact monument date unverified in scan) • Material: Car"
+    },
+    {
+      "id": "Q11",
+      "cat": "Spatial Nearest",
+      "question": "Where is the nearest gallery?",
+      "expectedDocs": [
+        "gallery_overview_nag"
+      ],
+      "retrievedIds": [
+        "gallery_overview_nag"
+      ],
+      "primaryDoc": "gallery_overview_nag",
+      "intent": "nearest-gallery",
+      "detectedLanguage": "en",
+      "navDestId": "dest-national-art",
+      "expectedNav": "dest-national-art",
+      "navOk": true,
+      "langOk": true,
+      "sourceOk": true,
+      "groundedOk": true,
+      "precisionAt1": 1,
+      "recallAt3": 1,
+      "latencyMs": 1.78,
+      "sampleAnswer": "From your current position (Museum Grounds & Gardens at [-35.0, -5.0]), the nearest navigable gallery is National Art Gallery at 13.2 m walking distance. Nearby options: National A"
+    },
+    {
+      "id": "Q12",
+      "cat": "Facility Navigable",
+      "question": "Guide me to the visitor reception.",
+      "expectedDocs": [
+        "fac_reception_hub"
+      ],
+      "retrievedIds": [
+        "fac_reception_hub",
+        "gallery_overview_fac",
+        "fac_first_aid_safety_rules"
+      ],
+      "primaryDoc": "fac_reception_hub",
+      "intent": "navigation",
+      "detectedLanguage": "en",
+      "navDestId": "dest-visitor-reception",
+      "expectedNav": "dest-visitor-reception",
+      "navOk": true,
+      "langOk": true,
+      "sourceOk": true,
+      "groundedOk": true,
+      "precisionAt1": 1,
+      "recallAt3": 1,
+      "latencyMs": 4.5,
+      "sampleAnswer": "Visitor Reception & Campus Orientation Desk (Visitor Facilities Pavilion • Period: Available Visitor Service • Material: Visitor Facilities Pavilion — North Lobby). Central orienta"
+    },
+    {
+      "id": "Q13",
+      "cat": "Facility Unavailable",
+      "question": "Where can I find drinking water?",
+      "expectedDocs": [
+        "fac_drinking_water"
+      ],
+      "retrievedIds": [
+        "fac_drinking_water",
+        "gallery_overview_fac",
+        "nh_chart_water_cycle_01"
+      ],
+      "primaryDoc": "fac_drinking_water",
+      "intent": "unavailable",
+      "detectedLanguage": "en",
+      "navDestId": null,
+      "expectedNav": null,
+      "navOk": true,
+      "langOk": true,
+      "sourceOk": true,
+      "groundedOk": true,
+      "precisionAt1": 1,
+      "recallAt3": 1,
+      "latencyMs": 4.99,
+      "sampleAnswer": "Drinking Water Stations (Information-Only): Unavailable in 3D Model (Information-Only). Informational visitor notice regarding drinking water availability. No dedicated drinking wa"
+    },
+    {
+      "id": "Q14",
+      "cat": "Policy Unavailable",
+      "question": "What are the ticket prices and opening hours?",
+      "expectedDocs": [
+        "fac_ticket_plaza",
+        "fac_rates_advisory"
+      ],
+      "retrievedIds": [
+        "fac_ticket_plaza",
+        "fac_rates_advisory",
+        "gallery_overview_fac"
+      ],
+      "primaryDoc": "fac_ticket_plaza",
+      "intent": "artifact-qa",
+      "detectedLanguage": "en",
+      "navDestId": "dest-ticket-west",
+      "expectedNav": "dest-ticket-west",
+      "navOk": true,
+      "langOk": true,
+      "sourceOk": true,
+      "groundedOk": true,
+      "precisionAt1": 1,
+      "recallAt3": 1,
+      "latencyMs": 5.55,
+      "sampleAnswer": "Ticket Counters & Entry Gate Advisory (Museum Grounds & Ticket Plaza): Twin ticket kiosks positioned immediately inside the Main Visitor Gate promenade, serving visitors arriving f"
+    },
+    {
+      "id": "Q15",
+      "cat": "Out-of-Scope",
+      "question": "Tell me about the Mona Lisa painting by Leonardo da Vinci.",
+      "expectedDocs": [],
+      "retrievedIds": [],
+      "primaryDoc": null,
+      "intent": "unavailable",
+      "detectedLanguage": "en",
+      "navDestId": null,
+      "expectedNav": null,
+      "navOk": true,
+      "langOk": true,
+      "sourceOk": true,
+      "groundedOk": true,
+      "precisionAt1": 1,
+      "recallAt3": 1,
+      "latencyMs": 8.08,
+      "sampleAnswer": "I could not find a verified record matching \"Tell me about the Mona Lisa painting by Leonardo da Vinci.\" in the museum's knowledge base. This guide only answers from verified museu"
+    },
+    {
+      "id": "Q16",
+      "cat": "Comparison",
+      "question": "Explain the difference between Madurai Meenakshi Gopuram and Airavatesvara temple pillar carving.",
+      "expectedDocs": [
+        "cult_temple_arch_2d_001",
+        "cult_craftsmanship_2d_001"
+      ],
+      "retrievedIds": [
+        "cult_temple_arch_2d_001",
+        "cult_craftsmanship_2d_001"
+      ],
+      "primaryDoc": "cult_temple_arch_2d_001",
+      "intent": "comparison",
+      "detectedLanguage": "en",
+      "navDestId": "dest-cultural-heritage",
+      "expectedNav": "dest-cultural-heritage",
+      "navOk": true,
+      "langOk": true,
+      "sourceOk": true,
+      "groundedOk": true,
+      "precisionAt1": 1,
+      "recallAt3": 1,
+      "latencyMs": 12.13,
+      "sampleAnswer": "Comparison between verified museum entries:\n1) South Indian Dravida Temple Architecture (Madurai Meenakshi Gopuram) (Cultural Heritage Gallery, Period: Dravida Architectural Tradit"
+    },
+    {
+      "id": "Q17",
+      "cat": "Student Mode",
+      "question": "Give me a short explanation of the Bengal Tiger suitable for students.",
+      "expectedDocs": [
+        "nh_wildlife_tiger"
+      ],
+      "retrievedIds": [
+        "nh_wildlife_tiger",
+        "gallery_overview_nh",
+        "nh_chart_biodiversity_01"
+      ],
+      "primaryDoc": "nh_wildlife_tiger",
+      "intent": "student-summary",
+      "detectedLanguage": "en",
+      "navDestId": "dest-mammals-minerals",
+      "expectedNav": "dest-mammals-minerals",
+      "navOk": true,
+      "langOk": true,
+      "sourceOk": true,
+      "groundedOk": true,
+      "precisionAt1": 1,
+      "recallAt3": 1,
+      "latencyMs": 4.36,
+      "sampleAnswer": "Student Summary — Bengal Tiger (Panthera tigris tigris) (Natural History Gallery): The Bengal tiger is India's largest felid predator, regulating ungulate populations such as chita"
+    },
+    {
+      "id": "Q18",
+      "cat": "Historical Timeline",
+      "question": "Tell me about the Chola period in Indian history.",
+      "expectedDocs": [
+        "tl_chola_period"
+      ],
+      "retrievedIds": [
+        "tl_chola_period",
+        "tl_vedic_period",
+        "tl_gupta_period"
+      ],
+      "primaryDoc": "tl_chola_period",
+      "intent": "artifact-qa",
+      "detectedLanguage": "en",
+      "navDestId": "dest-digital-experience",
+      "expectedNav": "dest-digital-experience",
+      "navOk": true,
+      "langOk": true,
+      "sourceOk": true,
+      "groundedOk": true,
+      "precisionAt1": 1,
+      "recallAt3": 1,
+      "latencyMs": 4.88,
+      "sampleAnswer": "Chola Period (c. 850 – 1279 CE (Imperial Zenith 985 – 1070 CE)) (Digital Experience Wing • Period: c. 850 – 1279 CE (Imperial Zenith 985 – 1070 CE) • Material: Interactive Timeline"
+    },
+    {
+      "id": "Q19",
+      "cat": "Tamil Artifact + Nav",
+      "question": "நடராஜர் சிற்பம் எங்கே உள்ளது?",
+      "expectedDocs": [
+        "arch_nataraja_001"
+      ],
+      "retrievedIds": [
+        "arch_nataraja_001",
+        "exhibit_E01_obj0"
+      ],
+      "primaryDoc": "arch_nataraja_001",
+      "intent": "navigation",
+      "detectedLanguage": "ta",
+      "navDestId": "dest-archaeology-bronze",
+      "expectedNav": "dest-archaeology-bronze",
+      "navOk": true,
+      "langOk": true,
+      "sourceOk": true,
+      "groundedOk": true,
+      "precisionAt1": 1,
+      "recallAt3": 1,
+      "latencyMs": 19.53,
+      "sampleAnswer": "ஆனந்த தாண்டவ நடராஜர் வெண்கல வடிவச் சிற்பம் (தொல்லியல் மற்றும் வெண்கலக் கூடம் • காலம்: Unverified (contemporary 3D digital artwork; Chola iconographic style)). ஆனந்த தாண்டவ நடராஜர் "
+    },
+    {
+      "id": "Q20",
+      "cat": "Tamil Coins",
+      "question": "பண்டைய இந்திய நாணயங்கள் எங்கே உள்ளன?",
+      "expectedDocs": [
+        "arch_coins_2d_001"
+      ],
+      "retrievedIds": [
+        "arch_coins_2d_001"
+      ],
+      "primaryDoc": "arch_coins_2d_001",
+      "intent": "navigation",
+      "detectedLanguage": "ta",
+      "navDestId": "dest-archaeology-bronze",
+      "expectedNav": "dest-archaeology-bronze",
+      "navOk": true,
+      "langOk": true,
+      "sourceOk": true,
+      "groundedOk": true,
+      "precisionAt1": 1,
+      "recallAt3": 1,
+      "latencyMs": 13.72,
+      "sampleAnswer": "பண்டைய இந்திய நாணயவியல் (குஷான மன்னர் ஹுவிஷ்கரின் தங்க தினாரா நாணயம்) (தொல்லியல் மற்றும் வெண்கலக் கூடம் • காலம்: c. 106–149 CE (Kushan Empire, Mathura region)). வட இந்தியாவின் மதுர"
+    },
+    {
+      "id": "Q21",
+      "cat": "Tamil Wildlife",
+      "question": "வங்கப் புலி பற்றி கூறுங்கள்.",
+      "expectedDocs": [
+        "nh_wildlife_tiger"
+      ],
+      "retrievedIds": [
+        "nh_wildlife_tiger",
+        "gallery_overview_nh",
+        "nh_chart_biodiversity_01"
+      ],
+      "primaryDoc": "nh_wildlife_tiger",
+      "intent": "artifact-qa",
+      "detectedLanguage": "ta",
+      "navDestId": "dest-mammals-minerals",
+      "expectedNav": "dest-mammals-minerals",
+      "navOk": true,
+      "langOk": true,
+      "sourceOk": true,
+      "groundedOk": true,
+      "precisionAt1": 1,
+      "recallAt3": 1,
+      "latencyMs": 8.77,
+      "sampleAnswer": "வங்காளப் புலி (இந்திய தேசிய விலங்கு) (இயற்கை வரலாற்றுக் கூடம் • காலம்: Zone 3: Wildlife & Biodiversity). வங்காளப் புலி இந்தியாவின் தேசிய விலங்காகும். மான் போன்ற தாவர உண்ணிகளின் எண்"
+    },
+    {
+      "id": "Q22",
+      "cat": "Tamil Facility",
+      "question": "பார்வையாளர் வரவேற்பு மையத்திற்கு வழி காட்டு.",
+      "expectedDocs": [
+        "fac_reception_hub"
+      ],
+      "retrievedIds": [
+        "fac_reception_hub"
+      ],
+      "primaryDoc": "fac_reception_hub",
+      "intent": "navigation",
+      "detectedLanguage": "ta",
+      "navDestId": "dest-visitor-reception",
+      "expectedNav": "dest-visitor-reception",
+      "navOk": true,
+      "langOk": true,
+      "sourceOk": true,
+      "groundedOk": true,
+      "precisionAt1": 1,
+      "recallAt3": 1,
+      "latencyMs": 10.16,
+      "sampleAnswer": "பார்வையாளர் வரவேற்பு மற்றும் வளாக வழிகாட்டி மையம் (பார்வையாளர் வசதிக் கூடம் • காலம்: Available Visitor Service). பார்வையாளர் வசதிக் கூடத்தின் வடக்குப் பகுதியில் அமைந்துள்ள முக்கிய "
+    }
+  ]
+}

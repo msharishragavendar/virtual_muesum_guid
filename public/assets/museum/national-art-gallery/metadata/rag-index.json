@@ -1,0 +1,738 @@
+{
+  "schemaVersion": "1.0.0",
+  "galleryId": "national-art-gallery",
+  "totalDocuments": 24,
+  "sampleSupportedQuestions": [
+    "What is Tanjore painting?",
+    "What makes Mughal miniature painting different?",
+    "Who was Raja Ravi Varma?",
+    "What are the characteristics of the Bengal School?",
+    "What materials are used in traditional Indian painting?",
+    "What is the historical importance of Indian bronze sculpture?",
+    "Show me paintings from a particular artistic tradition."
+  ],
+  "documents": [
+    {
+      "docId": "nag_tanjore_001",
+      "exhibitId": "nag_tanjore_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "traditional-painting",
+      "zoneName": "Zone 1: Traditional Indian Painting",
+      "title": "Thanjavur (Tanjore) Painting — Krishna",
+      "tamilTitle": "தஞ்சாவூர் ஓவியம் — கிருஷ்ணர்",
+      "artistOrTradition": "Thanjavur Traditional School (Tamil Nadu)",
+      "period": "Contemporary / Traditional Heritage Revival",
+      "technique": "Wood panel, cotton cloth, limestone chalk-gesso (*sukkān*) relief, 22k gold foil overlay, and mineral pigments",
+      "keywords": [
+        "what is tanjore painting",
+        "tanjore",
+        "thanjavur",
+        "gold leaf",
+        "tamil nadu",
+        "traditional painting"
+      ],
+      "relatedExhibits": [
+        "nag_mysore_001",
+        "nag_heritage_materials_001",
+        "nag_sculpture_bronze_001"
+      ],
+      "sourceFactsText": "Thanjavur (Tanjore) Painting — Krishna (தஞ்சாவூர் ஓவியம் — கிருஷ்ணர்). Artist/Tradition: Thanjavur Traditional School (Tamil Nadu). Period: Contemporary / Traditional Heritage Revival. Origin: Thanjavur, Tamil Nadu. Zone: Zone 1: Traditional Indian Painting. Technique: Wood panel, cotton cloth, limestone chalk-gesso (*sukkān*) relief, 22k gold foil overlay, and mineral pigments. Originating under the Nayak and Maratha courts of Thanjavur (16th–19th centuries), Tanjore paintings are revered for richly gilded sacred icons set inside ornamental arches. Painters build raised gesso relief beads (*māvu*) with powdered limestone and gum arabic, burnish 22-karat gold leaf atop the relief, and inset shimmering glass/gem embellishments. Significance: Living iconographic painting heritage of Tamil Nadu blending Chola bronze compositions, Maratha court ornamentation, and devotional Vaishnava imagery. Tamil summary: தஞ்சாவூர் நாயக்கர் மற்றும் மராட்டிய அரசவையில் வளர்ந்த பாரம்பரிய ஓவியக் கலை. மரப்பலகையில் சுண்ணாம்புப் பசைக் கலவையால் புடைப்பு வேலைப்பாடுகள் செய்து, அதன் மீது தங்கத் தகடு ஒட்டி கிருஷ்ணர் உள்ளிட்ட தெய்வ உருவங்கள் வண்ணமிடப்படுகின்றன. Source: Wikimedia Commons (CC BY-SA 3.0).",
+      "englishDescription": "Originating under the Nayak and Maratha courts of Thanjavur (16th–19th centuries), Tanjore paintings are revered for richly gilded sacred icons set inside ornamental arches. Painters build raised gesso relief beads (*māvu*) with powdered limestone and gum arabic, burnish 22-karat gold leaf atop the relief, and inset shimmering glass/gem embellishments.",
+      "tamilDescription": "தஞ்சாவூர் நாயக்கர் மற்றும் மராட்டிய அரசவையில் வளர்ந்த பாரம்பரிய ஓவியக் கலை. மரப்பலகையில் சுண்ணாம்புப் பசைக் கலவையால் புடைப்பு வேலைப்பாடுகள் செய்து, அதன் மீது தங்கத் தகடு ஒட்டி கிருஷ்ணர் உள்ளிட்ட தெய்வ உருவங்கள் வண்ணமிடப்படுகின்றன.",
+      "imagePath": "/assets/museum/national-art-gallery/traditional-painting/nag_tanjore_001.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThanjavur_Painting.jpg",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "docId": "nag_mysore_001",
+      "exhibitId": "nag_mysore_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "traditional-painting",
+      "zoneName": "Zone 1: Traditional Indian Painting",
+      "title": "Mysore Traditional Painting (Palace Pavilion)",
+      "tamilTitle": "மைசூர் பாரம்பரிய ஓவியம்",
+      "artistOrTradition": "Mysore Classical School (Karnataka)",
+      "period": "Traditional / Heritage Collection (Mysore Palace)",
+      "technique": "Paper pasted on seasoned wood, fine delicate *gesso* relief work (kaolin/chalk paste), thin genuine gold leaf, and water-soluble vegetable/mineral pigments",
+      "keywords": [
+        "mysore painting",
+        "traditional painting",
+        "karnataka",
+        "gesso",
+        "wodeyar"
+      ],
+      "relatedExhibits": [
+        "nag_tanjore_001",
+        "nag_heritage_materials_001",
+        "nag_kalamkari_001"
+      ],
+      "sourceFactsText": "Mysore Traditional Painting (Palace Pavilion) (மைசூர் பாரம்பரிய ஓவியம்). Artist/Tradition: Mysore Classical School (Karnataka). Period: Traditional / Heritage Collection (Mysore Palace). Origin: Mysore, Karnataka. Zone: Zone 1: Traditional Indian Painting. Technique: Paper pasted on seasoned wood, fine delicate *gesso* relief work (kaolin/chalk paste), thin genuine gold leaf, and water-soluble vegetable/mineral pigments. Tracing roots to Vijayanagara murals before flourishing under Wodeyar patronage (especially Maharaja Krishnaraja Wodeyar III), Mysore painting shares Southern devotional elegance with Tanjore art but uses flatter, exceedingly delicate low-relief *gesso* filigree and restrained muted earth-and-jewel tones without glass bead insets. Significance: Distinct South Indian classical guild tradition preserving Vijayanagara drawing discipline and intricate botanical borders. Tamil summary: விஜயநகர சுவரோவிய மரபிலிருந்து தோன்றி மைசூர் உடையார் மன்னர்களின் ஆதரவில் வளர்ந்த நுணுக்கமான ஓவியப் பாணி. மெல்லிய ஜிப்சம் புடைப்புக் கோடுகளும் அடக்கமான தங்க இழை வேலைப்பாடுகளும் இதன் சிறப்பாகும். Source: Wikimedia Commons (CC BY 4.0).",
+      "englishDescription": "Tracing roots to Vijayanagara murals before flourishing under Wodeyar patronage (especially Maharaja Krishnaraja Wodeyar III), Mysore painting shares Southern devotional elegance with Tanjore art but uses flatter, exceedingly delicate low-relief *gesso* filigree and restrained muted earth-and-jewel tones without glass bead insets.",
+      "tamilDescription": "விஜயநகர சுவரோவிய மரபிலிருந்து தோன்றி மைசூர் உடையார் மன்னர்களின் ஆதரவில் வளர்ந்த நுணுக்கமான ஓவியப் பாணி. மெல்லிய ஜிப்சம் புடைப்புக் கோடுகளும் அடக்கமான தங்க இழை வேலைப்பாடுகளும் இதன் சிறப்பாகும்.",
+      "imagePath": "/assets/museum/national-art-gallery/traditional-painting/nag_mysore_001.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AReligious_Painting_from_Mysore_Palace.jpg",
+      "license": "CC BY 4.0"
+    },
+    {
+      "docId": "nag_madhubani_001",
+      "exhibitId": "nag_madhubani_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "traditional-painting",
+      "zoneName": "Zone 1: Traditional Indian Painting",
+      "title": "Madhubani (Mithila) Painting — Ornate Elephant",
+      "tamilTitle": "மதுபனி (மிதிலா) நாட்டுப்புற ஓவியம் — யானை",
+      "artistOrTradition": "Mithila Folk Tradition (Bihar)",
+      "period": "Contemporary Mithila Folk Work (verified CC0)",
+      "technique": "Natural pigments and black/vermilion mineral outlines drawn with bamboo nibs and cloth twigs on handmade paper/canvas",
+      "keywords": [
+        "madhubani",
+        "mithila",
+        "traditional painting",
+        "bihar",
+        "folk art"
+      ],
+      "relatedExhibits": [
+        "nag_pattachitra_001",
+        "nag_artist_jamini_roy_001",
+        "nag_kalamkari_001"
+      ],
+      "sourceFactsText": "Madhubani (Mithila) Painting — Ornate Elephant (மதுபனி (மிதிலா) நாட்டுப்புற ஓவியம் — யானை). Artist/Tradition: Mithila Folk Tradition (Bihar). Period: Contemporary Mithila Folk Work (verified CC0). Origin: Mithila / Madhubani region, Bihar. Zone: Zone 1: Traditional Indian Painting. Technique: Natural pigments and black/vermilion mineral outlines drawn with bamboo nibs and cloth twigs on handmade paper/canvas. Historically painted by women on freshly plastered mud walls (*bhitti chitra*) and courtyards (*aripan*) for festivals and weddings across the Mithila region of Bihar, Madhubani art is celebrated for geometric horror vacui—filling every millimeter around motifs like elephants, peacocks, fish, and sacred trees with double-line borders and floral hatchings (*katchni* and *bharni*). Significance: One of India's most prominent Geographical Indication (GI)-protected community-transmitted women's folk painting traditions. Tamil summary: பீகார் மாநிலத்தின் மிதிலா பகுதியில் பெண்களால் மண் சுவர்களிலும் காகிதத்திலும் வரையப்படும் பாரம்பரிய ஓவியம். இரட்டைக் கோடுகளும் இயற்கை வண்ணங்களுடன் கூடிய மலர், யானை வடிவங்களும் இதன் அடையாளம். Source: Wikimedia Commons (CC0).",
+      "englishDescription": "Historically painted by women on freshly plastered mud walls (*bhitti chitra*) and courtyards (*aripan*) for festivals and weddings across the Mithila region of Bihar, Madhubani art is celebrated for geometric horror vacui—filling every millimeter around motifs like elephants, peacocks, fish, and sacred trees with double-line borders and floral hatchings (*katchni* and *bharni*).",
+      "tamilDescription": "பீகார் மாநிலத்தின் மிதிலா பகுதியில் பெண்களால் மண் சுவர்களிலும் காகிதத்திலும் வரையப்படும் பாரம்பரிய ஓவியம். இரட்டைக் கோடுகளும் இயற்கை வண்ணங்களுடன் கூடிய மலர், யானை வடிவங்களும் இதன் அடையாளம்.",
+      "imagePath": "/assets/museum/national-art-gallery/traditional-painting/nag_madhubani_001.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMithila-Madhubani_Painting.jpg",
+      "license": "CC0"
+    },
+    {
+      "docId": "nag_pattachitra_001",
+      "exhibitId": "nag_pattachitra_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "traditional-painting",
+      "zoneName": "Zone 1: Traditional Indian Painting",
+      "title": "Odisha Pattachitra Narrative Scroll",
+      "tamilTitle": "ஒடிசா பட்டசித்ரா துணிச் சுருள் ஓவியம்",
+      "artistOrTradition": "Raghurajpur Chitrakar Tradition (Odisha)",
+      "period": "Traditional Living Tradition",
+      "technique": "Twin cotton cloths glued with tamarind-seed paste (*patta*), burnished with chalk powder (*khadi*), painted with conch-shell white & stone pigments",
+      "keywords": [
+        "pattachitra",
+        "odisha",
+        "traditional painting",
+        "jagannath",
+        "raghurajpur"
+      ],
+      "relatedExhibits": [
+        "nag_madhubani_001",
+        "nag_kalamkari_001",
+        "nag_heritage_materials_001"
+      ],
+      "sourceFactsText": "Odisha Pattachitra Narrative Scroll (ஒடிசா பட்டசித்ரா துணிச் சுருள் ஓவியம்). Artist/Tradition: Raghurajpur Chitrakar Tradition (Odisha). Period: Traditional Living Tradition. Origin: Raghurajpur & Puri, Odisha. Zone: Zone 1: Traditional Indian Painting. Technique: Twin cotton cloths glued with tamarind-seed paste (*patta*), burnished with chalk powder (*khadi*), painted with conch-shell white & stone pigments. *Pattachitra* literally derives from Sanskrit *patta* (cloth) and *chitra* (picture). Artisans in Raghurajpur hand-prepare multi-layered tamarind-starched cotton canvases coated with chalk plaster and polish them with pebbles before narrating Jagannath, Krishna, and Ramayana episodes inside floral borders framed in conch white, lampblack, and vermilion. Significance: Continuous temple-linked scroll and palm-leaf (*talapatra*) visual storytelling lineage closely tied to Puri Jagannath culture. Tamil summary: சமஸ்கிருதத்தில் 'பட்டா' (துணி) மற்றும் 'சித்ரா' (ஓவியம்) என்ற பொருள் கொண்ட ஒடிசாவின் ரகுராஜ்பூர் பாரம்பரிய ஓவியக் கலை. புளியங்கொட்டைப் பசையால் பதப்படுத்தப்பட்ட துணியில் கதைக் காட்சிகள் வரையப்படுகின்றன. Source: Wikimedia Commons (CC BY-SA 4.0).",
+      "englishDescription": "*Pattachitra* literally derives from Sanskrit *patta* (cloth) and *chitra* (picture). Artisans in Raghurajpur hand-prepare multi-layered tamarind-starched cotton canvases coated with chalk plaster and polish them with pebbles before narrating Jagannath, Krishna, and Ramayana episodes inside floral borders framed in conch white, lampblack, and vermilion.",
+      "tamilDescription": "சமஸ்கிருதத்தில் 'பட்டா' (துணி) மற்றும் 'சித்ரா' (ஓவியம்) என்ற பொருள் கொண்ட ஒடிசாவின் ரகுராஜ்பூர் பாரம்பரிய ஓவியக் கலை. புளியங்கொட்டைப் பசையால் பதப்படுத்தப்பட்ட துணியில் கதைக் காட்சிகள் வரையப்படுகின்றன.",
+      "imagePath": "/assets/museum/national-art-gallery/traditional-painting/nag_pattachitra_001.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AOdisha_Pattachitra_DSCN1052_04.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "docId": "nag_kalamkari_001",
+      "exhibitId": "nag_kalamkari_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "traditional-painting",
+      "zoneName": "Zone 1: Traditional Indian Painting",
+      "title": "Kalamkari / Palampore Tree of Life Hanging",
+      "tamilTitle": "கலம்காரி வாழ்வியல் மரம் துணி ஓவியம்",
+      "artistOrTradition": "Coromandel / Srikalahasti–Machilipatnam Kalamkari Tradition",
+      "period": "Late 18th Century (Public Domain Textile)",
+      "technique": "Hand-spun cotton cloth treated with myrobalan tannin & buffalo milk, drawn with fermented iron jaggery via bamboo *kalam*, mordant-dyed with madder & indigo",
+      "keywords": [
+        "kalamkari",
+        "tree of life",
+        "textile",
+        "traditional painting",
+        "mordant dye"
+      ],
+      "relatedExhibits": [
+        "nag_pattachitra_001",
+        "nag_tanjore_001",
+        "nag_heritage_materials_001"
+      ],
+      "sourceFactsText": "Kalamkari / Palampore Tree of Life Hanging (கலம்காரி வாழ்வியல் மரம் துணி ஓவியம்). Artist/Tradition: Coromandel / Srikalahasti–Machilipatnam Kalamkari Tradition. Period: Late 18th Century (Public Domain Textile). Origin: Andhra Pradesh & Coastal Tamil Nadu (Coromandel Coast). Zone: Zone 1: Traditional Indian Painting. Technique: Hand-spun cotton cloth treated with myrobalan tannin & buffalo milk, drawn with fermented iron jaggery via bamboo *kalam*, mordant-dyed with madder & indigo. Named from Persian *qalam* (pen) and *kari* (craft), Kalamkari transforms unbleached cotton into wash-fast polychrome textiles using up to twenty-three sequential botanical and mineral dyeing baths. The iconic Tree of Life (*vrksha*) hanging blooms from rocky mounds with birds, lotuses, and flowering branches sought globally along historic Coromandel trade routes. Significance: Demonstrates extraordinary South Indian textile chemistry—uniting aluminum/iron mordant fixing, indigo vat dyeing, and botanical floral design. Tamil summary: மூங்கில் எழுதுகோல் ('கலம்') கொண்டு பருத்தித் துணியில் இயற்கைச் சாயங்கள் மற்றும் இரும்புக் கசடு கொண்டு 23 படிநிலைகளில் வரையப்படும் தென்னிந்திய ஆடை ஓவியக் கலை. Source: Wikimedia Commons (Public domain).",
+      "englishDescription": "Named from Persian *qalam* (pen) and *kari* (craft), Kalamkari transforms unbleached cotton into wash-fast polychrome textiles using up to twenty-three sequential botanical and mineral dyeing baths. The iconic Tree of Life (*vrksha*) hanging blooms from rocky mounds with birds, lotuses, and flowering branches sought globally along historic Coromandel trade routes.",
+      "tamilDescription": "மூங்கில் எழுதுகோல் ('கலம்') கொண்டு பருத்தித் துணியில் இயற்கைச் சாயங்கள் மற்றும் இரும்புக் கசடு கொண்டு 23 படிநிலைகளில் வரையப்படும் தென்னிந்திய ஆடை ஓவியக் கலை.",
+      "imagePath": "/assets/museum/national-art-gallery/traditional-painting/nag_kalamkari_001.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A%E5%8D%B0%E5%BA%A6_%E7%94%9F%E5%91%BD%E4%B9%8B%E6%A8%B9%E7%B4%8B%E7%B9%AA%E6%9F%93%E6%8E%9B%E9%A3%BE.png",
+      "license": "Public domain"
+    },
+    {
+      "docId": "nag_miniature_mughal_001",
+      "exhibitId": "nag_miniature_mughal_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "miniature-painting",
+      "zoneName": "Zone 2: Indian Miniature Painting",
+      "title": "A Feast for Babur Hosted by Jahangir Mirza in Ghazni",
+      "tamilTitle": "முகலாய நுண்ணோவியம் — கஸ்னியில் பாபருக்கு விருந்து",
+      "artistOrTradition": "Basavana (Imperial Mughal Atelier, reign of Akbar)",
+      "period": "c. 1589 (CMA 2013.300, CC0 Open Access)",
+      "technique": "Opaque watercolour and gold on burnished paper (*Baburnama* manuscript folio)",
+      "keywords": [
+        "what makes mughal miniature painting different",
+        "mughal miniature",
+        "baburnama",
+        "basavana",
+        "miniature"
+      ],
+      "relatedExhibits": [
+        "nag_miniature_rajput_001",
+        "nag_miniature_deccan_001",
+        "nag_miniature_pahari_001"
+      ],
+      "sourceFactsText": "A Feast for Babur Hosted by Jahangir Mirza in Ghazni (முகலாய நுண்ணோவியம் — கஸ்னியில் பாபருக்கு விருந்து). Artist/Tradition: Basavana (Imperial Mughal Atelier, reign of Akbar). Period: c. 1589 (CMA 2013.300, CC0 Open Access). Origin: Imperial Mughal Court (Lahore / Agra / Fatehpur Sikri). Zone: Zone 2: Indian Miniature Painting. Technique: Opaque watercolour and gold on burnished paper (*Baburnama* manuscript folio). Painted by master artist Basavana for Emperor Akbar's illustrated *Baburnama*, this Mughal miniature merges Persian architectural tiling and fine calligraphy with unprecedented Indian naturalism—three-dimensional drapery modeling, receding tiled pavilions, individualized portraits of courtiers, and lively narrative choreography. Significance: Landmark synthesis of Persian Timurid manuscript illustration and indigenous Indian expressive realism that transformed North Indian court painting. Tamil summary: பேரரசர் அக்பரின் அரசவை ஓவியர் பசாவனா வரைந்த 'பாபர்நாமா' முகலாய நுண்ணோவியம். பாரசீக அலங்கார அமைப்பும் இந்திய இயல்புநிலை முகபாவனைகளும் தங்க வண்ணத்துடன் இணைகின்றன. Source: CMA Open Access (CC0 1.0).",
+      "englishDescription": "Painted by master artist Basavana for Emperor Akbar's illustrated *Baburnama*, this Mughal miniature merges Persian architectural tiling and fine calligraphy with unprecedented Indian naturalism—three-dimensional drapery modeling, receding tiled pavilions, individualized portraits of courtiers, and lively narrative choreography.",
+      "tamilDescription": "பேரரசர் அக்பரின் அரசவை ஓவியர் பசாவனா வரைந்த 'பாபர்நாமா' முகலாய நுண்ணோவியம். பாரசீக அலங்கார அமைப்பும் இந்திய இயல்புநிலை முகபாவனைகளும் தங்க வண்ணத்துடன் இணைகின்றன.",
+      "imagePath": "/assets/museum/national-art-gallery/miniature-painting/nag_miniature_mughal_001.webp",
+      "sourceUrl": "https://clevelandart.org/art/2013.300",
+      "license": "CC0 1.0"
+    },
+    {
+      "docId": "nag_miniature_rajput_001",
+      "exhibitId": "nag_miniature_rajput_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "miniature-painting",
+      "zoneName": "Zone 2: Indian Miniature Painting",
+      "title": "Maharana Jagat Singh II Hunting at Nahar Magra",
+      "tamilTitle": "ராஜபுத்திர நுண்ணோவியம் — மகாராணா ஜகத் சிங் வேட்டை",
+      "artistOrTradition": "Jugarsi, son of Jiva (Mewar Rajput School)",
+      "period": "1747 CE (CMA 1998.102, CC0 Open Access)",
+      "technique": "Opaque watercolour and gold on paper with bold crimson border",
+      "keywords": [
+        "rajput miniature",
+        "mewar",
+        "udaipur",
+        "miniature painting",
+        "hunting"
+      ],
+      "relatedExhibits": [
+        "nag_miniature_rajasthani_001",
+        "nag_miniature_mughal_001",
+        "nag_miniature_pahari_001"
+      ],
+      "sourceFactsText": "Maharana Jagat Singh II Hunting at Nahar Magra (ராஜபுத்திர நுண்ணோவியம் — மகாராணா ஜகத் சிங் வேட்டை). Artist/Tradition: Jugarsi, son of Jiva (Mewar Rajput School). Period: 1747 CE (CMA 1998.102, CC0 Open Access). Origin: Udaipur, Mewar (Rajasthan). Zone: Zone 2: Indian Miniature Painting. Technique: Opaque watercolour and gold on paper with bold crimson border. Whereas imperial Mughal miniatures emphasize single-moment atmospheric realism, Rajput miniatures from Mewar employ simultaneous multi-moment storytelling inside sweeping bird's-eye landscapes framed in strong scarlet borders—tracing the ruler multiple times across green hills and royal hunting pavilions. Significance: Illustrates distinctive Rajput narrative space, bold expressive crimson frames, and Udaipur court chronicle portraiture. Tamil summary: உதய்பூர் மேவார் அரசவையில் ஓவியர் ஜுகர்சி வரைந்த ராஜபுத்திர நுண்ணோவியம். பறவைப் பார்வை நிலக்காட்சியும் செந்நிற எல்லையும் ஒரே ஓவியத்தில் தொடர் நிகழ்வுகளையும் காட்டுகின்றன. Source: CMA Open Access (CC0 1.0).",
+      "englishDescription": "Whereas imperial Mughal miniatures emphasize single-moment atmospheric realism, Rajput miniatures from Mewar employ simultaneous multi-moment storytelling inside sweeping bird's-eye landscapes framed in strong scarlet borders—tracing the ruler multiple times across green hills and royal hunting pavilions.",
+      "tamilDescription": "உதய்பூர் மேவார் அரசவையில் ஓவியர் ஜுகர்சி வரைந்த ராஜபுத்திர நுண்ணோவியம். பறவைப் பார்வை நிலக்காட்சியும் செந்நிற எல்லையும் ஒரே ஓவியத்தில் தொடர் நிகழ்வுகளையும் காட்டுகின்றன.",
+      "imagePath": "/assets/museum/national-art-gallery/miniature-painting/nag_miniature_rajput_001.webp",
+      "sourceUrl": "https://clevelandart.org/art/1998.102",
+      "license": "CC0 1.0"
+    },
+    {
+      "docId": "nag_miniature_pahari_001",
+      "exhibitId": "nag_miniature_pahari_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "miniature-painting",
+      "zoneName": "Zone 2: Indian Miniature Painting",
+      "title": "Krishna Awaiting Radha",
+      "tamilTitle": "பஹாரி நுண்ணோவியம் — ராதைக்காகக் காத்திருக்கும் கிருஷ்ணர்",
+      "artistOrTradition": "Northern India, Pahari Kingdoms (Kangra / Guler style)",
+      "period": "c. 1750–1760 (CMA 1936.685, CC0 Open Access)",
+      "technique": "Opaque watercolour and gold on paper",
+      "keywords": [
+        "pahari miniature",
+        "kangra",
+        "krishna",
+        "radha",
+        "miniature painting"
+      ],
+      "relatedExhibits": [
+        "nag_miniature_rajasthani_001",
+        "nag_miniature_rajput_001",
+        "nag_artist_abanindranath_001"
+      ],
+      "sourceFactsText": "Krishna Awaiting Radha (பஹாரி நுண்ணோவியம் — ராதைக்காகக் காத்திருக்கும் கிருஷ்ணர்). Artist/Tradition: Northern India, Pahari Kingdoms (Kangra / Guler style). Period: c. 1750–1760 (CMA 1936.685, CC0 Open Access). Origin: Himalayan Foothills (Himachal Pradesh / Punjab Hills). Zone: Zone 2: Indian Miniature Painting. Technique: Opaque watercolour and gold on paper. Created in the western Himalayan hill states (*Pahar*), Pahari miniatures replace stiff court formality with lyrical fluid contours, tender pastel greens and whites, blossoming forest bowers, and deeply poetic *Bhakti* depictions of Radha and Krishna. Significance: Highlights the pinnacle of poetic lyricism and delicate natural line harmony in North Indian hill-state painting. Tamil summary: இமயமலை அடிவார பஹாரி அரசுகளில் உருவான காங்க்ரா-குலேர் நுண்ணோவியம். மென்மையான பச்சை இயற்கைச் சூழலும் ராதா-கிருஷ்ண பக்தி உணர்வும் மென் கோடுகளில் வெளிப்படுகின்றன. Source: CMA Open Access (CC0 1.0).",
+      "englishDescription": "Created in the western Himalayan hill states (*Pahar*), Pahari miniatures replace stiff court formality with lyrical fluid contours, tender pastel greens and whites, blossoming forest bowers, and deeply poetic *Bhakti* depictions of Radha and Krishna.",
+      "tamilDescription": "இமயமலை அடிவார பஹாரி அரசுகளில் உருவான காங்க்ரா-குலேர் நுண்ணோவியம். மென்மையான பச்சை இயற்கைச் சூழலும் ராதா-கிருஷ்ண பக்தி உணர்வும் மென் கோடுகளில் வெளிப்படுகின்றன.",
+      "imagePath": "/assets/museum/national-art-gallery/miniature-painting/nag_miniature_pahari_001.webp",
+      "sourceUrl": "https://clevelandart.org/art/1936.685",
+      "license": "CC0 1.0"
+    },
+    {
+      "docId": "nag_miniature_deccan_001",
+      "exhibitId": "nag_miniature_deccan_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "miniature-painting",
+      "zoneName": "Zone 2: Indian Miniature Painting",
+      "title": "A Prince Riding a Composite Elephant",
+      "tamilTitle": "தக்காண நுண்ணோவியம் — கூட்டு உருவ யானை மீது இளவரசர்",
+      "artistOrTradition": "Golconda School, Deccan Sultanates",
+      "period": "c. 1590 (CMA 2013.282, CC0 Open Access)",
+      "technique": "Ink, gold, and light opaque wash on paper",
+      "keywords": [
+        "deccan miniature",
+        "golconda",
+        "bijapur",
+        "composite elephant",
+        "miniature painting"
+      ],
+      "relatedExhibits": [
+        "nag_miniature_mughal_001",
+        "nag_miniature_rajasthani_001",
+        "nag_kalamkari_001"
+      ],
+      "sourceFactsText": "A Prince Riding a Composite Elephant (தக்காண நுண்ணோவியம் — கூட்டு உருவ யானை மீது இளவரசர்). Artist/Tradition: Golconda School, Deccan Sultanates. Period: c. 1590 (CMA 2013.282, CC0 Open Access). Origin: Golconda, Deccan Plateau (Telangana / Maharashtra / Karnataka). Zone: Zone 2: Indian Miniature Painting. Technique: Ink, gold, and light opaque wash on paper. Deccan miniatures from Golconda and Bijapur stand apart from northern Mughal art through fantasy, poetic geometry, and luminous mauve-and-gold palettes. Here an entire elephant is ingeniously composed of intertwined mythical beasts, deer, birds, and human acrobats carrying a princely rider. Significance: Showcases the imaginative Sufi-Persian and South Indian fusion distinctive to early Deccan Sultanate ateliers. Tamil summary: கோல்கொண்டா தக்காண அரசவையில் வரையப்பட்ட கற்பனை வளம் மிக்க நுண்ணோவியம். பல விலங்குகள், பறவைகள் மற்றும் மனித உருவங்கள் பின்னிப் பிணைந்து ஒரு யானையாக அமைக்கப்பட்டுள்ளன. Source: CMA Open Access (CC0 1.0).",
+      "englishDescription": "Deccan miniatures from Golconda and Bijapur stand apart from northern Mughal art through fantasy, poetic geometry, and luminous mauve-and-gold palettes. Here an entire elephant is ingeniously composed of intertwined mythical beasts, deer, birds, and human acrobats carrying a princely rider.",
+      "tamilDescription": "கோல்கொண்டா தக்காண அரசவையில் வரையப்பட்ட கற்பனை வளம் மிக்க நுண்ணோவியம். பல விலங்குகள், பறவைகள் மற்றும் மனித உருவங்கள் பின்னிப் பிணைந்து ஒரு யானையாக அமைக்கப்பட்டுள்ளன.",
+      "imagePath": "/assets/museum/national-art-gallery/miniature-painting/nag_miniature_deccan_001.webp",
+      "sourceUrl": "https://clevelandart.org/art/2013.282",
+      "license": "CC0 1.0"
+    },
+    {
+      "docId": "nag_miniature_rajasthani_001",
+      "exhibitId": "nag_miniature_rajasthani_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "miniature-painting",
+      "zoneName": "Zone 2: Indian Miniature Painting",
+      "title": "Shri Raga, from a Ragamala (Garland of Melodies)",
+      "tamilTitle": "ராஜஸ்தானி ராகமாலா நுண்ணோவியம் — ஸ்ரீ ராகம்",
+      "artistOrTradition": "Rajasthani Court Atelier (Northwestern India)",
+      "period": "c. 1695 (CMA 1931.451, CC0 Open Access)",
+      "technique": "Opaque watercolour, saffron yellow margin border, and gold on paper",
+      "keywords": [
+        "rajasthani miniature",
+        "ragamala",
+        "shri raga",
+        "rajasthan",
+        "miniature painting"
+      ],
+      "relatedExhibits": [
+        "nag_miniature_rajput_001",
+        "nag_miniature_pahari_001",
+        "nag_heritage_materials_001"
+      ],
+      "sourceFactsText": "Shri Raga, from a Ragamala (Garland of Melodies) (ராஜஸ்தானி ராகமாலா நுண்ணோவியம் — ஸ்ரீ ராகம்). Artist/Tradition: Rajasthani Court Atelier (Northwestern India). Period: c. 1695 (CMA 1931.451, CC0 Open Access). Origin: Rajasthan (Malwa / Bundi / Amber tradition). Zone: Zone 2: Indian Miniature Painting. Technique: Opaque watercolour, saffron yellow margin border, and gold on paper. *Ragamala* ('Garland of Melodies') paintings visualize classical Hindustani musical modes (*ragas*) as royal garden scenes with musicians, architecture, season, and time of day. Bright lapis blues, saffron yellow frames, and crisp geometric pavilions exemplify classic Rajasthani colour intensity. Significance: Unique Indian synesthetic art tradition translating acoustic melody, season (*rasa*), and poetry into luminous miniature geometry. Tamil summary: இந்துஸ்தானி இசை ராகங்களை காட்சி ஓவியமாகப் படைக்கும் 'ராகமாலா' மரபின் ராஜஸ்தானி நுண்ணோவியம். ஆழ்ந்த நீலம் மற்றும் மஞ்சள் வண்ணங்களுடன் இசைக்கலைஞர்கள் சித்தரிக்கப்பட்டுள்ளனர். Source: CMA Open Access (CC0 1.0).",
+      "englishDescription": "*Ragamala* ('Garland of Melodies') paintings visualize classical Hindustani musical modes (*ragas*) as royal garden scenes with musicians, architecture, season, and time of day. Bright lapis blues, saffron yellow frames, and crisp geometric pavilions exemplify classic Rajasthani colour intensity.",
+      "tamilDescription": "இந்துஸ்தானி இசை ராகங்களை காட்சி ஓவியமாகப் படைக்கும் 'ராகமாலா' மரபின் ராஜஸ்தானி நுண்ணோவியம். ஆழ்ந்த நீலம் மற்றும் மஞ்சள் வண்ணங்களுடன் இசைக்கலைஞர்கள் சித்தரிக்கப்பட்டுள்ளனர்.",
+      "imagePath": "/assets/museum/national-art-gallery/miniature-painting/nag_miniature_rajasthani_001.webp",
+      "sourceUrl": "https://clevelandart.org/art/1931.451",
+      "license": "CC0 1.0"
+    },
+    {
+      "docId": "nag_artist_ravi_varma_001",
+      "exhibitId": "nag_artist_ravi_varma_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "indian-artists",
+      "zoneName": "Zone 3: Famous Indian Artists",
+      "title": "Damayanti Vanavasa (Damayanti in Exile)",
+      "tamilTitle": "ராஜா ரவி வர்மா — தமயந்தி வனவாசம் (1894)",
+      "artistOrTradition": "Raja Ravi Varma (1848–1906)",
+      "period": "1894 (Public Domain Oil Painting)",
+      "technique": "Oil on canvas combining European academic chiaroscuro & perspective with Indian literary epics",
+      "keywords": [
+        "who was raja ravi varma",
+        "raja ravi varma",
+        "damayanti",
+        "famous indian artists",
+        "oil painting"
+      ],
+      "relatedExhibits": [
+        "nag_artist_amrita_shergil_001",
+        "nag_artist_abanindranath_001",
+        "nag_modern_pag_001"
+      ],
+      "sourceFactsText": "Damayanti Vanavasa (Damayanti in Exile) (ராஜா ரவி வர்மா — தமயந்தி வனவாசம் (1894)). Artist/Tradition: Raja Ravi Varma (1848–1906). Period: 1894 (Public Domain Oil Painting). Origin: Kilimanoor, Travancore (Kerala). Zone: Zone 3: Famous Indian Artists. Technique: Oil on canvas combining European academic chiaroscuro & perspective with Indian literary epics. Pioneer of modern Indian figurative art, Raja Ravi Varma mastered European academic oil painting and adapted it to Indian epics, literature, and regional attire. *Damayanti Vanavasa* (1894) portrays the Mahabharata heroine in luminous woodland light; through his Bombay lithographic press (founded 1894), Ravi Varma brought Indian fine art prints into everyday homes nationwide. Significance: Bridged classical Sanskrit epic narrative with academic oil technique and democratized visual art through popular color oleographs. Tamil summary: நவீன இந்திய ஓவியத்தின் முன்னோடியான ராஜா ரவி வர்மா (1848–1906) ஐரோப்பிய எண்ணெய் வண்ண நுட்பத்தில் இந்திய இதிகாசங்களையும் பாரம்பரிய உடைகளையும் உயிரோட்டமாக வடித்தார். Source: Wikimedia Commons (Public domain).",
+      "englishDescription": "Pioneer of modern Indian figurative art, Raja Ravi Varma mastered European academic oil painting and adapted it to Indian epics, literature, and regional attire. *Damayanti Vanavasa* (1894) portrays the Mahabharata heroine in luminous woodland light; through his Bombay lithographic press (founded 1894), Ravi Varma brought Indian fine art prints into everyday homes nationwide.",
+      "tamilDescription": "நவீன இந்திய ஓவியத்தின் முன்னோடியான ராஜா ரவி வர்மா (1848–1906) ஐரோப்பிய எண்ணெய் வண்ண நுட்பத்தில் இந்திய இதிகாசங்களையும் பாரம்பரிய உடைகளையும் உயிரோட்டமாக வடித்தார்.",
+      "imagePath": "/assets/museum/national-art-gallery/indian-artists/nag_artist_ravi_varma_001.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARaja_Ravi_Varma%2C_Damayanti_Vanavasa.jpg",
+      "license": "Public domain"
+    },
+    {
+      "docId": "nag_artist_amrita_shergil_001",
+      "exhibitId": "nag_artist_amrita_shergil_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "indian-artists",
+      "zoneName": "Zone 3: Famous Indian Artists",
+      "title": "Amrita Sher-Gil with 'South Indian Villagers Going to Market' (1937)",
+      "tamilTitle": "அம்ரிதா ஷெர்-கில் — தென்னிந்திய கிராம மக்கள் (1937 ஆவணப் படம்)",
+      "artistOrTradition": "Amrita Sher-Gil (1913–1941)",
+      "period": "1937 Archival Studio Photograph (Public Domain)",
+      "technique": "Archival studio documentation showing Sher-Gil before her bold Post-Impressionist / Ajanta-inspired oil canvas",
+      "keywords": [
+        "amrita shergil",
+        "famous indian artists",
+        "south indian villagers",
+        "modern indian painting"
+      ],
+      "relatedExhibits": [
+        "nag_artist_ravi_varma_001",
+        "nag_heritage_ajanta_001",
+        "nag_modern_pag_001"
+      ],
+      "sourceFactsText": "Amrita Sher-Gil with 'South Indian Villagers Going to Market' (1937) (அம்ரிதா ஷெர்-கில் — தென்னிந்திய கிராம மக்கள் (1937 ஆவணப் படம்)). Artist/Tradition: Amrita Sher-Gil (1913–1941). Period: 1937 Archival Studio Photograph (Public Domain). Origin: Budapest / Shimla / Lahore & South India travels. Zone: Zone 3: Famous Indian Artists. Technique: Archival studio documentation showing Sher-Gil before her bold Post-Impressionist / Ajanta-inspired oil canvas. Trained at the École des Beaux-Arts in Paris before traveling across South India (including Cochin, Cape Comorin, and Madurai) in 1936–37, Amrita Sher-Gil forged an austere, deeply empathetic modernist visual language—fusing Gauguin-esque color planes and Cezannesque form with Ajanta stillness and everyday rural Indian dignity. Significance: Heralded by modern Indian art historians as the pivotal bridge between European Post-Impressionism, Ajanta monumentality, and Indian modernism. Tamil summary: பாரிஸில் கலை பயின்று 1936–37-இல் தென்னிந்தியா முழுவதும் பயணம் செய்த அம்ரிதா ஷெர்-கில் (1913–1941), இந்தியக் கிராம மக்களின் வாழ்வியலை நவீன எண்ணெய் ஓவியங்களில் அழுத்தமாகப் பதிவு செய்தார். Source: Wikimedia Commons (Public domain).",
+      "englishDescription": "Trained at the École des Beaux-Arts in Paris before traveling across South India (including Cochin, Cape Comorin, and Madurai) in 1936–37, Amrita Sher-Gil forged an austere, deeply empathetic modernist visual language—fusing Gauguin-esque color planes and Cezannesque form with Ajanta stillness and everyday rural Indian dignity.",
+      "tamilDescription": "பாரிஸில் கலை பயின்று 1936–37-இல் தென்னிந்தியா முழுவதும் பயணம் செய்த அம்ரிதா ஷெர்-கில் (1913–1941), இந்தியக் கிராம மக்களின் வாழ்வியலை நவீன எண்ணெய் ஓவியங்களில் அழுத்தமாகப் பதிவு செய்தார்.",
+      "imagePath": "/assets/museum/national-art-gallery/indian-artists/nag_artist_amrita_shergil_001.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAmrita_Sher-Gil_painting_South_Indian_Villagers_Going_to_Market_1937_Simla.jpg",
+      "license": "Public domain"
+    },
+    {
+      "docId": "nag_artist_abanindranath_001",
+      "exhibitId": "nag_artist_abanindranath_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "indian-artists",
+      "zoneName": "Zone 3: Famous Indian Artists",
+      "title": "The Victory of Buddha (1914)",
+      "tamilTitle": "அபநீந்திரநாத் தாகூர் — புத்தரின் வெற்றி (1914)",
+      "artistOrTradition": "Abanindranath Tagore (1871–1951)",
+      "period": "1914 (Public Domain Wash Watercolour)",
+      "technique": "Japanese *morotai* / Bengal wash watercolour and tempera on paper",
+      "keywords": [
+        "abanindranath tagore",
+        "bengal school",
+        "wash technique",
+        "famous indian artists",
+        "buddha"
+      ],
+      "relatedExhibits": [
+        "nag_artist_nandalal_bose_001",
+        "nag_modern_bengal_001",
+        "nag_modern_venkatappa_001"
+      ],
+      "sourceFactsText": "The Victory of Buddha (1914) (அபநீந்திரநாத் தாகூர் — புத்தரின் வெற்றி (1914)). Artist/Tradition: Abanindranath Tagore (1871–1951). Period: 1914 (Public Domain Wash Watercolour). Origin: Jorasanko, Kolkata (Bengal School Founder). Zone: Zone 3: Famous Indian Artists. Technique: Japanese *morotai* / Bengal wash watercolour and tempera on paper. Principal founder of the Bengal School of Art and visionary of India's cultural renaissance (*Swadeshi* art movement), Abanindranath Tagore rejected heavy academic Victorian oil modelling. Combining Mughal/Pahari delicacy with luminous wet-wash layers learned partly from Japanese artist Yokoyama Taikan, he created contemplative silhouettes bathed in poetic twilight. Significance: Catalyzed the Bengal School revival across Santiniketan, Madras, Lucknow, and Lahore art institutions. Tamil summary: வங்காளக் கலைப்பள்ளியின் (Bengal School) நிறுவனரான அபநீந்திரநாத் தாகூர் (1871–1951), ஜப்பானிய நீர்வண்ணக் கழுவல் நுட்பத்தையும் இந்திய மரபுக் கோடுகளையும் இணைத்து புதிய தேசிய ஓவியப் பாணியை உருவாக்கினார். Source: Wikimedia Commons (Public domain).",
+      "englishDescription": "Principal founder of the Bengal School of Art and visionary of India's cultural renaissance (*Swadeshi* art movement), Abanindranath Tagore rejected heavy academic Victorian oil modelling. Combining Mughal/Pahari delicacy with luminous wet-wash layers learned partly from Japanese artist Yokoyama Taikan, he created contemplative silhouettes bathed in poetic twilight.",
+      "tamilDescription": "வங்காளக் கலைப்பள்ளியின் (Bengal School) நிறுவனரான அபநீந்திரநாத் தாகூர் (1871–1951), ஜப்பானிய நீர்வண்ணக் கழுவல் நுட்பத்தையும் இந்திய மரபுக் கோடுகளையும் இணைத்து புதிய தேசிய ஓவியப் பாணியை உருவாக்கினார்.",
+      "imagePath": "/assets/museum/national-art-gallery/indian-artists/nag_artist_abanindranath_001.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAbanindranath_Tagore_-_The_Victory_of_Buddha%2C_1914.jpg",
+      "license": "Public domain"
+    },
+    {
+      "docId": "nag_artist_jamini_roy_001",
+      "exhibitId": "nag_artist_jamini_roy_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "indian-artists",
+      "zoneName": "Zone 3: Famous Indian Artists",
+      "title": "Untitled (Seated Cat)",
+      "tamilTitle": "ஜாமினி ராய் — பூனை (காளிகட் நாட்டுப்புற நவீனத்துவம்)",
+      "artistOrTradition": "Jamini Roy (1887–1972)",
+      "period": "Mid-20th Century Work (Wikimedia CC BY-SA 2.0)",
+      "technique": "Tempera with handmade mineral/earth pigments, bold continuous black contours, flat decorative fills",
+      "keywords": [
+        "jamini roy",
+        "famous indian artists",
+        "kalighat",
+        "folk modernism",
+        "tempera"
+      ],
+      "relatedExhibits": [
+        "nag_madhubani_001",
+        "nag_pattachitra_001",
+        "nag_artist_nandalal_bose_001"
+      ],
+      "sourceFactsText": "Untitled (Seated Cat) (ஜாமினி ராய் — பூனை (காளிகட் நாட்டுப்புற நவீனத்துவம்)). Artist/Tradition: Jamini Roy (1887–1972). Period: Mid-20th Century Work (Wikimedia CC BY-SA 2.0). Origin: Beliatore & Kolkata, West Bengal. Zone: Zone 3: Famous Indian Artists. Technique: Tempera with handmade mineral/earth pigments, bold continuous black contours, flat decorative fills. Although trained in Western academic portraiture, Jamini Roy turned away from oil paints around 1925 to study Kalighat *pat* scroll painters and Bankura folk terracotta. Using sweeping calligraphic black brush outlines, simplified almond eyes, and earthy local pigments bound with tamarind glue, he invented an immediately recognizable modern Indian vernacular. Significance: Transformed regional Bengali folk idioms into bold geometric modernism; honored with the Padma Bhushan (1954). Tamil summary: காளிகட் பட ஓவியங்கள் மற்றும் வங்காள நாட்டுப்புறச் சிற்பங்களால் ஈர்க்கப்பட்ட ஜாமினி ராய் (1887–1972), தடித்த கருப்புக் கோடுகளும் இயற்கை மண் வண்ணங்களும் கொண்ட தனித்துவ நவீன ஓவியப் பாணியை உருவாக்கினார். Source: Wikimedia Commons (CC BY-SA 2.0).",
+      "englishDescription": "Although trained in Western academic portraiture, Jamini Roy turned away from oil paints around 1925 to study Kalighat *pat* scroll painters and Bankura folk terracotta. Using sweeping calligraphic black brush outlines, simplified almond eyes, and earthy local pigments bound with tamarind glue, he invented an immediately recognizable modern Indian vernacular.",
+      "tamilDescription": "காளிகட் பட ஓவியங்கள் மற்றும் வங்காள நாட்டுப்புறச் சிற்பங்களால் ஈர்க்கப்பட்ட ஜாமினி ராய் (1887–1972), தடித்த கருப்புக் கோடுகளும் இயற்கை மண் வண்ணங்களும் கொண்ட தனித்துவ நவீன ஓவியப் பாணியை உருவாக்கினார்.",
+      "imagePath": "/assets/museum/national-art-gallery/indian-artists/nag_artist_jamini_roy_001.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AUntitled_%28Cat%29_by_Jamini_Roy.jpg",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "docId": "nag_artist_nandalal_bose_001",
+      "exhibitId": "nag_artist_nandalal_bose_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "indian-artists",
+      "zoneName": "Zone 3: Famous Indian Artists",
+      "title": "Untitled Brush Study ('To M. Patel')",
+      "tamilTitle": "நந்தலால் போஸ் — மை மற்றும் வண்ணக் கோட்டு ஓவியம்",
+      "artistOrTradition": "Nandalal Bose (1882–1966)",
+      "period": "20th Century Work (Wikimedia CC BY-SA 2.0)",
+      "technique": "Sumi ink & gouache calligraphic brush study on tinted paper",
+      "keywords": [
+        "nandalal bose",
+        "santiniketan",
+        "famous indian artists",
+        "bengal school",
+        "constitution"
+      ],
+      "relatedExhibits": [
+        "nag_artist_abanindranath_001",
+        "nag_modern_rabindranath_001",
+        "nag_heritage_ajanta_001"
+      ],
+      "sourceFactsText": "Untitled Brush Study ('To M. Patel') (நந்தலால் போஸ் — மை மற்றும் வண்ணக் கோட்டு ஓவியம்). Artist/Tradition: Nandalal Bose (1882–1966). Period: 20th Century Work (Wikimedia CC BY-SA 2.0). Origin: Santiniketan (Kala Bhavana), West Bengal. Zone: Zone 3: Famous Indian Artists. Technique: Sumi ink & gouache calligraphic brush study on tinted paper. Principal of Kala Bhavana at Rabindranath Tagore's Visva-Bharati (Santiniketan), Nandalal Bose was Abanindranath Tagore's foremost disciple. Bridging Ajanta linework, Japanese *sumi* brushwork, and rural Indian life—such as his celebrated Haripura Congress posters (1937–38) and original illuminated artwork for the Constitution of India (1950)—Bose shaped modern Indian art pedagogy. Significance: Architect of Indian modern art education at Santiniketan and chief illustrator of the original calligraphic Constitution of India. Tamil summary: சாந்திநிகேதன் கலாபவனின் முதல்வராகப் பணியாற்றிய நந்தலால் போஸ் (1882–1966), அஜந்தா கோட்டோவிய மரபையும் எளிமையான கிராமியத் தூரிகை ஓவியத்தையும் வளர்த்தெடுத்தார்; இந்திய அரசியலமைப்பு நூலின் ஓவியங்களை வடிவமைத்தார். Source: Wikimedia Commons (CC BY-SA 2.0).",
+      "englishDescription": "Principal of Kala Bhavana at Rabindranath Tagore's Visva-Bharati (Santiniketan), Nandalal Bose was Abanindranath Tagore's foremost disciple. Bridging Ajanta linework, Japanese *sumi* brushwork, and rural Indian life—such as his celebrated Haripura Congress posters (1937–38) and original illuminated artwork for the Constitution of India (1950)—Bose shaped modern Indian art pedagogy.",
+      "tamilDescription": "சாந்திநிகேதன் கலாபவனின் முதல்வராகப் பணியாற்றிய நந்தலால் போஸ் (1882–1966), அஜந்தா கோட்டோவிய மரபையும் எளிமையான கிராமியத் தூரிகை ஓவியத்தையும் வளர்த்தெடுத்தார்; இந்திய அரசியலமைப்பு நூலின் ஓவியங்களை வடிவமைத்தார்.",
+      "imagePath": "/assets/museum/national-art-gallery/indian-artists/nag_artist_nandalal_bose_001.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AUntitled_by_Nandalal_Bose.jpg",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "docId": "nag_modern_bengal_001",
+      "exhibitId": "nag_modern_bengal_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "modern-contemporary",
+      "zoneName": "Zone 4: Modern & Contemporary Indian Art",
+      "title": "Meeting at the Staircase (Bengal School Modernism)",
+      "tamilTitle": "ககனேந்திரநாத் தாகூர் — படிக்கட்டில் சந்திப்பு (1920–25)",
+      "artistOrTradition": "Gaganendranath Tagore (1867–1938) — Bengal School Pioneer",
+      "period": "c. 1920–1925 (Public Domain, Victoria Memorial Hall)",
+      "technique": "Watercolour & ink on paper exploring geometric Cubist light refraction",
+      "keywords": [
+        "what are the characteristics of the bengal school",
+        "bengal school",
+        "gaganendranath tagore",
+        "cubism",
+        "modern indian art"
+      ],
+      "relatedExhibits": [
+        "nag_artist_abanindranath_001",
+        "nag_modern_rabindranath_001",
+        "nag_modern_pag_001"
+      ],
+      "sourceFactsText": "Meeting at the Staircase (Bengal School Modernism) (ககனேந்திரநாத் தாகூர் — படிக்கட்டில் சந்திப்பு (1920–25)). Artist/Tradition: Gaganendranath Tagore (1867–1938) — Bengal School Pioneer. Period: c. 1920–1925 (Public Domain, Victoria Memorial Hall). Origin: Kolkata, West Bengal (co-founder, Indian Society of Oriental Art). Zone: Zone 4: Modern & Contemporary Indian Art. Technique: Watercolour & ink on paper exploring geometric Cubist light refraction. Elder brother of Abanindranath Tagore and co-founder of the Indian Society of Oriental Art (1907), Gaganendranath Tagore moved beyond nostalgic wash revivalism in the 1920s to invent India's earliest Cubist-inspired spatial abstractions—fracturing staircases, shadows, and nocturnal interiors with poetic chiaroscuro. Significance: Marks the pivotal moment in early 20th-century Calcutta when Bengal School aestheticism opened toward international avant-garde abstraction. Tamil summary: அபநீந்திரநாத் தாகூரின் மூத்த சகோதரரான ககனேந்திரநாத் தாகூர் (1867–1938), வங்காளக் கலைப்பள்ளியின் எல்லைகளை விரிவுபடுத்தி இந்தியாவின் தொடக்ககால கியூபிச (Cubist) ஒளி-நிழல் வடிவியல் ஓவியங்களைப் படைத்தார். Source: Wikimedia Commons (Public domain).",
+      "englishDescription": "Elder brother of Abanindranath Tagore and co-founder of the Indian Society of Oriental Art (1907), Gaganendranath Tagore moved beyond nostalgic wash revivalism in the 1920s to invent India's earliest Cubist-inspired spatial abstractions—fracturing staircases, shadows, and nocturnal interiors with poetic chiaroscuro.",
+      "tamilDescription": "அபநீந்திரநாத் தாகூரின் மூத்த சகோதரரான ககனேந்திரநாத் தாகூர் (1867–1938), வங்காளக் கலைப்பள்ளியின் எல்லைகளை விரிவுபடுத்தி இந்தியாவின் தொடக்ககால கியூபிச (Cubist) ஒளி-நிழல் வடிவியல் ஓவியங்களைப் படைத்தார்.",
+      "imagePath": "/assets/museum/national-art-gallery/modern-contemporary/nag_modern_bengal_001.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGaganendranath_Tagore_-_Meeting_at_the_Staircase_-_Google_Art_Project.jpg",
+      "license": "Public domain"
+    },
+    {
+      "docId": "nag_modern_rabindranath_001",
+      "exhibitId": "nag_modern_rabindranath_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "modern-contemporary",
+      "zoneName": "Zone 4: Modern & Contemporary Indian Art",
+      "title": "A Human Face (Modern Indian Expressionism)",
+      "tamilTitle": "ரவீந்திரநாத் தாகூர் — மனித முகம் (நவீன வெளிப்பாட்டு ஓவியம்)",
+      "artistOrTradition": "Rabindranath Tagore (1861–1941)",
+      "period": "c. 1930s (Public Domain, Indian Museum Kolkata)",
+      "technique": "Coloured inks, crayon/pastel & uninhibited calligraphic linework on paper",
+      "keywords": [
+        "rabindranath tagore",
+        "modern indian painting",
+        "expressionism",
+        "santiniketan"
+      ],
+      "relatedExhibits": [
+        "nag_modern_bengal_001",
+        "nag_artist_nandalal_bose_001",
+        "nag_modern_pag_001"
+      ],
+      "sourceFactsText": "A Human Face (Modern Indian Expressionism) (ரவீந்திரநாத் தாகூர் — மனித முகம் (நவீன வெளிப்பாட்டு ஓவியம்)). Artist/Tradition: Rabindranath Tagore (1861–1941). Period: c. 1930s (Public Domain, Indian Museum Kolkata). Origin: Santiniketan & Kolkata, West Bengal. Zone: Zone 4: Modern & Contemporary Indian Art. Technique: Coloured inks, crayon/pastel & uninhibited calligraphic linework on paper. Taking up visual art systematically in his late sixties after crossing out Bengali poetry lines into rhythmic creatures, Nobel laureate Rabindranath Tagore created over 2,000 raw, unacademic modernist paintings. Exhibited in Paris, Berlin, London, and Moscow (1930), his brooding faces broke entirely from conventional mythological illustration. Significance: Credited by Indian art historians as the true liberation of personal expressionist modernism in India. Tamil summary: நோபல் பரிசு பெற்ற கவிஞர் ரவீந்திரநாத் தாகூர் (1861–1941) தமது அறுபதுகளில் வரையத் தொடங்கிய வெளிப்பாட்டு நவீன ஓவியம். மரபான விதிகளை உடைத்த நேரடி உணர்ச்சி முகபாவனைகள் இதன் சிறப்பு. Source: Wikimedia Commons (Public domain).",
+      "englishDescription": "Taking up visual art systematically in his late sixties after crossing out Bengali poetry lines into rhythmic creatures, Nobel laureate Rabindranath Tagore created over 2,000 raw, unacademic modernist paintings. Exhibited in Paris, Berlin, London, and Moscow (1930), his brooding faces broke entirely from conventional mythological illustration.",
+      "tamilDescription": "நோபல் பரிசு பெற்ற கவிஞர் ரவீந்திரநாத் தாகூர் (1861–1941) தமது அறுபதுகளில் வரையத் தொடங்கிய வெளிப்பாட்டு நவீன ஓவியம். மரபான விதிகளை உடைத்த நேரடி உணர்ச்சி முகபாவனைகள் இதன் சிறப்பு.",
+      "imagePath": "/assets/museum/national-art-gallery/modern-contemporary/nag_modern_rabindranath_001.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AA_human_face%2C_painting_by_Rabindranath_Tagore%2C_Indian_Museum%2C_Kolkata.jpg",
+      "license": "Public domain"
+    },
+    {
+      "docId": "nag_modern_venkatappa_001",
+      "exhibitId": "nag_modern_venkatappa_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "modern-contemporary",
+      "zoneName": "Zone 4: Modern & Contemporary Indian Art",
+      "title": "Burning of Lanka (South Indian–Bengal School Synthesis)",
+      "tamilTitle": "கே. வெங்கடப்பா — இலங்கா தகனம் (1914)",
+      "artistOrTradition": "K. Venkatappa (1886–1965) — Madras–Mysore–Bengal School",
+      "period": "1914 (Public Domain, Mysore/Bengal Movement)",
+      "technique": "Watercolour and gold-accented fine miniature brushwork on paper",
+      "keywords": [
+        "venkatappa",
+        "bengal school",
+        "mysore",
+        "modern indian painting",
+        "ramayana"
+      ],
+      "relatedExhibits": [
+        "nag_mysore_001",
+        "nag_artist_abanindranath_001",
+        "nag_heritage_ajanta_001"
+      ],
+      "sourceFactsText": "Burning of Lanka (South Indian–Bengal School Synthesis) (கே. வெங்கடப்பா — இலங்கா தகனம் (1914)). Artist/Tradition: K. Venkatappa (1886–1965) — Madras–Mysore–Bengal School. Period: 1914 (Public Domain, Mysore/Bengal Movement). Origin: Mysore (Karnataka) & Kolkata (Shantiniketan/Calcutta). Zone: Zone 4: Modern & Contemporary Indian Art. Technique: Watercolour and gold-accented fine miniature brushwork on paper. Descended from a hereditary family of Mysore court painters and sent to study under Abanindranath Tagore in Calcutta, K. Venkatappa fused hereditary South Indian jewel-like miniature precision with Bengal School dramatic atmosphere—seen vividly as Hanuman leaps above blazing golden battlements in *Burning of Lanka* (1914). Significance: Connects South Indian Mysore miniature discipline directly to early 20th-century Pan-Indian modernism. Tamil summary: மைசூர் அரசவை ஓவியக் குடும்பத்தைச் சேர்ந்த கே. வெங்கடப்பா (1886–1965), அபநீந்திரநாத் தாகூரிடம் பயின்று தென்னிந்திய நுண்ணோவியத் துல்லியத்தையும் வங்காளப் பாணி ஒளி உணர்வையும் இணைத்தார். Source: Wikimedia Commons (Public domain).",
+      "englishDescription": "Descended from a hereditary family of Mysore court painters and sent to study under Abanindranath Tagore in Calcutta, K. Venkatappa fused hereditary South Indian jewel-like miniature precision with Bengal School dramatic atmosphere—seen vividly as Hanuman leaps above blazing golden battlements in *Burning of Lanka* (1914).",
+      "tamilDescription": "மைசூர் அரசவை ஓவியக் குடும்பத்தைச் சேர்ந்த கே. வெங்கடப்பா (1886–1965), அபநீந்திரநாத் தாகூரிடம் பயின்று தென்னிந்திய நுண்ணோவியத் துல்லியத்தையும் வங்காளப் பாணி ஒளி உணர்வையும் இணைத்தார்.",
+      "imagePath": "/assets/museum/national-art-gallery/modern-contemporary/nag_modern_venkatappa_001.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABurning_of_Lanka.jpg",
+      "license": "Public domain"
+    },
+    {
+      "docId": "nag_modern_pag_001",
+      "exhibitId": "nag_modern_pag_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "modern-contemporary",
+      "zoneName": "Zone 4: Modern & Contemporary Indian Art",
+      "title": "Progressive Artists' Group & Contemporary Indian Visual Art",
+      "tamilTitle": "முற்போக்குக் கலைஞர்கள் குழு மற்றும் சமகால இந்தியக் கலை",
+      "artistOrTradition": "Indian Modern & Contemporary Historiography (1947–Present)",
+      "period": "1947–Present (Curatorial Synthesis Panel)",
+      "technique": "Curatorial comparative historiography panel (Oil abstraction, mixed-media, indigenous calligraphy & installation)",
+      "keywords": [
+        "progressive artists group",
+        "modern indian art",
+        "contemporary indian art",
+        "cholamandal",
+        "bengal school",
+        "pag"
+      ],
+      "relatedExhibits": [
+        "nag_modern_bengal_001",
+        "nag_modern_rabindranath_001",
+        "nag_artist_amrita_shergil_001"
+      ],
+      "sourceFactsText": "Progressive Artists' Group & Contemporary Indian Visual Art (முற்போக்குக் கலைஞர்கள் குழு மற்றும் சமகால இந்தியக் கலை). Artist/Tradition: Indian Modern & Contemporary Historiography (1947–Present). Period: 1947–Present (Curatorial Synthesis Panel). Origin: Bombay (PAG 1947), Baroda & Chennai (Cholamandal 1966). Zone: Zone 4: Modern & Contemporary Indian Art. Technique: Curatorial comparative historiography panel (Oil abstraction, mixed-media, indigenous calligraphy & installation). Founded in Bombay in 1947 just after Independence by F. N. Souza, S. H. Raza, M. F. Husain, K. H. Ara, H. A. Gade, and S. K. Bakre, the Progressive Artists' Group rejected revivalist nostalgia to fuse international post-war modernism with Indian colour, *bindu* geometry, and social realism. From 1966 onward, K. C. S. Paniker and Chennai's Cholamandal Artists' Village pioneered southern abstract calligraphy, sculptural metal relief, and global contemporary art. Significance: Documents how Indian visual art evolved across colonial academicism, Bengal nationalism, post-Independence Progressive Modernism, and Chennai's Cholamandal movement. Tamil summary: 1947-இல் மும்பையில் உருவான முற்போக்குக் கலைஞர்கள் குழுவும் (PAG), 1966-இல் சென்னையில் கே.சி.எஸ். பணிக்கர் தொடங்கிய சோழமண்டலம் கலைஞர்கள் கிராமமும் நவீன மற்றும் சமகால இந்திய ஓவிய-சிற்பப் போக்குகளுக்கு அடித்தளமிட்டன. Source: Virtual Museum Curatorial Chart (CC BY 4.0).",
+      "englishDescription": "Founded in Bombay in 1947 just after Independence by F. N. Souza, S. H. Raza, M. F. Husain, K. H. Ara, H. A. Gade, and S. K. Bakre, the Progressive Artists' Group rejected revivalist nostalgia to fuse international post-war modernism with Indian colour, *bindu* geometry, and social realism. From 1966 onward, K. C. S. Paniker and Chennai's Cholamandal Artists' Village pioneered southern abstract calligraphy, sculptural metal relief, and global contemporary art.",
+      "tamilDescription": "1947-இல் மும்பையில் உருவான முற்போக்குக் கலைஞர்கள் குழுவும் (PAG), 1966-இல் சென்னையில் கே.சி.எஸ். பணிக்கர் தொடங்கிய சோழமண்டலம் கலைஞர்கள் கிராமமும் நவீன மற்றும் சமகால இந்திய ஓவிய-சிற்பப் போக்குகளுக்கு அடித்தளமிட்டன.",
+      "imagePath": "/assets/museum/national-art-gallery/modern-contemporary/nag_modern_pag_001.webp",
+      "sourceUrl": "https://govtmuseumchennai.org",
+      "license": "CC BY 4.0"
+    },
+    {
+      "docId": "nag_sculpture_bronze_001",
+      "exhibitId": "nag_sculpture_bronze_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "sculpture-heritage",
+      "zoneName": "Zone 5: Indian Sculpture & Artistic Heritage",
+      "title": "Chola Bronze Tradition: Shiva and Parvati",
+      "tamilTitle": "சோழர் கால வெண்கலச் சிற்பம் — சிவன் மற்றும் பார்வதி",
+      "artistOrTradition": "South India, Tamil Nadu, Chola Period Bronze Guild",
+      "period": "c. 1020–1040 CE (CMA 1961.94, CC0 Open Access)",
+      "technique": "Solid lost-wax casting (*madhuchishtha vidhana* / *cire-perdue*) in sacred five-metal bronze (*panchaloha* / copper alloy)",
+      "keywords": [
+        "historical importance of indian bronze sculpture",
+        "chola bronze",
+        "bronze sculpture",
+        "panchaloha",
+        "lost wax"
+      ],
+      "relatedExhibits": [
+        "nag_heritage_temple_001",
+        "nag_sculpture_stone_001",
+        "nag_tanjore_001"
+      ],
+      "sourceFactsText": "Chola Bronze Tradition: Shiva and Parvati (சோழர் கால வெண்கலச் சிற்பம் — சிவன் மற்றும் பார்வதி). Artist/Tradition: South India, Tamil Nadu, Chola Period Bronze Guild. Period: c. 1020–1040 CE (CMA 1961.94, CC0 Open Access). Origin: Viracholan / Thanjavur region, Tamil Nadu. Zone: Zone 5: Indian Sculpture & Artistic Heritage. Technique: Solid lost-wax casting (*madhuchishtha vidhana* / *cire-perdue*) in sacred five-metal bronze (*panchaloha* / copper alloy). Complementing the 3D Nataraja and Somaskanda exhibits inside the Main and Archaeology galleries, this 11th-century Chola bronze pair illustrates the masterworks of Tamil Nadu's temple processional bronzes (*utsava murtis*). Sculpted first in beeswax, encased in Kaveri river clay, and cast in molten bronze, figures balance weightless grace, braided crownwork (*jatamakuta*), and quiet spiritual intimacy. Significance: Demonstrates why South Indian Chola bronzes represent a pinnacle of world metallurgy and sacred processional sculpture. Tamil summary: கி.பி. 1020–1040 காலப்பகுதியைச் சேர்ந்த தமிழ்நாடு சோழர் கால 'மதுச்சிஷ்ட விதானம்' (மெழுகு இழப்பு முறை) வெண்கலச் சிற்பம். சிவனும் பார்வதியும் அழகிய அணிகலன்களுடனும் சமநிலைப் பொலிவுடனும் வடிக்கப்பட்டுள்ளனர். Source: CMA Open Access (CC0 1.0).",
+      "englishDescription": "Complementing the 3D Nataraja and Somaskanda exhibits inside the Main and Archaeology galleries, this 11th-century Chola bronze pair illustrates the masterworks of Tamil Nadu's temple processional bronzes (*utsava murtis*). Sculpted first in beeswax, encased in Kaveri river clay, and cast in molten bronze, figures balance weightless grace, braided crownwork (*jatamakuta*), and quiet spiritual intimacy.",
+      "tamilDescription": "கி.பி. 1020–1040 காலப்பகுதியைச் சேர்ந்த தமிழ்நாடு சோழர் கால 'மதுச்சிஷ்ட விதானம்' (மெழுகு இழப்பு முறை) வெண்கலச் சிற்பம். சிவனும் பார்வதியும் அழகிய அணிகலன்களுடனும் சமநிலைப் பொலிவுடனும் வடிக்கப்பட்டுள்ளனர்.",
+      "imagePath": "/assets/museum/national-art-gallery/sculpture-heritage/nag_sculpture_bronze_001.webp",
+      "sourceUrl": "https://clevelandart.org/art/1961.94",
+      "license": "CC0 1.0"
+    },
+    {
+      "docId": "nag_sculpture_stone_001",
+      "exhibitId": "nag_sculpture_stone_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "sculpture-heritage",
+      "zoneName": "Zone 5: Indian Sculpture & Artistic Heritage",
+      "title": "Indian Stone Sculpture Tradition: Bodhisattva Lokeshvara",
+      "tamilTitle": "இந்தியக் கற்சிற்ப மரபு — போதிசத்துவர் லோகேஸ்வரர்",
+      "artistOrTradition": "Eastern India, Bihar, Pala Dynasty Stone Guild",
+      "period": "Late 11th Century CE (CMA 1991.155, CC0 Open Access)",
+      "technique": "Deeply undercut fine dark phyllite/schist stone carving with crisp architectural stele",
+      "keywords": [
+        "stone sculpture",
+        "indian sculpture",
+        "bodhisattva",
+        "shilpa shastra",
+        "pala"
+      ],
+      "relatedExhibits": [
+        "nag_heritage_ajanta_001",
+        "nag_sculpture_bronze_001",
+        "nag_heritage_temple_001"
+      ],
+      "sourceFactsText": "Indian Stone Sculpture Tradition: Bodhisattva Lokeshvara (இந்தியக் கற்சிற்ப மரபு — போதிசத்துவர் லோகேஸ்வரர்). Artist/Tradition: Eastern India, Bihar, Pala Dynasty Stone Guild. Period: Late 11th Century CE (CMA 1991.155, CC0 Open Access). Origin: Bihar / Eastern India (Pala School). Zone: Zone 5: Indian Sculpture & Artistic Heritage. Technique: Deeply undercut fine dark phyllite/schist stone carving with crisp architectural stele. Stone sculpture in India evolved across sandstone railings of Bharhut and Sanchi, limestone reliefs of Amaravati, granitic monoliths of Pallava Mahabalipuram, and deeply undercut black phyllite steles of the Pala dynasty. This compassionate Lokeshvara balances polished muscular volumes against intricately carved lotuses, miniature worshippers, and flame arches. Significance: Illustrates classical Indian iconographic proportion systems (*talamana*), lotus symbolism, and precision stone-chisel mastery. Tamil summary: கிழக்கு இந்தியாவின் பால வம்சக் காலக் கற்சிற்பம். நுண்ணிய கருங்கல்லில் போதிசத்துவர் லோகேஸ்வரர் மலர்ந்த தாமரைப் பீடத்தின் மீது மெருகேற்றப்பட்ட வடிவ நேர்த்தியுடன் செதுக்கப்பட்டுள்ளார். Source: CMA Open Access (CC0 1.0).",
+      "englishDescription": "Stone sculpture in India evolved across sandstone railings of Bharhut and Sanchi, limestone reliefs of Amaravati, granitic monoliths of Pallava Mahabalipuram, and deeply undercut black phyllite steles of the Pala dynasty. This compassionate Lokeshvara balances polished muscular volumes against intricately carved lotuses, miniature worshippers, and flame arches.",
+      "tamilDescription": "கிழக்கு இந்தியாவின் பால வம்சக் காலக் கற்சிற்பம். நுண்ணிய கருங்கல்லில் போதிசத்துவர் லோகேஸ்வரர் மலர்ந்த தாமரைப் பீடத்தின் மீது மெருகேற்றப்பட்ட வடிவ நேர்த்தியுடன் செதுக்கப்பட்டுள்ளார்.",
+      "imagePath": "/assets/museum/national-art-gallery/sculpture-heritage/nag_sculpture_stone_001.webp",
+      "sourceUrl": "https://clevelandart.org/art/1991.155",
+      "license": "CC0 1.0"
+    },
+    {
+      "docId": "nag_heritage_ajanta_001",
+      "exhibitId": "nag_heritage_ajanta_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "sculpture-heritage",
+      "zoneName": "Zone 5: Indian Sculpture & Artistic Heritage",
+      "title": "Ajanta Cave 1 Mural: Bodhisattva Padmapani",
+      "tamilTitle": "அஜந்தா குகை-1 சுவரோவியம் — பத்மபாணி போதிசத்துவர்",
+      "artistOrTradition": "Vakataka Court–Monastic Muralists (Ajanta Cave 1)",
+      "period": "c. 450–490 CE (Public Domain Heritage Photograph)",
+      "technique": "Dry-plaster *tempera* on clay, cow-dung, rice-husk & lime-washed basalt wall plaster with mineral pigments",
+      "keywords": [
+        "ajanta",
+        "padmapani",
+        "mural",
+        "lotus symbolism",
+        "bengal school",
+        "materials"
+      ],
+      "relatedExhibits": [
+        "nag_heritage_materials_001",
+        "nag_artist_abanindranath_001",
+        "nag_artist_nandalal_bose_001"
+      ],
+      "sourceFactsText": "Ajanta Cave 1 Mural: Bodhisattva Padmapani (அஜந்தா குகை-1 சுவரோவியம் — பத்மபாணி போதிசத்துவர்). Artist/Tradition: Vakataka Court–Monastic Muralists (Ajanta Cave 1). Period: c. 450–490 CE (Public Domain Heritage Photograph). Origin: Ajanta Caves, Aurangabad district, Maharashtra. Zone: Zone 5: Indian Sculpture & Artistic Heritage. Technique: Dry-plaster *tempera* on clay, cow-dung, rice-husk & lime-washed basalt wall plaster with mineral pigments. Hailed as the supreme fountainhead of South and East Asian classical painting, the 5th-century *Bodhisattva Padmapani* holding a blue lotus (*padma*) in Ajanta Cave 1 models volume not through harsh cast shadows, but through tender colour gradations and curving contour lines (*vartana*). Its quiet grace directly inspired the 20th-century Bengal School revival. Significance: UNESCO World Heritage classical Indian mural painting archetype defining lotus symbolism, meditative posture (*tribhanga*), and natural-earth tempera longevity. Tamil summary: கி.பி. 450–490 காலத்திய அஜந்தா குகை-1 சுவரோவியம். நீலத் தாமரையை ஏந்திய பத்மபாணி போதிசத்துவரின் கருணை முகபாவனையும் மென் வண்ணச் சாயல்களும் இந்தியச் செவ்வியல் ஓவியத்தின் உச்சமாகப் போற்றப்படுகின்றன. Source: Wikimedia Commons (Public domain).",
+      "englishDescription": "Hailed as the supreme fountainhead of South and East Asian classical painting, the 5th-century *Bodhisattva Padmapani* holding a blue lotus (*padma*) in Ajanta Cave 1 models volume not through harsh cast shadows, but through tender colour gradations and curving contour lines (*vartana*). Its quiet grace directly inspired the 20th-century Bengal School revival.",
+      "tamilDescription": "கி.பி. 450–490 காலத்திய அஜந்தா குகை-1 சுவரோவியம். நீலத் தாமரையை ஏந்திய பத்மபாணி போதிசத்துவரின் கருணை முகபாவனையும் மென் வண்ணச் சாயல்களும் இந்தியச் செவ்வியல் ஓவியத்தின் உச்சமாகப் போற்றப்படுகின்றன.",
+      "imagePath": "/assets/museum/national-art-gallery/sculpture-heritage/nag_heritage_ajanta_001.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABodhisattva_Padmapani%2C_cave_1%2C_Ajanta%2C_India.jpg",
+      "license": "Public domain"
+    },
+    {
+      "docId": "nag_heritage_temple_001",
+      "exhibitId": "nag_heritage_temple_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "sculpture-heritage",
+      "zoneName": "Zone 5: Indian Sculpture & Artistic Heritage",
+      "title": "Brihadishvara Temple Vimana Walls (Thanjavur Architecture)",
+      "tamilTitle": "தஞ்சை பெரிய கோயில் (பிரகதீஸ்வரர் ஆலயம்) சிற்பக் கட்டமைப்பு (1858)",
+      "artistOrTradition": "Rajaraja Chola I Guild / Photographed by Capt. Linnaeus Tripe (1858)",
+      "period": "Temple c. 1010 CE · Archival Plate 1858 (CMA 2020.210, CC0)",
+      "technique": "Monumental carved granite sanctuary tower (*vimana*) documented via historic 1858 waxed-paper negative",
+      "keywords": [
+        "brihadishvara",
+        "thanjavur",
+        "temple art",
+        "chola architecture",
+        "decorative traditions"
+      ],
+      "relatedExhibits": [
+        "nag_sculpture_bronze_001",
+        "nag_tanjore_001",
+        "nag_sculpture_stone_001"
+      ],
+      "sourceFactsText": "Brihadishvara Temple Vimana Walls (Thanjavur Architecture) (தஞ்சை பெரிய கோயில் (பிரகதீஸ்வரர் ஆலயம்) சிற்பக் கட்டமைப்பு (1858)). Artist/Tradition: Rajaraja Chola I Guild / Photographed by Capt. Linnaeus Tripe (1858). Period: Temple c. 1010 CE · Archival Plate 1858 (CMA 2020.210, CC0). Origin: Thanjavur, Tamil Nadu. Zone: Zone 5: Indian Sculpture & Artistic Heritage. Technique: Monumental carved granite sanctuary tower (*vimana*) documented via historic 1858 waxed-paper negative. Commissioned by Chola Emperor Rajaraja I around 1010 CE, the Brihadishvara temple rises over 60 metres in interlocking granite sculpted with rhythmic pilasters, niches (*devakoshthas*) of Shiva forms, *kudu* horseshoe dormer arches, and mythical *yali* guardian friezes. Captain Linnaeus Tripe's 1858 archival photograph preserves the monumental temple facade in pristine detail. Significance: Illustrates how Indian temple architecture integrates sculpture, decorative friezes (*makara*, *yali*, lotus moldings), and structural engineering into one unified sacred canvas. Tamil summary: கி.பி. 1010-இல் இராஜராஜ சோழனால் கட்டப்பட்ட தஞ்சாவூர் பிரகதீஸ்வரர் கோயிலின் கருங்கல் விமானச் சுவர்கள் மற்றும் சிற்ப மாடங்கள். 1858-இல் கேப்டன் லினேயஸ் ட்ரைப் எடுத்த வரலாற்றுப் புகைப்படப் பதிவு. Source: CMA Open Access (CC0 1.0).",
+      "englishDescription": "Commissioned by Chola Emperor Rajaraja I around 1010 CE, the Brihadishvara temple rises over 60 metres in interlocking granite sculpted with rhythmic pilasters, niches (*devakoshthas*) of Shiva forms, *kudu* horseshoe dormer arches, and mythical *yali* guardian friezes. Captain Linnaeus Tripe's 1858 archival photograph preserves the monumental temple facade in pristine detail.",
+      "tamilDescription": "கி.பி. 1010-இல் இராஜராஜ சோழனால் கட்டப்பட்ட தஞ்சாவூர் பிரகதீஸ்வரர் கோயிலின் கருங்கல் விமானச் சுவர்கள் மற்றும் சிற்ப மாடங்கள். 1858-இல் கேப்டன் லினேயஸ் ட்ரைப் எடுத்த வரலாற்றுப் புகைப்படப் பதிவு.",
+      "imagePath": "/assets/museum/national-art-gallery/sculpture-heritage/nag_heritage_temple_001.webp",
+      "sourceUrl": "https://clevelandart.org/art/2020.210",
+      "license": "CC0 1.0"
+    },
+    {
+      "docId": "nag_heritage_materials_001",
+      "exhibitId": "nag_heritage_materials_001",
+      "galleryId": "national-art-gallery",
+      "zoneId": "sculpture-heritage",
+      "zoneName": "Zone 5: Indian Sculpture & Artistic Heritage",
+      "title": "Traditional Indian Painting Materials, Pigments & Techniques",
+      "tamilTitle": "பாரம்பரிய இந்திய ஓவியப் பொருட்கள் மற்றும் இயற்கை வண்ணங்கள்",
+      "artistOrTradition": "Indian Shilpa & Atelier Material Heritage",
+      "period": "Classical to Contemporary Craft Continuum",
+      "technique": "Natural mineral pigments, plant dyes, burnished layered *wasli* papers, *sukkān* lime-gesso, and squirrel-hair brushes",
+      "keywords": [
+        "what materials are used in traditional indian painting",
+        "pigments",
+        "wasli",
+        "gold leaf",
+        "natural dyes",
+        "techniques"
+      ],
+      "relatedExhibits": [
+        "nag_tanjore_001",
+        "nag_miniature_mughal_001",
+        "nag_kalamkari_001"
+      ],
+      "sourceFactsText": "Traditional Indian Painting Materials, Pigments & Techniques (பாரம்பரிய இந்திய ஓவியப் பொருட்கள் மற்றும் இயற்கை வண்ணங்கள்). Artist/Tradition: Indian Shilpa & Atelier Material Heritage. Period: Classical to Contemporary Craft Continuum. Origin: Pan-Indian Manuscript & Panel Ateliers. Zone: Zone 5: Indian Sculpture & Artistic Heritage. Technique: Natural mineral pigments, plant dyes, burnished layered *wasli* papers, *sukkān* lime-gesso, and squirrel-hair brushes. Traditional Indian painters acted as chemists as well as draughtsmen. Supports included laminated handmade *wasli* paper burnished with smooth agate stone, tamarind-starched cotton (*patta*), and seasoned wood planks coated with cloth and limestone-gum paste (*sukkān*). Mineral lapis lazuli, cinnabar vermilion, red ochre (*geru*), indigo, conch white, and acacia gum binders kept colours radiant for centuries. Significance: Explains the shared material science uniting Ajanta murals, Mughal/Rajput miniatures, Pattachitra scrolls, Kalamkari textiles, and Tanjore/Mysore panels. Tamil summary: பாரம்பரிய இந்திய ஓவியர்கள் இயற்கை தாதுக்களான லாபிஸ் நீலம், செங்காவி (*கெரு*), சங்கு வெள்ளை, இண்டிகோ மற்றும் தங்கத் தகடுகளைப் பயன்படுத்தி, பல அடுக்கு காகிதத்திலும் (*வாஸ்லி*) சுண்ணாம்புப் பூச்சிலும் நூற்றாண்டுகள் நிலைக்கும் வண்ணங்களை உருவாக்கினர். Source: Virtual Museum Curatorial Chart (CC BY 4.0).",
+      "englishDescription": "Traditional Indian painters acted as chemists as well as draughtsmen. Supports included laminated handmade *wasli* paper burnished with smooth agate stone, tamarind-starched cotton (*patta*), and seasoned wood planks coated with cloth and limestone-gum paste (*sukkān*). Mineral lapis lazuli, cinnabar vermilion, red ochre (*geru*), indigo, conch white, and acacia gum binders kept colours radiant for centuries.",
+      "tamilDescription": "பாரம்பரிய இந்திய ஓவியர்கள் இயற்கை தாதுக்களான லாபிஸ் நீலம், செங்காவி (*கெரு*), சங்கு வெள்ளை, இண்டிகோ மற்றும் தங்கத் தகடுகளைப் பயன்படுத்தி, பல அடுக்கு காகிதத்திலும் (*வாஸ்லி*) சுண்ணாம்புப் பூச்சிலும் நூற்றாண்டுகள் நிலைக்கும் வண்ணங்களை உருவாக்கினர்.",
+      "imagePath": "/assets/museum/national-art-gallery/sculpture-heritage/nag_heritage_materials_001.webp",
+      "sourceUrl": "https://govtmuseumchennai.org",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

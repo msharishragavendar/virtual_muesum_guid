@@ -1,0 +1,256 @@
+{
+  "schemaVersion": "1.0.0",
+  "totalPeriods": 10,
+  "periods": [
+    {
+      "id": "tl_indus_valley",
+      "era": "Indus Valley Civilization",
+      "tamilEra": "சிந்து சமவெளி நாகரிகம்",
+      "dateRange": "c. 3300 – 1300 BCE (Mature Phase c. 2600 – 1900 BCE)",
+      "keyEvents": [
+        "Planned brick-grid cities with covered drainage at Harappa and Mohenjo-daro.",
+        "Standardized cubical chert weights, steatite unicorn seals, and bead workshops.",
+        "Lothal tidal dockyard and maritime trade reaching Mesopotamia."
+      ],
+      "tamilEvents": [
+        "ஹரப்பா மற்றும் மொஹஞ்சதாரோவில் திட்டமிடப்பட்ட நகர அமைப்பும் மூடிய கழிவுநீர் வடிகால்களும்.",
+        "சீரான எடைக்கற்கள், சிந்து முத்திரைகள் மற்றும் லோத்தல் துறைமுக வணிகம்."
+      ],
+      "englishDescription": "One of the ancient world's three earliest urban civilizations alongside Egypt and Mesopotamia, spanning the Indus and Ghaggar-Hakra basins with sophisticated sanitation, kiln-fired brickwork, terracotta crafts, and civic organization.",
+      "tamilDescription": "எகிப்து மற்றும் மெசபடோமியாவுடன் சமகாலத்தில் செழித்த பண்டைய நகர்ப்புற நாகரிகம். சுட்ட செங்கல் கட்டிடங்கள், குளியல் தொட்டிகள், முத்திரைகள் மற்றும் மட்பாண்டக் கலை இதன் சிறப்பாகும்.",
+      "imagePath": "/assets/museum/natural-history/minerals/nh_rock_marble_thumb.webp",
+      "exhibitRef": {
+        "gallery": "Archaeology & Bronze Gallery",
+        "exhibitId": "arch_pottery_001",
+        "navDestId": "dest-archaeology-bronze"
+      },
+      "source": "Archaeological Survey of India (ASI) / Britannica",
+      "sourceUrl": "https://www.britannica.com/topic/Indus-civilization"
+    },
+    {
+      "id": "tl_vedic_period",
+      "era": "Vedic Period",
+      "tamilEra": "வேத காலம்",
+      "dateRange": "c. 1500 – 500 BCE",
+      "keyEvents": [
+        "Composition of the four Vedas across Punjab and Indo-Gangetic plains.",
+        "Transition from pastoral republics (*janapadas*) to iron-age agrarian towns (*mahajanapadas*).",
+        "Parallel Painted Grey Ware, Northern Black Polished Ware, and South Indian Megalithic iron-age pottery."
+      ],
+      "tamilEvents": [
+        "வேத இலக்கியங்களின் தொகுப்பும் ஜனபத அரசுகளின் தோற்றமும்.",
+        "இரும்புக் கால வேளாண் நகரமயமாக்கலும் தென்னிந்தியப் பெருங்கற்கால மட்பாண்டங்களும்."
+      ],
+      "englishDescription": "Spanning early oral Sanskrit hymns to the late iron-age rise of territorial kingdoms (*mahajanapadas*) and Upanishadic philosophy, alongside contemporary Megalithic Black-and-Red Ware traditions across peninsular South India.",
+      "tamilDescription": "வாய்மொழி வேத மரபிலிருந்து இரும்புக் காலப் பேரரசுகளும் (மகாஜனபதங்கள்) தத்துவ உபநிடதங்களும் வளர்ந்த காலகட்டம்; இதே காலத்தில் தென்னிந்தியாவில் கருப்பு-சிவப்பு மட்பாண்டப் பண்பாடு நிலவியது.",
+      "imagePath": "/assets/museum/main-gallery/paintings/wallart_06_brahma_pahari.jpg",
+      "exhibitRef": {
+        "gallery": "Main Gallery",
+        "exhibitId": "wallart_06_east_canvas",
+        "navDestId": "dest-main-gallery"
+      },
+      "source": "Britannica — Vedic Period",
+      "sourceUrl": "https://www.britannica.com/topic/Vedic-religion"
+    },
+    {
+      "id": "tl_mauryan_empire",
+      "era": "Mauryan Empire",
+      "tamilEra": "மௌரியப் பேரரசு",
+      "dateRange": "322 – 185 BCE",
+      "keyEvents": [
+        "Chandragupta Maurya unifies northern and central India from Pataliputra (322 BCE).",
+        "Emperor Ashoka (r. c. 268–232 BCE) inscribes rock & pillar edicts across India championing *Dhamma*.",
+        "Erection of polished Chunar sandstone capitals (Sarnath Lion Capital) and early Sanchi stupas."
+      ],
+      "tamilEvents": [
+        "சந்திரகுப்த மௌரியரால் பாடலிபுத்திரத்தைத் தலைமையிடமாகக் கொண்டு பேரரசு நிறுவப்பட்டது.",
+        "மாமன்னர் அசோகரின் கல்வெட்டுகளும் சாஞ்சி ஸ்தூபி மற்றும் சாரநாத் சிங்கத் தூணும்."
+      ],
+      "englishDescription": "India's first pan-subcontinental imperial administration, famed for Ashoka's multilingual stone edicts (Prakrit in Brahmi script, Greek, and Aramaic) and mirror-polished Chunar sandstone pillars including India's national emblem at Sarnath.",
+      "tamilDescription": "இந்தியத் துணைக்கண்டத்தின் பெரும் பகுதியை ஒருங்கிணைத்த முதல் பேரரசு. அசோகரின் தம்மக் கல்வெட்டுகளும் மெருகேற்றப்பட்ட மணற்கல் தூண்களும் இதன் வரலாற்றுச் சான்றுகளாகும்.",
+      "imagePath": "/assets/museum/main-gallery/reliefs/relief_east_01_amaravati_chennai.jpg",
+      "exhibitRef": {
+        "gallery": "Main Gallery",
+        "exhibitId": "relief_east_01",
+        "navDestId": "dest-main-gallery"
+      },
+      "source": "UNESCO World Heritage — Sanchi & Mauryan Heritage",
+      "sourceUrl": "https://whc.unesco.org/en/list/524"
+    },
+    {
+      "id": "tl_gupta_period",
+      "era": "Gupta Period",
+      "tamilEra": "குப்தர் பொற்காலம்",
+      "dateRange": "c. 320 – 550 CE",
+      "keyEvents": [
+        "Patronage of classical Sanskrit drama (Kalidasa), decimal positional astronomy (Aryabhata).",
+        "Zenith of Sarnath Buddhist stone sculpture and Ajanta Vakataka-era cave murals.",
+        "Standardization of temple structural sanctums (*garbhagriha*)."
+      ],
+      "tamilEvents": [
+        "காளிதாசர் இலக்கியம் மற்றும் ஆரியபட்டரின் கணித-வானியல் சாதனைகள்.",
+        "சாரநாத் சிற்பக்கலை மற்றும் அஜந்தா குகை சுவரோவியங்களின் பொற்காலம்."
+      ],
+      "englishDescription": "Often noted for milestones in astronomy, Sanskrit literature, and classical iconography, the Gupta era alongside contemporary Vakataka patrons in western Deccan produced serene stone Buddha imagery and luminous Ajanta cave paintings.",
+      "tamilDescription": "கணிதம், வானியல், சமஸ்கிருத இலக்கியம் மற்றும் சிற்ப-ஓவியக் கலைகள் உச்சத்தை எட்டிய காலகட்டம். தக்காணத்தின் அஜந்தா குகை ஓவியங்களும் இக்காலத்தைச் சேர்ந்தவையே.",
+      "imagePath": "/assets/museum/national-art-gallery/sculpture-heritage/nag_heritage_ajanta_001.webp",
+      "exhibitRef": {
+        "gallery": "National Art Gallery",
+        "exhibitId": "nag_heritage_ajanta_001",
+        "navDestId": "dest-national-art"
+      },
+      "source": "Britannica — Gupta Dynasty",
+      "sourceUrl": "https://www.britannica.com/topic/Gupta-dynasty"
+    },
+    {
+      "id": "tl_chola_period",
+      "era": "Chola Period",
+      "tamilEra": "சோழப் பேரரசு காலம்",
+      "dateRange": "c. 850 – 1279 CE (Imperial Zenith 985 – 1070 CE)",
+      "keyEvents": [
+        "Rajaraja Chola I constructs the granite Brihadishvara Temple in Thanjavur (c. 1010 CE).",
+        "Rajendra Chola I expands maritime expeditions across the Bay of Bengal and Southeast Asia.",
+        "Masterpieces of lost-wax *panchaloha* bronze casting—including Nataraja and Somaskanda."
+      ],
+      "tamilEvents": [
+        "இராஜராஜ சோழனால் கி.பி. 1010-இல் தஞ்சாவூர் பிரகதீஸ்வரர் ஆலயம் கட்டப்பட்டது.",
+        "உலகப் புகழ்பெற்ற நடராஜர் மற்றும் சோமாஸ்கந்தர் ஐம்பொன் வெண்கலச் சிற்பங்கள்."
+      ],
+      "englishDescription": "Centered along the fertile Kaveri delta of Tamil Nadu, the Imperial Cholas forged an oceanic trading power while pioneering towering *dravida* granite temples and the lost-wax Chola bronze sculptural tradition celebrated in Chennai and Thanjavur museums.",
+      "tamilDescription": "காவிரிப் படுகையை மையமாகக் கொண்டு ஆட்சி செய்த சோழப் பேரரசு, கடல் கடந்த வணிகம், தஞ்சை பெரிய கோயில் கட்டுமானம் மற்றும் உலகப் புகழ்பெற்ற பஞ்சலோக வெண்கலச் சிற்பக் கலைக்குப் பெயர் பெற்றது.",
+      "imagePath": "/assets/museum/national-art-gallery/sculpture-heritage/nag_sculpture_bronze_001.webp",
+      "exhibitRef": {
+        "gallery": "Main Gallery",
+        "exhibitId": "exhibit_E01_obj0",
+        "navDestId": "dest-main-gallery"
+      },
+      "source": "Government Museum Chennai / UNESCO Great Living Chola Temples",
+      "sourceUrl": "https://whc.unesco.org/en/list/250"
+    },
+    {
+      "id": "tl_vijayanagara_empire",
+      "era": "Vijayanagara Empire",
+      "tamilEra": "விஜயநகரப் பேரரசு",
+      "dateRange": "1336 – 1646 CE",
+      "keyEvents": [
+        "Founded by Harihara I and Bukka Raya I on the Tungabhadra River at Hampi (1336 CE).",
+        "High zenith under Krishnadevaraya (r. 1509–1529 CE) fostering Telugu, Kannada, Tamil & Sanskrit arts.",
+        "Monumental pillared *kalyana mandapas* and precursor traditions of Mysore & Thanjavur Nayak painting."
+      ],
+      "tamilEvents": [
+        "ஹம்பியைத் தலைநகராகக் கொண்டு ஹரிஹரர் மற்றும் புக்கரால் 1336-இல் நிறுவப்பட்டது.",
+        "தஞ்சாவூர் மற்றும் மைசூர் ஓவிய மரபுகளுக்கும் பிரம்மாண்ட மண்டபங்களுக்கும் அடித்தளமிட்ட காலம்."
+      ],
+      "englishDescription": "A cosmopolitan South Indian empire with its stone capital at Hampi, connecting inland Deccan granite architecture with Tamil Nayak temple towns—laying the direct groundwork for Thanjavur and Mysore painting styles.",
+      "tamilDescription": "ஹம்பியைத் தலைநகராகக் கொண்டு தென்னிந்தியாவைக் காத்த பேரரசு. இதன் நாயக்கர் கிளைகள் தமிழ்நாட்டில் சிற்ப மண்டபங்களையும் தஞ்சை-மைசூர் ஓவிய மரபுகளையும் வளர்த்தன.",
+      "imagePath": "/assets/museum/national-art-gallery/traditional-painting/nag_tanjore_001.webp",
+      "exhibitRef": {
+        "gallery": "National Art Gallery",
+        "exhibitId": "nag_tanjore_001",
+        "navDestId": "dest-national-art"
+      },
+      "source": "UNESCO World Heritage — Group of Monuments at Hampi",
+      "sourceUrl": "https://whc.unesco.org/en/list/241"
+    },
+    {
+      "id": "tl_mughal_period",
+      "era": "Mughal Period",
+      "tamilEra": "முகலாயப் பேரரசு காலம்",
+      "dateRange": "1526 – 1857 CE",
+      "keyEvents": [
+        "Babur establishes Mughal rule (1526); Akbar expands imperial ateliers & religious dialogue (1556–1605).",
+        "Illustrated imperial *kitabkhana* manuscripts (Hamzanama, Baburnama, Akbarnama) merge Persian & Indian art.",
+        "Indo-Islamic architectural landmarks in Delhi and Agra (Humayun's Tomb, Taj Mahal, Red Fort)."
+      ],
+      "tamilEvents": [
+        "1526-இல் பாபரால் நிறுவப்பட்டு அக்பர் காலத்தில் கலை-நிர்வாக வளர்ச்சி கண்டது.",
+        "பாபர்நாமா போன்ற முகலாய நுண்ணோவியக் கலை மற்றும் டெல்லி-ஆக்ரா கட்டிடக்கலை."
+      ],
+      "englishDescription": "Introducing imperial workshops where Iranian, Rajasthani, and Gujarati painters collaborated, the Mughal era reshaped North Indian miniature painting with botanical realism, expressive portraiture, and luminous architectural monuments.",
+      "tamilDescription": "பாரசீக மற்றும் இந்திய ஓவிய மரபுகளை இணைத்து நுண்ணோவியக் கலையிலும் இந்தோ-இஸ்லாமியக் கட்டிடக்கலையிலும் புதிய பரிமாணங்களைக் கொண்டுவந்த காலகட்டம்.",
+      "imagePath": "/assets/museum/national-art-gallery/miniature-painting/nag_miniature_mughal_001.webp",
+      "exhibitRef": {
+        "gallery": "National Art Gallery",
+        "exhibitId": "nag_miniature_mughal_001",
+        "navDestId": "dest-national-art"
+      },
+      "source": "Cleveland Museum of Art / Britannica",
+      "sourceUrl": "https://www.britannica.com/topic/Mughal-dynasty"
+    },
+    {
+      "id": "tl_colonial_period",
+      "era": "Colonial Period",
+      "tamilEra": "காலனித்துவ காலகட்டம்",
+      "dateRange": "1757 – 1947 CE",
+      "keyEvents": [
+        "East India Company expansion (1757) and British Crown rule (1858–1947).",
+        "Establishment of Government Museum, Chennai (1851) and Madras School of Arts (1850).",
+        "Indo-Saracenic civic architecture alongside Raja Ravi Varma's oil realism and Bengal School *Swadeshi* art."
+      ],
+      "tamilEvents": [
+        "1851-இல் சென்னை அரசு அருங்காட்சியகம் மற்றும் இந்தோ-சரசனிக் கட்டிடக்கலை நிறுவப்பட்டது.",
+        "ராஜா ரவி வர்மா எண்ணெய் ஓவியங்களும் வங்காளக் கலைப்பள்ளியின் சுதேசி இயக்கமும்."
+      ],
+      "englishDescription": "Marked by British colonial governance, railway networks, and new public museums—including the 1851 Government Museum, Chennai—this period also sparked artistic self-discovery from Raja Ravi Varma's lithographs to Abanindranath Tagore's Bengal School nationalism.",
+      "tamilDescription": "பிரிட்டிஷ் ஆட்சிக் காலத்தில் சென்னை அரசு அருங்காட்சியகம் (1851) போன்ற பொது நிறுவனங்கள் உருவானதோடு, சுதேசி உணர்வு கொண்ட நவீன இந்திய ஓவிய இயக்கங்களும் தோன்றின.",
+      "imagePath": "/assets/museum/national-art-gallery/indian-artists/nag_artist_ravi_varma_001.webp",
+      "exhibitRef": {
+        "gallery": "National Art Gallery",
+        "exhibitId": "nag_artist_ravi_varma_001",
+        "navDestId": "dest-national-art"
+      },
+      "source": "Government Museum, Chennai Official Heritage",
+      "sourceUrl": "https://govtmuseumchennai.org"
+    },
+    {
+      "id": "tl_indian_independence",
+      "era": "Indian Independence",
+      "tamilEra": "இந்திய சுதந்திரம்",
+      "dateRange": "1947 CE (Constitution Enacted 1950 CE)",
+      "keyEvents": [
+        "India achieves political independence on 15 August 1947.",
+        "Nandalal Bose & Santiniketan artists illuminate the original calligraphic Constitution of India (1950).",
+        "Formation of Bombay Progressive Artists' Group (1947) heralding post-colonial modernism."
+      ],
+      "tamilEvents": [
+        "1947 ஆகஸ்ட் 15-இல் இந்தியா சுதந்திரம் பெற்றது; 1950-இல் அரசியலமைப்பு நடைமுறைக்கு வந்தது.",
+        "நந்தலால் போஸ் அரசியலமைப்பு நூலுக்கு ஓவியம் தீட்டியதும் முற்போக்குக் கலைஞர்கள் குழு உருவானதும்."
+      ],
+      "englishDescription": "A defining constitutional watershed combining ancient heritage motifs (such as the Sarnath Lion Capital emblem and Nandalal Bose's Constitution illuminations covering Mohenjo-daro to Gandhi) with bold post-Independence modern visual identity.",
+      "tamilDescription": "1947 சுதந்திரத்திற்குப் பின் நமது தொன்மையான பாரம்பரியத்தையும் நவீன சிந்தனையையும் இணைத்து அரசியலமைப்புச் சின்னங்களும் நவீனக் கலை இயக்கங்களும் உருவெடுத்த வரலாற்றுத் திருப்புமுனை.",
+      "imagePath": "/assets/museum/national-art-gallery/indian-artists/nag_artist_nandalal_bose_001.webp",
+      "exhibitRef": {
+        "gallery": "National Art Gallery",
+        "exhibitId": "nag_artist_nandalal_bose_001",
+        "navDestId": "dest-national-art"
+      },
+      "source": "Britannica — Indian Independence & Constitution",
+      "sourceUrl": "https://www.britannica.com/place/India/History"
+    },
+    {
+      "id": "tl_modern_india",
+      "era": "Modern India",
+      "tamilEra": "நவீன இந்தியா",
+      "dateRange": "1947 – Present",
+      "keyEvents": [
+        "Establishment of National Gallery of Modern Art (New Delhi, 1954) & Cholamandal Artists' Village (Chennai, 1966).",
+        "UNESCO recognition of Chola temples, Ajanta, Ellora, Hampi, Konark, Mahabalipuram & Sanchi.",
+        "Digital preservation, high-resolution photogrammetry, and AI/RAG interactive museum education."
+      ],
+      "tamilEvents": [
+        "சென்னை சோழமண்டலம் கலைஞர்கள் கிராமம் (1966) மற்றும் தேசிய நவீனக் கலைக்கூடம் (1954).",
+        "டிஜிட்டல் ஆவணப்படுத்தல், 3D ஒளிப்பதிவு மற்றும் செயற்கை நுண்ணறிவு அருங்காட்சியக வழிகாட்டுதல்."
+      ],
+      "englishDescription": "Contemporary India unites scientific archaeological stewardship, rich living craft traditions (Kalamkari, Madhubani, Tanjore, Kanjeevaram weaving), modern artist collectives, and digital heritage initiatives bringing museum collections to global audiences.",
+      "tamilDescription": "நவீன இந்தியா பழமையான கைவினை மரபுகளையும் சமகால ஓவிய இயக்கங்களையும் 3D டிஜிட்டல் தொழில்நுட்பம் மற்றும் செயற்கை நுண்ணறிவு மூலம் உலக மக்களுக்குக் கொண்டு சேர்க்கிறது.",
+      "imagePath": "/assets/museum/national-art-gallery/modern-contemporary/nag_modern_pag_001.webp",
+      "exhibitRef": {
+        "gallery": "Digital Experience Wing",
+        "exhibitId": "nag_modern_pag_001",
+        "navDestId": "dest-digital-experience"
+      },
+      "source": "Ministry of Culture, Government of India",
+      "sourceUrl": "https://www.indiaculture.gov.in/"
+    }
+  ]
+}

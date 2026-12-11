@@ -1,0 +1,660 @@
+{
+  "gallery": "National Art Gallery (mod_national_art_gallery)",
+  "totalArtworks": 24,
+  "new3DModelsAdded": 0,
+  "reusedPaintingFrames": 24,
+  "reusedTitlePlaques": 24,
+  "totalRawMB": 14.18,
+  "totalFullWebPMB": 3.71,
+  "totalThumbWebPMB": 0.548,
+  "exhibits": [
+    {
+      "exhibitId": "nag_tanjore_001",
+      "zoneId": "traditional-painting",
+      "zoneName": "Zone 1: Traditional Indian Painting",
+      "title": "Thanjavur (Tanjore) Painting — Krishna",
+      "artistOrTradition": "Thanjavur Traditional School (Tamil Nadu)",
+      "period": "Contemporary / Traditional Heritage Revival",
+      "meshName": "Painting_Traditional_06_KolamRangoliMandala",
+      "frameDimensionsMeters": [
+        1.5,
+        1.5
+      ],
+      "plaquePlacement": {
+        "position": [
+          -51.469,
+          1.35,
+          -3.85
+        ],
+        "rotationY": -1.5708
+      },
+      "fullImage": "/assets/museum/national-art-gallery/traditional-painting/nag_tanjore_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/traditional-painting/nag_tanjore_001_thumb.webp",
+      "fullBytes": 146756,
+      "thumbBytes": 41678,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThanjavur_Painting.jpg"
+    },
+    {
+      "exhibitId": "nag_mysore_001",
+      "zoneId": "traditional-painting",
+      "zoneName": "Zone 1: Traditional Indian Painting",
+      "title": "Mysore Traditional Painting (Palace Pavilion)",
+      "artistOrTradition": "Mysore Classical School (Karnataka)",
+      "period": "Traditional / Heritage Collection (Mysore Palace)",
+      "meshName": "Painting_Traditional_03_PattachitraDeity",
+      "frameDimensionsMeters": [
+        1.3,
+        1.7
+      ],
+      "plaquePlacement": {
+        "position": [
+          -45.368,
+          1.35,
+          0.95
+        ],
+        "rotationY": -1.5708
+      },
+      "fullImage": "/assets/museum/national-art-gallery/traditional-painting/nag_mysore_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/traditional-painting/nag_mysore_001_thumb.webp",
+      "fullBytes": 85020,
+      "thumbBytes": 25008,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AReligious_Painting_from_Mysore_Palace.jpg"
+    },
+    {
+      "exhibitId": "nag_madhubani_001",
+      "zoneId": "traditional-painting",
+      "zoneName": "Zone 1: Traditional Indian Painting",
+      "title": "Madhubani (Mithila) Painting — Ornate Elephant",
+      "artistOrTradition": "Mithila Folk Tradition (Bihar)",
+      "period": "Contemporary Mithila Folk Work (verified CC0)",
+      "meshName": "Painting_Traditional_01_MadhubaniFish",
+      "frameDimensionsMeters": [
+        1.9,
+        1.4
+      ],
+      "plaquePlacement": {
+        "position": [
+          -57.332,
+          1.35,
+          -1.45
+        ],
+        "rotationY": 1.5708
+      },
+      "fullImage": "/assets/museum/national-art-gallery/traditional-painting/nag_madhubani_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/traditional-painting/nag_madhubani_001_thumb.webp",
+      "fullBytes": 272268,
+      "thumbBytes": 50518,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMithila-Madhubani_Painting.jpg"
+    },
+    {
+      "exhibitId": "nag_pattachitra_001",
+      "zoneId": "traditional-painting",
+      "zoneName": "Zone 1: Traditional Indian Painting",
+      "title": "Odisha Pattachitra Narrative Scroll",
+      "artistOrTradition": "Raghurajpur Chitrakar Tradition (Odisha)",
+      "period": "Traditional Living Tradition",
+      "meshName": "Painting_Traditional_02_WarliHarvestDance",
+      "frameDimensionsMeters": [
+        1.9,
+        1.4
+      ],
+      "plaquePlacement": {
+        "position": [
+          -57.332,
+          1.35,
+          -10.45
+        ],
+        "rotationY": 1.5708
+      },
+      "fullImage": "/assets/museum/national-art-gallery/traditional-painting/nag_pattachitra_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/traditional-painting/nag_pattachitra_001_thumb.webp",
+      "fullBytes": 297202,
+      "thumbBytes": 61448,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AOdisha_Pattachitra_DSCN1052_04.jpg"
+    },
+    {
+      "exhibitId": "nag_kalamkari_001",
+      "zoneId": "traditional-painting",
+      "zoneName": "Zone 1: Traditional Indian Painting",
+      "title": "Kalamkari / Palampore Tree of Life Hanging",
+      "artistOrTradition": "Coromandel / Srikalahasti–Machilipatnam Kalamkari Tradition",
+      "period": "Late 18th Century (Public Domain Textile)",
+      "meshName": "Painting_Traditional_04_KalamkariTreeofLife",
+      "frameDimensionsMeters": [
+        1.9,
+        1.4
+      ],
+      "plaquePlacement": {
+        "position": [
+          -45.368,
+          1.35,
+          -7.75
+        ],
+        "rotationY": -1.5708
+      },
+      "fullImage": "/assets/museum/national-art-gallery/traditional-painting/nag_kalamkari_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/traditional-painting/nag_kalamkari_001_thumb.webp",
+      "fullBytes": 278396,
+      "thumbBytes": 24916,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A%E5%8D%B0%E5%BA%A6_%E7%94%9F%E5%91%BD%E4%B9%8B%E6%A8%B9%E7%B4%8B%E7%B9%AA%E6%9F%93%E6%8E%9B%E9%A3%BE.png"
+    },
+    {
+      "exhibitId": "nag_miniature_mughal_001",
+      "zoneId": "miniature-painting",
+      "zoneName": "Zone 2: Indian Miniature Painting",
+      "title": "A Feast for Babur Hosted by Jahangir Mirza in Ghazni",
+      "artistOrTradition": "Basavana (Imperial Mughal Atelier, reign of Akbar)",
+      "period": "c. 1589 (CMA 2013.300, CC0 Open Access)",
+      "meshName": "Painting_Classical_01_MughalGardenPavilion",
+      "frameDimensionsMeters": [
+        1.8,
+        1.3
+      ],
+      "plaquePlacement": {
+        "position": [
+          -57.332,
+          1.35,
+          12.35
+        ],
+        "rotationY": 1.5708
+      },
+      "fullImage": "/assets/museum/national-art-gallery/miniature-painting/nag_miniature_mughal_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/miniature-painting/nag_miniature_mughal_001_thumb.webp",
+      "fullBytes": 136818,
+      "thumbBytes": 17608,
+      "license": "CC0 1.0",
+      "sourceUrl": "https://clevelandart.org/art/2013.300"
+    },
+    {
+      "exhibitId": "nag_miniature_rajput_001",
+      "zoneId": "miniature-painting",
+      "zoneName": "Zone 2: Indian Miniature Painting",
+      "title": "Maharana Jagat Singh II Hunting at Nahar Magra",
+      "artistOrTradition": "Jugarsi, son of Jiva (Mewar Rajput School)",
+      "period": "1747 CE (CMA 1998.102, CC0 Open Access)",
+      "meshName": "Painting_Classical_02_RajputRoyalProcession",
+      "frameDimensionsMeters": [
+        2.4,
+        1.5
+      ],
+      "plaquePlacement": {
+        "position": [
+          -57.332,
+          1.35,
+          7.65
+        ],
+        "rotationY": 1.5708
+      },
+      "fullImage": "/assets/museum/national-art-gallery/miniature-painting/nag_miniature_rajput_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/miniature-painting/nag_miniature_rajput_001_thumb.webp",
+      "fullBytes": 154066,
+      "thumbBytes": 17530,
+      "license": "CC0 1.0",
+      "sourceUrl": "https://clevelandart.org/art/1998.102"
+    },
+    {
+      "exhibitId": "nag_miniature_pahari_001",
+      "zoneId": "miniature-painting",
+      "zoneName": "Zone 2: Indian Miniature Painting",
+      "title": "Krishna Awaiting Radha",
+      "artistOrTradition": "Northern India, Pahari Kingdoms (Kangra / Guler style)",
+      "period": "c. 1750–1760 (CMA 1936.685, CC0 Open Access)",
+      "meshName": "Painting_Classical_03_PahariKrishnaandRadha",
+      "frameDimensionsMeters": [
+        1.3,
+        1.7
+      ],
+      "plaquePlacement": {
+        "position": [
+          -57.332,
+          1.35,
+          3.8
+        ],
+        "rotationY": 1.5708
+      },
+      "fullImage": "/assets/museum/national-art-gallery/miniature-painting/nag_miniature_pahari_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/miniature-painting/nag_miniature_pahari_001_thumb.webp",
+      "fullBytes": 120162,
+      "thumbBytes": 28468,
+      "license": "CC0 1.0",
+      "sourceUrl": "https://clevelandart.org/art/1936.685"
+    },
+    {
+      "exhibitId": "nag_miniature_deccan_001",
+      "zoneId": "miniature-painting",
+      "zoneName": "Zone 2: Indian Miniature Painting",
+      "title": "A Prince Riding a Composite Elephant",
+      "artistOrTradition": "Golconda School, Deccan Sultanates",
+      "period": "c. 1590 (CMA 2013.282, CC0 Open Access)",
+      "meshName": "Painting_Classical_07_RagamalaEveningGarden",
+      "frameDimensionsMeters": [
+        1.2,
+        1.5
+      ],
+      "plaquePlacement": {
+        "position": [
+          -51.231,
+          1.35,
+          8.25
+        ],
+        "rotationY": 1.5708
+      },
+      "fullImage": "/assets/museum/national-art-gallery/miniature-painting/nag_miniature_deccan_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/miniature-painting/nag_miniature_deccan_001_thumb.webp",
+      "fullBytes": 118276,
+      "thumbBytes": 26476,
+      "license": "CC0 1.0",
+      "sourceUrl": "https://clevelandart.org/art/2013.282"
+    },
+    {
+      "exhibitId": "nag_miniature_rajasthani_001",
+      "zoneId": "miniature-painting",
+      "zoneName": "Zone 2: Indian Miniature Painting",
+      "title": "Shri Raga, from a Ragamala (Garland of Melodies)",
+      "artistOrTradition": "Rajasthani Court Atelier (Northwestern India)",
+      "period": "c. 1695 (CMA 1931.451, CC0 Open Access)",
+      "meshName": "Painting_Classical_08_RajputPalaceatDusk",
+      "frameDimensionsMeters": [
+        1.5,
+        1.2
+      ],
+      "plaquePlacement": {
+        "position": [
+          -51.469,
+          1.35,
+          10.5
+        ],
+        "rotationY": -1.5708
+      },
+      "fullImage": "/assets/museum/national-art-gallery/miniature-painting/nag_miniature_rajasthani_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/miniature-painting/nag_miniature_rajasthani_001_thumb.webp",
+      "fullBytes": 127098,
+      "thumbBytes": 19310,
+      "license": "CC0 1.0",
+      "sourceUrl": "https://clevelandart.org/art/1931.451"
+    },
+    {
+      "exhibitId": "nag_artist_ravi_varma_001",
+      "zoneId": "indian-artists",
+      "zoneName": "Zone 3: Famous Indian Artists",
+      "title": "Damayanti Vanavasa (Damayanti in Exile)",
+      "artistOrTradition": "Raja Ravi Varma (1848–1906)",
+      "period": "1894 (Public Domain Oil Painting)",
+      "meshName": "Painting_Contemporary_01_BinduinRed",
+      "frameDimensionsMeters": [
+        1.6,
+        1.6
+      ],
+      "plaquePlacement": {
+        "position": [
+          -57.332,
+          1.35,
+          -16.01
+        ],
+        "rotationY": 1.5708
+      },
+      "fullImage": "/assets/museum/national-art-gallery/indian-artists/nag_artist_ravi_varma_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/indian-artists/nag_artist_ravi_varma_001_thumb.webp",
+      "fullBytes": 137604,
+      "thumbBytes": 21002,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARaja_Ravi_Varma%2C_Damayanti_Vanavasa.jpg"
+    },
+    {
+      "exhibitId": "nag_artist_amrita_shergil_001",
+      "zoneId": "indian-artists",
+      "zoneName": "Zone 3: Famous Indian Artists",
+      "title": "Amrita Sher-Gil with 'South Indian Villagers Going to Market' (1937)",
+      "artistOrTradition": "Amrita Sher-Gil (1913–1941)",
+      "period": "1937 Archival Studio Photograph (Public Domain)",
+      "meshName": "Painting_Contemporary_02_FacetedPortrait",
+      "frameDimensionsMeters": [
+        2.4,
+        1.5
+      ],
+      "plaquePlacement": {
+        "position": [
+          -57.332,
+          1.35,
+          -20.81
+        ],
+        "rotationY": 1.5708
+      },
+      "fullImage": "/assets/museum/national-art-gallery/indian-artists/nag_artist_amrita_shergil_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/indian-artists/nag_artist_amrita_shergil_001_thumb.webp",
+      "fullBytes": 212980,
+      "thumbBytes": 13614,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAmrita_Sher-Gil_painting_South_Indian_Villagers_Going_to_Market_1937_Simla.jpg"
+    },
+    {
+      "exhibitId": "nag_artist_abanindranath_001",
+      "zoneId": "indian-artists",
+      "zoneName": "Zone 3: Famous Indian Artists",
+      "title": "The Victory of Buddha (1914)",
+      "artistOrTradition": "Abanindranath Tagore (1871–1951)",
+      "period": "1914 (Public Domain Wash Watercolour)",
+      "meshName": "Painting_Contemporary_03_RiverMist",
+      "frameDimensionsMeters": [
+        1.3,
+        1.7
+      ],
+      "plaquePlacement": {
+        "position": [
+          -57.332,
+          1.35,
+          -24.66
+        ],
+        "rotationY": 1.5708
+      },
+      "fullImage": "/assets/museum/national-art-gallery/indian-artists/nag_artist_abanindranath_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/indian-artists/nag_artist_abanindranath_001_thumb.webp",
+      "fullBytes": 267814,
+      "thumbBytes": 32170,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAbanindranath_Tagore_-_The_Victory_of_Buddha%2C_1914.jpg"
+    },
+    {
+      "exhibitId": "nag_artist_jamini_roy_001",
+      "zoneId": "indian-artists",
+      "zoneName": "Zone 3: Famous Indian Artists",
+      "title": "Untitled (Seated Cat)",
+      "artistOrTradition": "Jamini Roy (1887–1972)",
+      "period": "Mid-20th Century Work (Wikimedia CC BY-SA 2.0)",
+      "meshName": "Painting_Contemporary_04_MarigoldGrid",
+      "frameDimensionsMeters": [
+        1.6,
+        1.6
+      ],
+      "plaquePlacement": {
+        "position": [
+          -45.368,
+          1.35,
+          -13.79
+        ],
+        "rotationY": -1.5708
+      },
+      "fullImage": "/assets/museum/national-art-gallery/indian-artists/nag_artist_jamini_roy_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/indian-artists/nag_artist_jamini_roy_001_thumb.webp",
+      "fullBytes": 205780,
+      "thumbBytes": 24118,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AUntitled_%28Cat%29_by_Jamini_Roy.jpg"
+    },
+    {
+      "exhibitId": "nag_artist_nandalal_bose_001",
+      "zoneId": "indian-artists",
+      "zoneName": "Zone 3: Famous Indian Artists",
+      "title": "Untitled Brush Study ('To M. Patel')",
+      "artistOrTradition": "Nandalal Bose (1882–1966)",
+      "period": "20th Century Work (Wikimedia CC BY-SA 2.0)",
+      "meshName": "Painting_Contemporary_05_GestureStudy",
+      "frameDimensionsMeters": [
+        2.4,
+        1.4
+      ],
+      "plaquePlacement": {
+        "position": [
+          -45.368,
+          1.35,
+          -17.79
+        ],
+        "rotationY": -1.5708
+      },
+      "fullImage": "/assets/museum/national-art-gallery/indian-artists/nag_artist_nandalal_bose_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/indian-artists/nag_artist_nandalal_bose_001_thumb.webp",
+      "fullBytes": 214426,
+      "thumbBytes": 5606,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AUntitled_by_Nandalal_Bose.jpg"
+    },
+    {
+      "exhibitId": "nag_modern_bengal_001",
+      "zoneId": "modern-contemporary",
+      "zoneName": "Zone 4: Modern & Contemporary Indian Art",
+      "title": "Meeting at the Staircase (Bengal School Modernism)",
+      "artistOrTradition": "Gaganendranath Tagore (1867–1938) — Bengal School Pioneer",
+      "period": "c. 1920–1925 (Public Domain, Victoria Memorial Hall)",
+      "meshName": "Painting_Contemporary_06_MonsoonHillsatDusk",
+      "frameDimensionsMeters": [
+        1.3,
+        1.7
+      ],
+      "plaquePlacement": {
+        "position": [
+          -45.368,
+          1.35,
+          -22.74
+        ],
+        "rotationY": -1.5708
+      },
+      "fullImage": "/assets/museum/national-art-gallery/modern-contemporary/nag_modern_bengal_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/modern-contemporary/nag_modern_bengal_001_thumb.webp",
+      "fullBytes": 222872,
+      "thumbBytes": 20788,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGaganendranath_Tagore_-_Meeting_at_the_Staircase_-_Google_Art_Project.jpg"
+    },
+    {
+      "exhibitId": "nag_modern_rabindranath_001",
+      "zoneId": "modern-contemporary",
+      "zoneName": "Zone 4: Modern & Contemporary Indian Art",
+      "title": "A Human Face (Modern Indian Expressionism)",
+      "artistOrTradition": "Rabindranath Tagore (1861–1941)",
+      "period": "c. 1930s (Public Domain, Indian Museum Kolkata)",
+      "meshName": "Painting_Contemporary_07_PopGeometryII",
+      "frameDimensionsMeters": [
+        1.5,
+        1.5
+      ],
+      "plaquePlacement": {
+        "position": [
+          -51.231,
+          1.35,
+          -20.36
+        ],
+        "rotationY": 1.5708
+      },
+      "fullImage": "/assets/museum/national-art-gallery/modern-contemporary/nag_modern_rabindranath_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/modern-contemporary/nag_modern_rabindranath_001_thumb.webp",
+      "fullBytes": 72502,
+      "thumbBytes": 12700,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AA_human_face%2C_painting_by_Rabindranath_Tagore%2C_Indian_Museum%2C_Kolkata.jpg"
+    },
+    {
+      "exhibitId": "nag_modern_venkatappa_001",
+      "zoneId": "modern-contemporary",
+      "zoneName": "Zone 4: Modern & Contemporary Indian Art",
+      "title": "Burning of Lanka (South Indian–Bengal School Synthesis)",
+      "artistOrTradition": "K. Venkatappa (1886–1965) — Madras–Mysore–Bengal School",
+      "period": "1914 (Public Domain, Mysore/Bengal Movement)",
+      "meshName": "Painting_Classical_06_TanjoreCourtDeity",
+      "frameDimensionsMeters": [
+        1.3,
+        1.7
+      ],
+      "plaquePlacement": {
+        "position": [
+          -45.368,
+          1.35,
+          6
+        ],
+        "rotationY": -1.5708
+      },
+      "fullImage": "/assets/museum/national-art-gallery/modern-contemporary/nag_modern_venkatappa_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/modern-contemporary/nag_modern_venkatappa_001_thumb.webp",
+      "fullBytes": 165452,
+      "thumbBytes": 28954,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABurning_of_Lanka.jpg"
+    },
+    {
+      "exhibitId": "nag_modern_pag_001",
+      "zoneId": "modern-contemporary",
+      "zoneName": "Zone 4: Modern & Contemporary Indian Art",
+      "title": "Progressive Artists' Group & Contemporary Indian Visual Art",
+      "artistOrTradition": "Indian Modern & Contemporary Historiography (1947–Present)",
+      "period": "1947–Present (Curatorial Synthesis Panel)",
+      "meshName": "Painting_Contemporary_08_FacetedPortraitII",
+      "frameDimensionsMeters": [
+        1.5,
+        1.2
+      ],
+      "plaquePlacement": {
+        "position": [
+          -51.469,
+          1.35,
+          -18.24
+        ],
+        "rotationY": -1.5708
+      },
+      "fullImage": "/assets/museum/national-art-gallery/modern-contemporary/nag_modern_pag_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/modern-contemporary/nag_modern_pag_001_thumb.webp",
+      "fullBytes": 83910,
+      "thumbBytes": 21052,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://govtmuseumchennai.org"
+    },
+    {
+      "exhibitId": "nag_sculpture_bronze_001",
+      "zoneId": "sculpture-heritage",
+      "zoneName": "Zone 5: Indian Sculpture & Artistic Heritage",
+      "title": "Chola Bronze Tradition: Shiva and Parvati",
+      "artistOrTradition": "South India, Tamil Nadu, Chola Period Bronze Guild",
+      "period": "c. 1020–1040 CE (CMA 1961.94, CC0 Open Access)",
+      "meshName": "Painting_Traditional_07_MadhubaniFishII",
+      "frameDimensionsMeters": [
+        1.4,
+        1.1
+      ],
+      "plaquePlacement": {
+        "position": [
+          -55.95,
+          1.35,
+          1.982
+        ],
+        "rotationY": 3.1416
+      },
+      "fullImage": "/assets/museum/national-art-gallery/sculpture-heritage/nag_sculpture_bronze_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/sculpture-heritage/nag_sculpture_bronze_001_thumb.webp",
+      "fullBytes": 43574,
+      "thumbBytes": 9520,
+      "license": "CC0 1.0",
+      "sourceUrl": "https://clevelandart.org/art/1961.94"
+    },
+    {
+      "exhibitId": "nag_sculpture_stone_001",
+      "zoneId": "sculpture-heritage",
+      "zoneName": "Zone 5: Indian Sculpture & Artistic Heritage",
+      "title": "Indian Stone Sculpture Tradition: Bodhisattva Lokeshvara",
+      "artistOrTradition": "Eastern India, Bihar, Pala Dynasty Stone Guild",
+      "period": "Late 11th Century CE (CMA 1991.155, CC0 Open Access)",
+      "meshName": "Painting_Traditional_08_WarliVillageLife",
+      "frameDimensionsMeters": [
+        1.4,
+        1.1
+      ],
+      "plaquePlacement": {
+        "position": [
+          -48.95,
+          1.35,
+          1.982
+        ],
+        "rotationY": 3.1416
+      },
+      "fullImage": "/assets/museum/national-art-gallery/sculpture-heritage/nag_sculpture_stone_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/sculpture-heritage/nag_sculpture_stone_001_thumb.webp",
+      "fullBytes": 67876,
+      "thumbBytes": 13564,
+      "license": "CC0 1.0",
+      "sourceUrl": "https://clevelandart.org/art/1991.155"
+    },
+    {
+      "exhibitId": "nag_heritage_ajanta_001",
+      "zoneId": "sculpture-heritage",
+      "zoneName": "Zone 5: Indian Sculpture & Artistic Heritage",
+      "title": "Ajanta Cave 1 Mural: Bodhisattva Padmapani",
+      "artistOrTradition": "Vakataka Court–Monastic Muralists (Ajanta Cave 1)",
+      "period": "c. 450–490 CE (Public Domain Heritage Photograph)",
+      "meshName": "Painting_Classical_04_AjantaStyleBodhisattva",
+      "frameDimensionsMeters": [
+        1.6,
+        1.3
+      ],
+      "plaquePlacement": {
+        "position": [
+          -45.368,
+          1.35,
+          14.95
+        ],
+        "rotationY": -1.5708
+      },
+      "fullImage": "/assets/museum/national-art-gallery/sculpture-heritage/nag_heritage_ajanta_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/sculpture-heritage/nag_heritage_ajanta_001_thumb.webp",
+      "fullBytes": 252718,
+      "thumbBytes": 25618,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABodhisattva_Padmapani%2C_cave_1%2C_Ajanta%2C_India.jpg"
+    },
+    {
+      "exhibitId": "nag_heritage_temple_001",
+      "zoneId": "sculpture-heritage",
+      "zoneName": "Zone 5: Indian Sculpture & Artistic Heritage",
+      "title": "Brihadishvara Temple Vimana Walls (Thanjavur Architecture)",
+      "artistOrTradition": "Rajaraja Chola I Guild / Photographed by Capt. Linnaeus Tripe (1858)",
+      "period": "Temple c. 1010 CE · Archival Plate 1858 (CMA 2020.210, CC0)",
+      "meshName": "Painting_Classical_05_DashavataraofVishnu",
+      "frameDimensionsMeters": [
+        2.2,
+        1.2
+      ],
+      "plaquePlacement": {
+        "position": [
+          -45.368,
+          1.35,
+          10.85
+        ],
+        "rotationY": -1.5708
+      },
+      "fullImage": "/assets/museum/national-art-gallery/sculpture-heritage/nag_heritage_temple_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/sculpture-heritage/nag_heritage_temple_001_thumb.webp",
+      "fullBytes": 147064,
+      "thumbBytes": 18102,
+      "license": "CC0 1.0",
+      "sourceUrl": "https://clevelandart.org/art/2020.210"
+    },
+    {
+      "exhibitId": "nag_heritage_materials_001",
+      "zoneId": "sculpture-heritage",
+      "zoneName": "Zone 5: Indian Sculpture & Artistic Heritage",
+      "title": "Traditional Indian Painting Materials, Pigments & Techniques",
+      "artistOrTradition": "Indian Shilpa & Atelier Material Heritage",
+      "period": "Classical to Contemporary Craft Continuum",
+      "meshName": "Painting_Traditional_05_GondSpottedDeer",
+      "frameDimensionsMeters": [
+        1.8,
+        1.3
+      ],
+      "plaquePlacement": {
+        "position": [
+          -51.231,
+          1.35,
+          -6.3
+        ],
+        "rotationY": 1.5708
+      },
+      "fullImage": "/assets/museum/national-art-gallery/sculpture-heritage/nag_heritage_materials_001.webp",
+      "thumbImage": "/assets/museum/national-art-gallery/sculpture-heritage/nag_heritage_materials_001_thumb.webp",
+      "fullBytes": 59308,
+      "thumbBytes": 14546,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://govtmuseumchennai.org"
+    }
+  ]
+}

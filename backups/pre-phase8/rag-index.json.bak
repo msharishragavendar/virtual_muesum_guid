@@ -1,0 +1,1410 @@
+{
+  "schemaVersion": "2.0.0",
+  "generatedAt": "2026-12-09",
+  "totalIndexedItems": 43,
+  "itemsById": {
+    "wallart_01_west_canvas": {
+      "type": "painting",
+      "navigationTargetId": "main-gallery",
+      "objectId": "wallart_01_west_canvas",
+      "frameId": "wallart_01_west_frame",
+      "slot": "West Wall — Bay 1",
+      "title": "Navaneeta Krishna (Tanjore School)",
+      "artist": "Unknown artist (Tanjore School)",
+      "historicalPeriod": "Late 19th century (c. 1850–1900)",
+      "material": "Opaque watercolour, gold leaf and inset semi-precious stones/glass on cloth over wood",
+      "culturalSignificance": "Representative example of classic Thanjavur court and devotional painting combining ornate gilt relief work with Vaishnava iconography.",
+      "visitorExplanation": "Infant Krishna seated on a cushioned throne under a jewel-studded gilded arch flanked by attendants, exemplifying 19th-century Tanjore School craftsmanship.",
+      "englishDescription": "Traditional Tanjore (Thanjavur) devotional painting depicting child Krishna holding butter (Navaneeta Krishna) beneath an elaborate gilded mandapa arch.",
+      "tamilDescription": "தஞ்சாவூர் மரபு ஓவியம்: நவநீத கிருஷ்ணன் — 19-ஆம் நூற்றாண்டின் பிற்பகுதியில் தங்க இலை மற்றும் இரத்தின வேலைப்பாடுகளுடன் வரையப்பட்ட தென்னிந்திய பக்தி ஓவியம்.",
+      "confidence": "High",
+      "license": "Public domain (PD-Art)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Navaneeta_Krishna_-_Google_Art_Project.jpg",
+      "texturePath": "/assets/museum/main-gallery/paintings/wallart_01_navaneeta_krishna.jpg",
+      "dimensionsMeters": [
+        1.3,
+        1.7
+      ],
+      "worldCenter": [
+        -6.99,
+        2.75,
+        -54.2
+      ]
+    },
+    "wallart_02_west_canvas": {
+      "type": "painting",
+      "navigationTargetId": "main-gallery",
+      "objectId": "wallart_02_west_canvas",
+      "frameId": "wallart_02_west_frame",
+      "slot": "West Wall — Bay 2",
+      "title": "Venugopala Krishna (Tanjore Glass Painting)",
+      "artist": "Unknown artist (Tanjore tradition)",
+      "historicalPeriod": "Historical Thanjavur glass-painting tradition (exact date unverified)",
+      "material": "Reverse glass painting with gold foil and mineral pigments",
+      "culturalSignificance": "Demonstrates the South Indian Tanjore reverse-glass painting technique that flourished in Tamil Nadu during the 19th century.",
+      "visitorExplanation": "Krishna as Venugopala playing the bamboo flute beneath a flowering kadamba tree, surrounded by gopis and cattle.",
+      "englishDescription": "Traditional Tanjore reverse-glass painting portraying Venugopala Krishna playing the flute under a kadamba canopy.",
+      "tamilDescription": "தஞ்சாவூர் கண்ணாடி ஓவியம்: வேணுகோபால கிருஷ்ணன் — கடம்ப மரத்தின் கீழ் புல்லாங்குழல் வாசிக்கும் கிருஷ்ணரைக் காட்டும் தென்னிந்திய மரபுக் கலை.",
+      "confidence": "High",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venugopala_Tanjore_glass_painting.jpg",
+      "texturePath": "/assets/museum/main-gallery/paintings/wallart_02_venugopala_tanjore.jpg",
+      "dimensionsMeters": [
+        1.3,
+        1.7
+      ],
+      "worldCenter": [
+        -6.99,
+        2.75,
+        -57.4
+      ]
+    },
+    "wallart_03_west_canvas": {
+      "type": "painting",
+      "navigationTargetId": "main-gallery",
+      "objectId": "wallart_03_west_canvas",
+      "frameId": "wallart_03_west_frame",
+      "slot": "West Wall — Bay 3",
+      "title": "Portrait of Rani Bharani Thirunal Lakshmi Bayi of Travancore",
+      "artist": "Raja Ravi Varma (1848–1906)",
+      "historicalPeriod": "Late 19th century",
+      "material": "Oil on canvas",
+      "culturalSignificance": "Illustrates South Indian royal portraiture by Raja Ravi Varma, blending European academic oil realism with South Indian silk drapery and ornamentation.",
+      "visitorExplanation": "Full-length ceremonial oil portrait depicting the Senior Rani of Travancore in gold-woven silk beside marble columns.",
+      "englishDescription": "Oil portrait by Raja Ravi Varma capturing South Indian royal attire, jewellery, and architectural setting in luminous academic realism.",
+      "tamilDescription": "ராஜா ரவி வர்மாவின் எண்ணெய் வண்ண ஓவியம்: திருவிதாங்கூர் ராணி பரணி திருநாள் லட்சுமி பாய் — தென்னிந்திய பட்டு ஆடை மற்றும் ஆபரணங்களுடன் வரையப்பட்ட வரலாற்று உருவப்படம்.",
+      "confidence": "High",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rani_Bharani_Thirunal_Lakshmi_Bayi_of_Travancore_(1848%E2%80%931901).jpg",
+      "texturePath": "/assets/museum/main-gallery/paintings/wallart_03_rani_lakshmi_bayi.jpg",
+      "dimensionsMeters": [
+        1.3,
+        1.7
+      ],
+      "worldCenter": [
+        -6.99,
+        2.75,
+        -67
+      ]
+    },
+    "wallart_04_west_canvas": {
+      "type": "painting",
+      "navigationTargetId": "main-gallery",
+      "objectId": "wallart_04_west_canvas",
+      "frameId": "wallart_04_west_frame",
+      "slot": "West Wall — Bay 4",
+      "title": "Portrait of a Lady",
+      "artist": "Raja Ravi Varma (1848–1906)",
+      "historicalPeriod": "Late 19th century",
+      "material": "Oil on canvas",
+      "culturalSignificance": "Exemplifies Ravi Varma’s nuanced study of textile sheen, regional jewellery, and dignified feminine portraiture in modern Indian art.",
+      "visitorExplanation": "A seated Indian woman dressed in an indigo and gold-brocade saree resting her hands gracefully before a stone colonnade.",
+      "englishDescription": "Seated portrait in oil on canvas by Raja Ravi Varma showcasing delicate rendering of gold-bordered silk and traditional ornaments.",
+      "tamilDescription": "ராஜா ரவி வர்மாவின் ஓவியம்: அமர்ந்திருக்கும் இந்தியப் பெண் — தங்க சரிகை சேலை மற்றும் பாரம்பரிய அணிகலன்களின் நுட்பத்தைக் காட்டும் எண்ணெய் வண்ண ஓவியம்.",
+      "confidence": "High",
+      "license": "Public domain (PD-Art)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma_-_Portrait_of_a_Lady_-_Google_Art_Project.jpg",
+      "texturePath": "/assets/museum/main-gallery/paintings/wallart_04_portrait_lady_ravi_varma.jpg",
+      "dimensionsMeters": [
+        1.3,
+        1.7
+      ],
+      "worldCenter": [
+        -6.99,
+        2.75,
+        -70.2
+      ]
+    },
+    "wallart_05_east_canvas": {
+      "type": "painting",
+      "navigationTargetId": "main-gallery",
+      "objectId": "wallart_05_east_canvas",
+      "frameId": "wallart_05_east_frame",
+      "slot": "East Wall — Bay 5",
+      "title": "Sairandhri (Draupadi in Virata’s Palace)",
+      "artist": "Raja Ravi Varma (1848–1906)",
+      "historicalPeriod": "1891",
+      "material": "Oil on canvas",
+      "culturalSignificance": "Celebrated narrative canvas interpreting a dramatic episode from the Virata Parva of the Mahabharata.",
+      "visitorExplanation": "Draupadi in disguise as Sairandhri pausing anxiously on palace steps carved with stone elephant reliefs while watched by a palace guard.",
+      "englishDescription": "1891 narrative oil painting by Raja Ravi Varma depicting Sairandhri on sandstone steps beside a sculpted elephant relief.",
+      "tamilDescription": "ராஜா ரவி வர்மாவின் 1891 ஓவியம்: சைரந்திரி — மகாபாரதத்தின் விராட பர்வக் காட்சியை சிற்பப் பின்னணியுடன் சித்தரிக்கும் வரலாற்றுப் படைப்பு.",
+      "confidence": "High",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Sairandhri_(1891).jpg",
+      "texturePath": "/assets/museum/main-gallery/paintings/wallart_05_sairandhri_ravi_varma.jpg",
+      "dimensionsMeters": [
+        1.3,
+        1.7
+      ],
+      "worldCenter": [
+        6.99,
+        2.75,
+        -67
+      ]
+    },
+    "wallart_06_east_canvas": {
+      "type": "painting",
+      "navigationTargetId": "main-gallery",
+      "objectId": "wallart_06_east_canvas",
+      "frameId": "wallart_06_east_frame",
+      "slot": "East Wall — Bay 6",
+      "title": "Brahma Seated on Hamsa (Mankot Pahari Miniature)",
+      "artist": "Unknown artist (Mankot School, Pahari)",
+      "historicalPeriod": "c. 1720 CE",
+      "material": "Gouache and ink on handmade paper",
+      "culturalSignificance": "Early 18th-century Pahari miniature from Mankot noted for bold crimson backgrounds and crisp linear iconography.",
+      "visitorExplanation": "Four-headed Brahma riding a white swan (hamsa) and holding a manuscript, rosary, fly-whisk, and water pot against a vivid red ground.",
+      "englishDescription": "Early 18th-century Mankot Pahari miniature painting showing Brahma seated upon the celestial swan against a brilliant vermilion ground.",
+      "tamilDescription": "பஹாரி சிற்றோவியம் (கி.பி. 1720, மான்கோட்): அன்னப் பறவையின் மீது அமர்ந்திருக்கும் நான்முகப் பிரம்மா — அடர் சிவப்புப் பின்னணியில் வரையப்பட்ட செவ்வியல் ஓவியம்.",
+      "confidence": "High",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1720_CE_Brahma_on_hamsa,_Pahari_school_of_chitra,_Mankot_Himachal_Pradesh.jpg",
+      "texturePath": "/assets/museum/main-gallery/paintings/wallart_06_brahma_pahari.jpg",
+      "dimensionsMeters": [
+        1.3,
+        1.7
+      ],
+      "worldCenter": [
+        6.99,
+        2.75,
+        -57.4
+      ]
+    },
+    "wallart_07_north_canvas": {
+      "type": "painting",
+      "navigationTargetId": "main-gallery",
+      "objectId": "wallart_07_north_canvas",
+      "frameId": "wallart_07_north_frame",
+      "slot": "North Wall — Bay 7",
+      "title": "Goddess Saraswati",
+      "artist": "Raja Ravi Varma (1848–1906)",
+      "historicalPeriod": "1894",
+      "material": "Oil / chromolithographic reference from original 1894 painting tradition",
+      "culturalSignificance": "One of the most influential modern Indian visual depictions of the Goddess of Learning and Music, shaping South Asian iconography since the 1890s.",
+      "visitorExplanation": "Saraswati seated on a lakeside rock playing the Saraswati veena, accompanied by her peacock amidst lush forest foliage.",
+      "englishDescription": "Iconic 1894 painting by Raja Ravi Varma portraying Goddess Saraswati playing the veena beside a forest stream and peacock.",
+      "tamilDescription": "ராஜா ரவி வர்மாவின் 1894 ஓவியம்: கலைமகள் சரஸ்வதி — காட்டருவி மற்றும் மயிலுடன் வீணை மீட்டும் சரஸ்வதி தேவியின் புகழ்பெற்ற ஓவியம்.",
+      "confidence": "High",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saraswati_by_Raja_Ravi_Varma.jpg",
+      "texturePath": "/assets/museum/main-gallery/paintings/wallart_07_saraswati_ravi_varma.jpg",
+      "dimensionsMeters": [
+        1.6,
+        2
+      ],
+      "worldCenter": [
+        -4.4,
+        2.75,
+        -74.19
+      ]
+    },
+    "wallart_08_north_canvas": {
+      "type": "painting",
+      "navigationTargetId": "main-gallery",
+      "objectId": "wallart_08_north_canvas",
+      "frameId": "wallart_08_north_frame",
+      "slot": "North Wall — Bay 8",
+      "title": "Woman Holding a Fruit",
+      "artist": "Raja Ravi Varma (1848–1906)",
+      "historicalPeriod": "Late 19th century",
+      "material": "Oil on canvas",
+      "culturalSignificance": "Renowned portrait study showcasing Ravi Varma’s mastery of warm chiaroscuro lighting, traditional ear ornaments (jhumka), and soft drapery.",
+      "visitorExplanation": "An intimate half-length portrait of an Indian lady holding a golden fruit in her raised right hand.",
+      "englishDescription": "Late 19th-century oil painting by Raja Ravi Varma depicting a woman in rose-toned silk holding a fruit.",
+      "tamilDescription": "ராஜா ரவி வர்மாவின் ஓவியம்: பழம் ஏந்திய பெண் — மென்மையான ஒளி-நிழல் மற்றும் பாரம்பரிய நகை அமைப்புடன் கூடிய 19-ஆம் நூற்றாண்டு ஓவியம்.",
+      "confidence": "High",
+      "license": "Public domain (PD-Art)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma_-_Woman_Holding_a_Fruit_-_Google_Art_Project.jpg",
+      "texturePath": "/assets/museum/main-gallery/paintings/wallart_08_woman_fruit_ravi_varma.jpg",
+      "dimensionsMeters": [
+        1.6,
+        2
+      ],
+      "worldCenter": [
+        4.4,
+        2.75,
+        -74.19
+      ]
+    },
+    "wallart_09_south_canvas": {
+      "type": "painting",
+      "navigationTargetId": "main-gallery",
+      "objectId": "wallart_09_south_canvas",
+      "frameId": "wallart_09_south_frame",
+      "slot": "South Wall — Bay 9",
+      "title": "Gajalakshmi in Tanjore Style",
+      "artist": "Archana Devarkonda (attributed photographer/creator)",
+      "historicalPeriod": "Traditional Thanjavur style work (modern traditional execution, 2011)",
+      "material": "Gold leaf, gesso relief, and mineral pigments on board",
+      "culturalSignificance": "Represents the auspicious Tamil motif of Gajalakshmi flanked by sacred white elephants beneath a traditional Thanjavur kumbha-arch canopy.",
+      "visitorExplanation": "Lakshmi seated upon a blooming pink lotus while two caparisoned elephants lift ritual vessels above her crown.",
+      "englishDescription": "Traditional Thanjavur-style composition featuring Goddess Gajalakshmi on a lotus pedestal flanked by white elephants.",
+      "tamilDescription": "தஞ்சாவூர் பாணி ஓவியம்: கஜலட்சுமி — தாமரை பீடத்தில் அமர்ந்திருக்கும் லட்சுமி தேவியை இரு வெள்ளை யானைகள் வழிபடும் மங்களக் காட்சி.",
+      "confidence": "High",
+      "license": "Free Art License (FAL)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gajalakshmi_in_Tanjore_Painting.png",
+      "texturePath": "/assets/museum/main-gallery/paintings/wallart_09_gajalakshmi_tanjore.jpg",
+      "dimensionsMeters": [
+        1.6,
+        2
+      ],
+      "worldCenter": [
+        4.4,
+        2.75,
+        -50.21
+      ]
+    },
+    "wallart_10_south_canvas": {
+      "type": "painting",
+      "navigationTargetId": "main-gallery",
+      "objectId": "wallart_10_south_canvas",
+      "frameId": "wallart_10_south_frame",
+      "slot": "South Wall — Bay 10",
+      "title": "A Lady Gazing at Doves (Pahari Miniature)",
+      "artist": "Anonymous Indian master (Guler / Pahari School)",
+      "historicalPeriod": "c. 1770–1810",
+      "material": "Opaque watercolour and gold on paper",
+      "culturalSignificance": "Refined late 18th-century Indian court miniature illustrating delicate botanical borders, swirling cloud bands, and poetic terrace architecture.",
+      "visitorExplanation": "A noblewoman seated on an open terrace watching white doves gather along the marble balustrade as swirling monsoon clouds drift overhead.",
+      "englishDescription": "Late 18th-century Indian miniature painting showing a lady seated on a floral-carpeted terrace watching doves below stylized cloud scrolls.",
+      "tamilDescription": "இந்திய சிற்றோவியம் (கி.பி. 1770–1810): புறாக்களைப் பார்க்கும் பெண்மணி — மேகச் சுருள்களும் மாடப் புறாக்களும் நிறைந்த அரசவைச் சிற்றோவியம்.",
+      "confidence": "High",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Lady_Gazing_at_Doves.jpg",
+      "texturePath": "/assets/museum/main-gallery/paintings/wallart_10_lady_doves_pahari.jpg",
+      "dimensionsMeters": [
+        1.6,
+        2
+      ],
+      "worldCenter": [
+        -4.4,
+        2.75,
+        -50.21
+      ]
+    },
+    "relief_east_01": {
+      "type": "relief",
+      "navigationTargetId": "main-gallery",
+      "objectId": "relief_east_01",
+      "slabId": "relief_east_01_slab",
+      "slot": "East Wall — North Relief Bay",
+      "title": "Amaravati Stupa Limestone Relief — Purnaghata (Vase of Abundance)",
+      "historicalPeriod": "c. 150 CE (Satavahana period)",
+      "material": "Carved Palnad / Amaravati limestone",
+      "culturalSignificance": "Documented Amaravati School casing slab held at Government Museum, Chennai (Acc. No. 190), showcasing the sacred Purnaghata lotus-overflowing vessel.",
+      "visitorExplanation": "Low-relief limestone drum slab carved with an ornate overflowing ceremonial vase surrounded by lotus medallions symbolizing abundance and auspiciousness.",
+      "englishDescription": "Amaravati Buddhist limestone relief slab (Government Museum, Chennai collection) depicting the auspicious Purnaghata vase framed by lotus rosettes.",
+      "tamilDescription": "அமராவதி சுண்ணாம்புக்கல் புடைப்புச் சிற்பம் (கி.பி. 150, சென்னை அரசு அருங்காட்சியகம்): பூரண கும்பம் — வளம் மற்றும் மங்களத்தின் அடையாளமாகத் தாமரை மலர்களுடன் செதுக்கப்பட்டது.",
+      "confidence": "High",
+      "license": "CC BY-SA 4.0 (Photo: Richard Mortel)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Govt_museum_chennai_Amaravati_stupam_1.jpg",
+      "texturePath": "/assets/museum/main-gallery/reliefs/relief_east_01_amaravati_chennai.jpg",
+      "dimensionsMeters": [
+        0.94,
+        1.34
+      ],
+      "worldCenter": [
+        6.92,
+        2.75,
+        -70.2
+      ]
+    },
+    "relief_east_02": {
+      "type": "relief",
+      "navigationTargetId": "main-gallery",
+      "objectId": "relief_east_02",
+      "slabId": "relief_east_02_slab",
+      "slot": "East Wall — South Relief Bay",
+      "title": "Amaravati Stupa Limestone Drum Slab Relief",
+      "historicalPeriod": "3rd century CE (Ikshvaku / late Satavahana phase)",
+      "material": "Carved Amaravati limestone",
+      "culturalSignificance": "Detailed miniature architectural model of the Mahachaitya at Amaravati carved onto the stupa drum itself (British Museum comparative reference).",
+      "visitorExplanation": "Intricate limestone relief showing the dome, railings, gateway pillars (ayaka pillars), worshipping devotees, and Buddha standing at the entrance.",
+      "englishDescription": "Third-century CE Amaravati limestone drum slab depicting the sculpted facade, garlands, guardian lions, and standing Buddha of a great stupa.",
+      "tamilDescription": "அமராவதி ஸ்தூபி சுண்ணாம்புக்கல் சிற்பம் (கி.பி. 3-ஆம் நூற்றாண்டு): மகாதாது கோபுரத்தின் முகப்பு, சிங்கத் தூண்கள் மற்றும் புத்தர் உருவத்தைக் காட்டும் நுண்ணிய புடைப்புச் சிற்பம்.",
+      "confidence": "High",
+      "license": "CC BY-SA 3.0 (Photo: Gryffindor)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Museum_Asia_14.jpg",
+      "texturePath": "/assets/museum/main-gallery/reliefs/relief_east_02_amaravati_drum_slab.jpg",
+      "dimensionsMeters": [
+        0.94,
+        1.34
+      ],
+      "worldCenter": [
+        6.92,
+        2.75,
+        -54.2
+      ]
+    },
+    "exhibit_E01_obj0": {
+      "type": "exhibit",
+      "navigationTargetId": "main-gallery",
+      "objectId": "exhibit_E01_obj0",
+      "parentCase": "exhibit_E01",
+      "infoboardId": "infoboard_01_label",
+      "displayName": "Nataraja, Shiva as the Lord of Dance (Chola Bronze)",
+      "historicalPeriod": "1000s CE (11th century) — South India, Tamil Nadu, Chola period (900–1200s)",
+      "material": "Bronze (PBR patina & normal maps)",
+      "description": "High-detail 98,795-triangle museum scan (Cleveland Museum of Art 1930.331, CC0 Open Access) loaded at runtime on plinth_center, showing four arms, jatamakuta crown, Prabhavali flame aureole, and Apasmara base. Original GLB mesh preserved & hidden at runtime.",
+      "confidence": "High",
+      "sourceUrl": "https://clevelandart.org/art/1930.331",
+      "worldCenter": [
+        0,
+        1.6,
+        -62.2
+      ],
+      "dimensionsMeters": [
+        0.89,
+        0.99,
+        0.32
+      ],
+      "triangleCount": 98795,
+      "notes": "Replaced visually at runtime with CC0 Cleveland Museum of Art 1930.331 GLB; original GLB exhibit_E01_obj0 mesh preserved untouched."
+    },
+    "exhibit_E02_obj0": {
+      "type": "exhibit",
+      "navigationTargetId": "main-gallery",
+      "objectId": "exhibit_E02_obj0",
+      "parentCase": "exhibit_E02",
+      "infoboardId": "infoboard_02_label",
+      "displayName": "Seated Stone Sculpture",
+      "historicalPeriod": "Unverified",
+      "material": "Red Sandstone",
+      "description": "Seated cross-legged meditative figure on a stepped lotus plinth backed by an arched stele. Buddha vs. Tirthankara cannot be resolved cleanly from mesh detail.",
+      "confidence": "Unknown",
+      "sourceUrl": "https://govtmuseumchennai.org",
+      "worldCenter": [
+        -5.4,
+        1.56,
+        -54
+      ],
+      "dimensionsMeters": [
+        0.63,
+        1.22,
+        0.63
+      ],
+      "triangleCount": 2988,
+      "notes": "Retained intact with neutral title on infoboard_02."
+    },
+    "exhibit_E03_obj0": {
+      "type": "exhibit",
+      "navigationTargetId": "main-gallery",
+      "objectId": "exhibit_E03_obj0",
+      "parentCase": "exhibit_E03",
+      "infoboardId": "infoboard_03_label",
+      "displayName": "Tiered Brass Ceremonial Lamp",
+      "historicalPeriod": "Unverified",
+      "material": "Cast Brass",
+      "description": "Three-tiered standing ceremonial lamp with flared circular bowls atop a stepped circular base.",
+      "confidence": "Medium",
+      "sourceUrl": "https://www.britannica.com/art/South-Indian-bronze",
+      "worldCenter": [
+        5.4,
+        1.08,
+        -54
+      ],
+      "dimensionsMeters": [
+        0.3,
+        0.66,
+        0.3
+      ],
+      "triangleCount": 1280,
+      "notes": "Retained intact; clearly depicts traditional tiered temple lamp typology."
+    },
+    "exhibit_E04_obj0": {
+      "type": "exhibit",
+      "navigationTargetId": "main-gallery",
+      "objectId": "exhibit_E04_obj0",
+      "parentCase": "exhibit_E04",
+      "infoboardId": "infoboard_04_label",
+      "displayName": "Terracotta Vessel Ensemble",
+      "historicalPeriod": "Unverified",
+      "material": "Fired Terracotta Clay",
+      "description": "Glass-enclosed group of four terracotta vessels: one globular pot, one open bowl, and two small shallow dishes.",
+      "confidence": "Medium",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/38415",
+      "worldCenter": [
+        -2.6,
+        1.02,
+        -54.81
+      ],
+      "dimensionsMeters": [
+        0.54,
+        0.32,
+        0.39
+      ],
+      "triangleCount": 2912,
+      "notes": "Retained intact inside original vitrine."
+    },
+    "exhibit_E05_obj0": {
+      "type": "exhibit",
+      "navigationTargetId": "main-gallery",
+      "objectId": "exhibit_E05_obj0",
+      "parentCase": "exhibit_E05",
+      "infoboardId": "infoboard_05_label",
+      "displayName": "Paired Earthenware Jars",
+      "historicalPeriod": "Unverified",
+      "material": "Painted Ceramic",
+      "description": "Two rounded earthenware jars with everted necks displayed side by side inside a glass vitrine.",
+      "confidence": "Unknown",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/38415",
+      "worldCenter": [
+        2.58,
+        1.01,
+        -54.8
+      ],
+      "dimensionsMeters": [
+        0.59,
+        0.31,
+        0.3
+      ],
+      "triangleCount": 2128,
+      "notes": "Retained intact; cultural period marked unverified."
+    },
+    "exhibit_E06_obj0": {
+      "type": "exhibit",
+      "navigationTargetId": "main-gallery",
+      "objectId": "exhibit_E06_obj0",
+      "parentCase": "exhibit_E06",
+      "infoboardId": "infoboard_06_label",
+      "displayName": "Four-Lion Stone Capital (Ashokan Motif)",
+      "historicalPeriod": "Unverified provenance (motif reference: Mauryan style, c. 3rd c. BCE)",
+      "material": "Polished Sandstone",
+      "description": "Four addorsed lions seated on a carved circular abacus above an inverted bell base, echoing the Ashokan Lion Capital form.",
+      "confidence": "Medium",
+      "sourceUrl": "https://www.britannica.com/topic/Lion-Capital-of-Ashoka",
+      "worldCenter": [
+        -5,
+        1.58,
+        -66
+      ],
+      "dimensionsMeters": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "triangleCount": 9376,
+      "notes": "High-detail 9,376-triangle asset retained intact."
+    },
+    "exhibit_E07_obj0": {
+      "type": "exhibit",
+      "navigationTargetId": "main-gallery",
+      "objectId": "exhibit_E07_obj0",
+      "parentCase": "exhibit_E07",
+      "infoboardId": "infoboard_07_label",
+      "displayName": "Celadon-Glazed Ceramic Vase",
+      "historicalPeriod": "Unverified",
+      "material": "Celadon-Glazed Ceramic",
+      "description": "Elongated ovoid ceramic vase with pale green glaze and narrow flared mouth.",
+      "confidence": "Unknown",
+      "sourceUrl": "https://govtmuseumchennai.org",
+      "worldCenter": [
+        5,
+        1.53,
+        -66
+      ],
+      "dimensionsMeters": [
+        0.3,
+        0.55,
+        0.3
+      ],
+      "triangleCount": 1176,
+      "notes": "Retained intact; exact kiln origin unverified."
+    },
+    "exhibit_E08_obj0": {
+      "type": "exhibit",
+      "navigationTargetId": "main-gallery",
+      "objectId": "exhibit_E08_obj0",
+      "parentCase": "exhibit_E08",
+      "infoboardId": "infoboard_08_label",
+      "displayName": "Large Terracotta Storage Vessel",
+      "historicalPeriod": "Unverified",
+      "material": "Fired Terracotta Clay",
+      "description": "Wide-bodied globular terracotta storage jar resting on a broad low plinth.",
+      "confidence": "Unknown",
+      "sourceUrl": "https://govtmuseumchennai.org",
+      "worldCenter": [
+        -6,
+        0.75,
+        -57.3
+      ],
+      "dimensionsMeters": [
+        0.6,
+        0.7,
+        0.6
+      ],
+      "triangleCount": 952,
+      "notes": "Retained intact; exact site provenance unverified."
+    },
+    "exhibit_E09_obj0": {
+      "type": "exhibit",
+      "navigationTargetId": "main-gallery",
+      "objectId": "exhibit_E09_obj0",
+      "parentCase": "exhibit_E09",
+      "infoboardId": "infoboard_09_label",
+      "displayName": "Cobalt-Glazed Ceramic Flask",
+      "historicalPeriod": "Unverified",
+      "material": "Cobalt-Glazed Ceramic",
+      "description": "Bulbous flask rising to a narrow elongated neck and flared rim in cobalt-blue glaze.",
+      "confidence": "Unknown",
+      "sourceUrl": "https://govtmuseumchennai.org",
+      "worldCenter": [
+        6,
+        1.19,
+        -57.3
+      ],
+      "dimensionsMeters": [
+        0.28,
+        0.48,
+        0.28
+      ],
+      "triangleCount": 1176,
+      "notes": "Retained intact; workshop origin unverified."
+    },
+    "exhibit_E10_obj0": {
+      "type": "exhibit",
+      "navigationTargetId": "main-gallery",
+      "objectId": "exhibit_E10_obj0",
+      "parentCase": "exhibit_E10",
+      "infoboardId": "infoboard_10_label",
+      "displayName": "Open Illuminated Manuscript Folio (Farhang-i Jahangiri Reference Texture)",
+      "historicalPeriod": "Early 17th century reference folio (Mughal royal manuscript tradition); 3D prop provenance unverified",
+      "material": "Illuminated folio paper over teak cover",
+      "description": "INSPECTED ANOMALY RESULT: Legitimate open two-page manuscript sheet (4 triangles, folded V-profile) resting directly atop teak board E10_obj1. Previously appeared blocky/unrealistic due to a low-res dashed-line placeholder texture (manuscript_page). Now enhanced with a CC0 Mughal illuminated folio texture while keeping exact geometry.",
+      "confidence": "Medium",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:India,_Mughal,_early_17th_century_-_An_Illuminated_Folio_from_the_Royal_Manuscript_of_the_Farhang-i_Jahangiri_(_-_2013.318.b_-_Cleveland_Museum_of_Art.jpg",
+      "worldCenter": [
+        0,
+        0.9,
+        -70.8
+      ],
+      "dimensionsMeters": [
+        0.28,
+        0.02,
+        0.2
+      ],
+      "triangleCount": 4,
+      "notes": "Resolved E10_obj0 inspection: legitimate open folio object; replaced placeholder manuscript_page map with authentic illuminated folio image."
+    },
+    "exhibit_E10_obj1": {
+      "type": "exhibit",
+      "navigationTargetId": "main-gallery",
+      "objectId": "exhibit_E10_obj1",
+      "parentCase": "exhibit_E10",
+      "infoboardId": "infoboard_10_label",
+      "displayName": "Manuscript Teak Backing Board",
+      "historicalPeriod": "Unverified",
+      "material": "Teak Wood",
+      "description": "Rectangular wooden cover board supporting the open manuscript folio exhibit_E10_obj0 inside showcase E10.",
+      "confidence": "Medium",
+      "sourceUrl": "https://govtmuseumchennai.org",
+      "worldCenter": [
+        0,
+        0.87,
+        -70.8
+      ],
+      "dimensionsMeters": [
+        0.34,
+        0.03,
+        0.24
+      ],
+      "triangleCount": 12,
+      "notes": "Legitimate support board beneath E10_obj0."
+    },
+    "exhibit_E10_obj2": {
+      "type": "exhibit",
+      "navigationTargetId": "main-gallery",
+      "objectId": "exhibit_E10_obj2",
+      "parentCase": "exhibit_E10",
+      "infoboardId": "infoboard_10_label",
+      "displayName": "Velvet Numismatic Presentation Tray",
+      "historicalPeriod": "Unverified",
+      "material": "Maroon Velvet-Lined Tray",
+      "description": "Rectangular velvet presentation tray holding the silver coin discs (E10_obj4) inside showcase E10.",
+      "confidence": "Medium",
+      "sourceUrl": "https://govtmuseumchennai.org",
+      "worldCenter": [
+        -0.58,
+        0.86,
+        -70.52
+      ],
+      "dimensionsMeters": [
+        0.38,
+        0.01,
+        0.24
+      ],
+      "triangleCount": 12,
+      "notes": "Legitimate display tray inside showcase E10."
+    },
+    "exhibit_E10_obj3": {
+      "type": "exhibit",
+      "navigationTargetId": "main-gallery",
+      "objectId": "exhibit_E10_obj3",
+      "parentCase": "exhibit_E10",
+      "infoboardId": "infoboard_10_label",
+      "displayName": "Gold Coin & Ornament Arrangement",
+      "historicalPeriod": "Unverified",
+      "material": "Gold-Colored Metal Alloy",
+      "description": "Curved sequence of small gold-colored beads/ornament elements arranged across the central showcase deck.",
+      "confidence": "Unknown",
+      "sourceUrl": "https://govtmuseumchennai.org",
+      "worldCenter": [
+        -0.04,
+        0.88,
+        -70.8
+      ],
+      "dimensionsMeters": [
+        1.4,
+        0.04,
+        0.63
+      ],
+      "triangleCount": 2384,
+      "notes": "Retained intact inside showcase E10."
+    },
+    "exhibit_E10_obj4": {
+      "type": "exhibit",
+      "navigationTargetId": "main-gallery",
+      "objectId": "exhibit_E10_obj4",
+      "parentCase": "exhibit_E10",
+      "infoboardId": "infoboard_10_label",
+      "displayName": "Historical Silver Coin Set (6 Discs)",
+      "historicalPeriod": "Unverified",
+      "material": "Silver-Colored Metal",
+      "description": "Six thin circular silver-colored coin discs resting on velvet tray E10_obj2; no legible inscriptions modeled on mesh.",
+      "confidence": "Unknown",
+      "sourceUrl": "https://govtmuseumchennai.org",
+      "worldCenter": [
+        -0.59,
+        0.87,
+        -70.52
+      ],
+      "dimensionsMeters": [
+        0.3,
+        0.005,
+        0.07
+      ],
+      "triangleCount": 392,
+      "notes": "Retained intact; dynasty/mint cannot be identified without legend."
+    },
+    "exhibit_E10_obj5": {
+      "type": "exhibit",
+      "navigationTargetId": "main-gallery",
+      "objectId": "exhibit_E10_obj5",
+      "parentCase": "exhibit_E10",
+      "infoboardId": "infoboard_10_label",
+      "displayName": "Circular Leather Shield Body (Dhal Motif)",
+      "historicalPeriod": "Unverified",
+      "material": "Tanned Leather",
+      "description": "Circular convex leather shield propped at an angle inside showcase E10, paired with brass bosses E10_obj6.",
+      "confidence": "Medium",
+      "sourceUrl": "https://govtmuseumchennai.org",
+      "worldCenter": [
+        -0.2,
+        0.99,
+        -71.03
+      ],
+      "dimensionsMeters": [
+        0.41,
+        0.36,
+        0.2
+      ],
+      "triangleCount": 640,
+      "notes": "Forms composite shield assembly with E10_obj6 and E10_obj7."
+    },
+    "exhibit_E10_obj6": {
+      "type": "exhibit",
+      "navigationTargetId": "main-gallery",
+      "objectId": "exhibit_E10_obj6",
+      "parentCase": "exhibit_E10",
+      "infoboardId": "infoboard_10_label",
+      "displayName": "Brass Shield Bosses (3 Bosses)",
+      "historicalPeriod": "Unverified",
+      "material": "Cast Brass",
+      "description": "Three domed metallic bosses mounted onto the outer face of shield E10_obj5.",
+      "confidence": "Medium",
+      "sourceUrl": "https://govtmuseumchennai.org",
+      "worldCenter": [
+        -0.2,
+        1.01,
+        -71.07
+      ],
+      "dimensionsMeters": [
+        0.22,
+        0.19,
+        0.12
+      ],
+      "triangleCount": 320,
+      "notes": "Integral fixture of shield E10_obj5."
+    },
+    "exhibit_E10_obj7": {
+      "type": "exhibit",
+      "navigationTargetId": "main-gallery",
+      "objectId": "exhibit_E10_obj7",
+      "parentCase": "exhibit_E10",
+      "infoboardId": "infoboard_10_label",
+      "displayName": "Wooden Shield Support Easel",
+      "historicalPeriod": "Unverified",
+      "material": "Teak Wood",
+      "description": "Small vertical teak rest supporting leather shield E10_obj5 inside the glass showcase.",
+      "confidence": "Medium",
+      "sourceUrl": "https://govtmuseumchennai.org",
+      "worldCenter": [
+        -0.2,
+        0.92,
+        -71.15
+      ],
+      "dimensionsMeters": [
+        0.12,
+        0.13,
+        0.02
+      ],
+      "triangleCount": 12,
+      "notes": "Display mount behind shield."
+    },
+    "exhibit_E10_obj8": {
+      "type": "exhibit",
+      "navigationTargetId": "main-gallery",
+      "objectId": "exhibit_E10_obj8",
+      "parentCase": "exhibit_E10",
+      "infoboardId": "infoboard_10_label",
+      "displayName": "Small Brass Vessel (Kalash Motif)",
+      "historicalPeriod": "Unverified",
+      "material": "Cast Brass",
+      "description": "Miniature rounded brass pot with everted rim at the east end of showcase E10.",
+      "confidence": "Unknown",
+      "sourceUrl": "https://govtmuseumchennai.org",
+      "worldCenter": [
+        0.84,
+        0.95,
+        -70.78
+      ],
+      "dimensionsMeters": [
+        0.16,
+        0.19,
+        0.16
+      ],
+      "triangleCount": 1064,
+      "notes": "Retained intact."
+    },
+    "exhibit_E11_obj0": {
+      "type": "exhibit",
+      "navigationTargetId": "main-gallery",
+      "objectId": "exhibit_E11_obj0",
+      "parentCase": "exhibit_E11",
+      "infoboardId": "infoboard_11_label",
+      "displayName": "Wooden Storage Chest Body",
+      "historicalPeriod": "Unverified",
+      "material": "Teak Wood",
+      "description": "Rectangular lidded wooden coffer on low pedestal; paired with brass bindings E11_obj1.",
+      "confidence": "Unknown",
+      "sourceUrl": "https://govtmuseumchennai.org",
+      "worldCenter": [
+        -5.9,
+        0.62,
+        -71.2
+      ],
+      "dimensionsMeters": [
+        0.94,
+        0.44,
+        0.52
+      ],
+      "triangleCount": 24,
+      "notes": "Retained intact."
+    },
+    "exhibit_E11_obj1": {
+      "type": "exhibit",
+      "navigationTargetId": "main-gallery",
+      "objectId": "exhibit_E11_obj1",
+      "parentCase": "exhibit_E11",
+      "infoboardId": "infoboard_11_label",
+      "displayName": "Brass Chest Bindings & Lockplate",
+      "historicalPeriod": "Unverified",
+      "material": "Cast Brass",
+      "description": "Brass corner straps and central keyhole escutcheon fitted around wooden chest E11_obj0.",
+      "confidence": "Unknown",
+      "sourceUrl": "https://govtmuseumchennai.org",
+      "worldCenter": [
+        -5.89,
+        0.63,
+        -71.2
+      ],
+      "dimensionsMeters": [
+        0.64,
+        0.46,
+        0.54
+      ],
+      "triangleCount": 36,
+      "notes": "Retained intact."
+    },
+    "exhibit_E12_obj0": {
+      "type": "exhibit",
+      "navigationTargetId": "main-gallery",
+      "objectId": "exhibit_E12_obj0",
+      "parentCase": "exhibit_E12",
+      "infoboardId": "infoboard_12_label",
+      "displayName": "Brass Ceremonial Bell",
+      "historicalPeriod": "Unverified",
+      "material": "Cast Brass",
+      "description": "Cast brass temple bell with smooth flared body and spherical finial handle.",
+      "confidence": "Medium",
+      "sourceUrl": "https://www.britannica.com/art/South-Indian-bronze",
+      "worldCenter": [
+        5.9,
+        0.98,
+        -71.2
+      ],
+      "dimensionsMeters": [
+        0.33,
+        0.45,
+        0.33
+      ],
+      "triangleCount": 968,
+      "notes": "Confirmed bell typology via 3D mesh render; provenance remains unverified."
+    },
+    "arch_nataraja_001": {
+      "artifactId": "arch_nataraja_001",
+      "name": "Shiva Nataraja (Lord of the Dance)",
+      "category": "Bronze Sculpture",
+      "gallery": "Archaeology and Bronze Gallery",
+      "galleryId": "archaeology-bronze",
+      "locationWithinGallery": "Dedicated Bronze Centerpiece Pedestal (Central Rotunda Showcase)",
+      "historicalPeriod": "Unverified (contemporary 3D digital artwork; Chola iconographic style)",
+      "geographicProvenance": "Unverified (stylistic reference: Tamil Nadu Chola bronze tradition)",
+      "material": "Bronze (PBR copper alloy appearance)",
+      "sourceDerivedFacts": {
+        "historicalPeriod": "Unverified (contemporary 3D digital artwork; Chola iconographic style)",
+        "geographicProvenance": "Unverified (stylistic reference: Tamil Nadu Chola bronze tradition)",
+        "material": "Bronze (PBR copper alloy appearance)"
+      },
+      "explanatoryText": {
+        "description": {
+          "en": "Contemporary four-armed Shiva Nataraja digital sculpture in the Ananda Tandava pose within a circular flaming Prabhavali aureole over Apasmara. Displayed in the Archaeology & Bronze wing, separate from the Main Gallery exhibition.",
+          "ta": "ஆனந்த தாண்டவ நடராஜர் வெண்கல வடிவச் சிற்பம் — நான்கு கரங்கள், சுடர் பிரபாமண்டல வட்டம் மற்றும் அபஸ்மாரன் மீது ஆடும் கோலம். தொல்லியல் மற்றும் வெண்கலக் கூடத்தின் மையப் பீடத்தில் அமைக்கப்பட்டுள்ளது."
+        },
+        "culturalSignificance": "Illustrates the fivefold cosmic acts of Shiva in South Indian Chola bronze iconography (no archaeological excavation provenance claimed for this digital model)."
+      },
+      "sourceAndCreator": {
+        "platform": "Sketchfab",
+        "originalTitle": "VM God Shiva_ Nataraja Final",
+        "creator": "Vijay Saini",
+        "creatorUrl": "https://sketchfab.com/Vijay_Kumar_Saini",
+        "url": "https://sketchfab.com/3d-models/vm-god-shiva--nataraja-final-5bbf11ac0fea4ea9a432731e7cf245f3",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"VM God Shiva_ Nataraja Final\" by Vijay Saini (https://sketchfab.com/3d-models/vm-god-shiva--nataraja-final-5bbf11ac0fea4ea9a432731e7cf245f3), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Modified: decimated 1,042,629 -> 74,991 triangles, scaled, WebP + Draco optimized.",
+      "modificationHistory": [
+        "Decimated geometry from 1,042,629 triangles to 74,991 triangles in Blender 5.3",
+        "Normalized scale from 0.25m raw height to 1.05m (mounted at 0.82x inside 0.90m showcase headroom)",
+        "Resized textures to <= 1024px WebP and applied Draco compression (45.85 MB -> 1.07 MB)"
+      ],
+      "confidence": "Medium",
+      "worldPosition": [
+        21,
+        1.002,
+        -62.2
+      ],
+      "optimizedFilePath": "/assets/museum/imported-optimized/vm_god_shiva__nataraja_final.glb"
+    },
+    "arch_somaskanda_001": {
+      "artifactId": "arch_somaskanda_001",
+      "name": "Somaskanda (Shiva, Uma and Skanda)",
+      "category": "Bronze Sculpture",
+      "gallery": "Archaeology and Bronze Gallery",
+      "galleryId": "archaeology-bronze",
+      "locationWithinGallery": "North-West Bronze Pedestal",
+      "historicalPeriod": "14th or 15th century CE (as documented in source catalog)",
+      "geographicProvenance": "South India (Minneapolis Institute of Art collection scan)",
+      "material": "Bronze",
+      "sourceDerivedFacts": {
+        "historicalPeriod": "14th or 15th century CE (as documented in source catalog)",
+        "geographicProvenance": "South India (Minneapolis Institute of Art collection scan)",
+        "material": "Bronze"
+      },
+      "explanatoryText": {
+        "description": {
+          "en": "Bronze Somaskanda group showing Shiva seated in royal ease beside Uma (Parvati), with a central socket/position between them traditionally associated with infant Skanda on a stepped bhadrapeetha pedestal.",
+          "ta": "சோமாஸ்கந்தர் வெண்கலச் சிற்பம் (கி.பி. 14–15-ஆம் நூற்றாண்டு, தென்னிந்தியா; மினியாபொலிஸ் கலை நிறுவனம் CC0 மாதிரி) — சிவபெருமான் மற்றும் உமையம்மை இணைந்து அமர்ந்திருக்கும் பாரம்பரிய வெண்கலப் படைப்பு."
+        },
+        "culturalSignificance": "Somaskanda (Sa + Uma + Skanda) is one of the defining Pallava and post-Chola bronze compositions in South Indian temple metalcraft."
+      },
+      "sourceAndCreator": {
+        "platform": "Sketchfab",
+        "originalTitle": "Somaskanda, 14th or 15th C CE",
+        "creator": "Minneapolis Institute of Art",
+        "creatorUrl": "https://sketchfab.com/artsmia",
+        "url": "https://sketchfab.com/3d-models/somaskanda-14th-or-15th-c-ce-c4377b0209764be4a3baa10969d6cd01",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "\"Somaskanda, 14th or 15th C CE\" by Minneapolis Institute of Art (https://sketchfab.com/3d-models/somaskanda-14th-or-15th-c-ce-c4377b0209764be4a3baa10969d6cd01), dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Modified: origin centered, decimated 100,000 -> 67,998 triangles, WebP + Draco compressed.",
+      "modificationHistory": [
+        "Recentered offset origin (-3.65, -0.90, -2.64) to flush bottom-center (0, 0, 0)",
+        "Decimated 100,000 -> 67,998 triangles in Blender 5.3; calibrated bronze PBR channels",
+        "Resized textures <= 1024px WebP and applied Draco compression (7.34 MB -> 0.87 MB)"
+      ],
+      "confidence": "High",
+      "worldPosition": [
+        16.6,
+        1.012,
+        -66.8
+      ],
+      "optimizedFilePath": "/assets/museum/imported-optimized/somaskanda_14th_or_15th_c_ce.glb"
+    },
+    "arch_buddha_001": {
+      "artifactId": "arch_buddha_001",
+      "name": "Buddha in Bhumisparsha Mudra (15th-Century Thailand)",
+      "category": "Buddhist Sculpture (Comparative Asian Bronze)",
+      "gallery": "Archaeology and Bronze Gallery",
+      "galleryId": "archaeology-bronze",
+      "locationWithinGallery": "North Wall Sculpture Alcove (Bay 1)",
+      "historicalPeriod": "15th century CE (as documented by National Museum of Denmark scan record)",
+      "geographicProvenance": "Thailand (National Museum of Denmark, Copenhagen collection — NOT Indian/Tamil)",
+      "material": "Bronze",
+      "sourceDerivedFacts": {
+        "historicalPeriod": "15th century CE (as documented by National Museum of Denmark scan record)",
+        "geographicProvenance": "Thailand (National Museum of Denmark, Copenhagen collection — NOT Indian/Tamil)",
+        "material": "Bronze"
+      },
+      "explanatoryText": {
+        "description": {
+          "en": "Seated 15th-century Thai Buddhist bronze depicting Shakyamuni Buddha in Bhumisparsha Mudra (earth-touching gesture calling the earth to witness enlightenment). Exhibited with explicit Thai provenance from the National Museum of Denmark scan record.",
+          "ta": "பூமிஸ்பர்ச முத்திரை புத்தர் வெண்கலச் சிற்பம் (கி.பி. 15-ஆம் நூற்றாண்டு, தாய்லாந்து; டென்மார்க் தேசிய அருங்காட்சியகப் பதிவு) — ஞானம் பெற்ற தருணத்தில் பூமியைத் தொட்டு சாட்சியழைக்கும் கோலம்."
+        },
+        "culturalSignificance": "Comparative Southeast Asian bronze sculpture illustrating the spread of Bhumisparsha iconography in 15th-century Thailand."
+      },
+      "sourceAndCreator": {
+        "platform": "Sketchfab",
+        "originalTitle": "Buddha earth-touching gesture",
+        "creator": "Geoffrey Marchal",
+        "creatorUrl": "https://sketchfab.com/geoffreymarchal",
+        "url": "https://sketchfab.com/3d-models/buddha-earth-touching-gesture-566c8991164041219b007a89fd0b4c91",
+        "license": "CC BY-NC-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      },
+      "license": "CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "attribution": "Adapted from \"Buddha earth-touching gesture\" by Geoffrey Marchal (https://sketchfab.com/3d-models/buddha-earth-touching-gesture-566c8991164041219b007a89fd0b4c91), originally scanning a 15th-century Thai bronze in the National Museum of Denmark. Licensed under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). This adapted/optimized GLB is shared under the same CC BY-NC-SA 4.0 non-commercial share-alike terms.",
+      "modificationHistory": [
+        "Decimated 395,712 -> 69,997 triangles in Blender 5.3",
+        "Rescaled from unnormalized 20,865m raw height & 13km offset to 1.05m seated flush at (0,0,0)",
+        "Resized textures <= 1024px WebP and applied Draco compression (12.78 MB -> 0.99 MB); adapted asset remains under CC BY-NC-SA 4.0"
+      ],
+      "confidence": "High",
+      "worldPosition": [
+        17.7,
+        0.78,
+        -72.48
+      ],
+      "optimizedFilePath": "/assets/museum/imported-optimized/buddha_earth-touching_gesture.glb"
+    },
+    "arch_pottery_001": {
+      "artifactId": "arch_pottery_001",
+      "name": "Traditional Indian Earthenware Pottery Ensemble",
+      "category": "Ceramic Vessels & Terracotta",
+      "gallery": "Archaeology and Bronze Gallery",
+      "galleryId": "archaeology-bronze",
+      "locationWithinGallery": "South Vitrine Bay 5 (Pottery Showcase)",
+      "historicalPeriod": "Unverified archaeological period",
+      "geographicProvenance": "India (traditional pottery typology; exact site unverified)",
+      "material": "Fired terracotta and earthenware clay",
+      "sourceDerivedFacts": {
+        "historicalPeriod": "Unverified archaeological period",
+        "geographicProvenance": "India (traditional pottery typology; exact site unverified)",
+        "material": "Fired terracotta and earthenware clay"
+      },
+      "explanatoryText": {
+        "description": {
+          "en": "Five-vessel wheel-thrown Indian terracotta and earthenware ensemble displaying varied rounded shoulders and flared necks inside the South Pottery showcase.",
+          "ta": "இந்திய சுடுமண் பாண்டத் தொகுப்பு (5 கலயங்கள்) — சக்கரத்தில் வனையப்பட்ட பாரம்பரிய மட்பாண்ட வடிவங்கள். தொல்லியல் கூடத்தின் தெற்குக் கண்ணாடிக் காட்சிப் பெட்டியில் வைக்கப்பட்டுள்ளது."
+        },
+        "culturalSignificance": "Represents enduring Indian earthenware vessel forms used for water storage, grain preservation, and domestic life."
+      },
+      "sourceAndCreator": {
+        "platform": "Sketchfab",
+        "originalTitle": "Indian Pottery",
+        "creator": "Adarsh Sahu",
+        "creatorUrl": "https://sketchfab.com/Adarshsahu",
+        "url": "https://sketchfab.com/3d-models/indian-pottery-6b2ff84f95184c69a1690e818e41a126",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Indian Pottery\" by Adarsh Sahu (https://sketchfab.com/3d-models/indian-pottery-6b2ff84f95184c69a1690e818e41a126), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Modified: normalized ensemble width to 0.96m, WebP textures <= 1024px and Draco compressed.",
+      "modificationHistory": [
+        "Preserved all 33,640 triangles untouched across 5 vessels",
+        "Scaled ensemble width 1.21m -> 0.96m to sit comfortably inside Bay 5 glass showcase",
+        "Compressed 8 uncompressed PNG textures to WebP + Draco (8.82 MB -> 0.98 MB)"
+      ],
+      "confidence": "Medium",
+      "worldPosition": [
+        27.55,
+        0.865,
+        -51.88
+      ],
+      "optimizedFilePath": "/assets/museum/imported-optimized/indian_pottery.glb"
+    },
+    "cult_mahabalipuram_wall_001": {
+      "artifactId": "cult_mahabalipuram_wall_001",
+      "name": "Mahabalipuram Carved Stone Temple Wall Relief",
+      "category": "Stone Architectural Relief",
+      "gallery": "Cultural Heritage Gallery",
+      "galleryId": "cultural-heritage",
+      "locationWithinGallery": "East Wall Heritage Relief Bay (z = -10.5..-6.0)",
+      "historicalPeriod": "Pallava architectural heritage tradition (exact monument date unverified in scan)",
+      "geographicProvenance": "Mahabalipuram (Mamallapuram), Tamil Nadu, India",
+      "material": "Carved granite / stone (photogrammetry surface)",
+      "sourceDerivedFacts": {
+        "historicalPeriod": "Pallava architectural heritage tradition (exact monument date unverified in scan)",
+        "geographicProvenance": "Mahabalipuram (Mamallapuram), Tamil Nadu, India",
+        "material": "Carved granite / stone (photogrammetry surface)"
+      },
+      "explanatoryText": {
+        "description": {
+          "en": "Photogrammetry scan capturing a sculpted stone narrative frieze along a temple compound wall at Mahabalipuram (Mamallapuram), Tamil Nadu.",
+          "ta": "மாமல்லபுரம் கோயில் மதில்சுவர் கல் புடைப்புச் சிற்பம் — பல்லவக் கலை மரபிலான சுவர்ச் சிற்பத் தொகுதியின் முப்பரிமாணப் பதிவு (தொல்லியல் காலம்: பல்லவ மரபு; குறிப்பிட்ட கல்வெட்டு உறுதிசெய்யப்படவில்லை)."
+        },
+        "culturalSignificance": "Showcases the rock-cut narrative relief tradition of coastal Tamil Nadu (Mahabalipuram, UNESCO World Heritage site)."
+      },
+      "sourceAndCreator": {
+        "platform": "Sketchfab",
+        "originalTitle": "Photogrammetry of mahabalipuram temple wall",
+        "creator": "Harex-Studio",
+        "creatorUrl": "https://sketchfab.com/HAREX-STUDIO",
+        "url": "https://sketchfab.com/3d-models/photogrammetry-of-mahabalipuram-temple-wall-801e36b73d6b49078d8914cb3cb0b73d",
+        "license": "CC BY-NC 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
+      },
+      "license": "CC BY-NC 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "\"Photogrammetry of mahabalipuram temple wall\" by Harex-Studio (https://sketchfab.com/3d-models/photogrammetry-of-mahabalipuram-temple-wall-801e36b73d6b49078d8914cb3cb0b73d), licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). Modified: converted legacy SpecularGlossiness material to PBR metallicRoughness, normalized 8.69m -> 3.20m width, WebP + Draco optimized.",
+      "modificationHistory": [
+        "Upgraded legacy KHR_materials_pbrSpecularGlossiness material to standard Three.js PBR metallicRoughness",
+        "Normalized width 8.69m -> 3.20m and snapped base minY to 0.000",
+        "Compressed textures <= 1024px WebP and applied Draco compression (4.09 MB -> 1.09 MB)"
+      ],
+      "confidence": "Medium",
+      "worldPosition": [
+        83.22,
+        1.15,
+        -8.2
+      ],
+      "optimizedFilePath": "/assets/museum/imported-optimized/photogrammetry_of_mahabalipuram_temple_wall.glb"
+    },
+    "cult_simma_yazhi_001": {
+      "artifactId": "cult_simma_yazhi_001",
+      "name": "Tamil Simha Yazhi Stone Sculpture (Mahabalipuram)",
+      "category": "Stone Temple Sculpture",
+      "gallery": "Cultural Heritage Gallery",
+      "galleryId": "cultural-heritage",
+      "locationWithinGallery": "South Heritage Sculpture Feature Zone (East Textile Aisle South End)",
+      "historicalPeriod": "Pallava architectural heritage tradition (exact monument date unverified in scan)",
+      "geographicProvenance": "Mahabalipuram (Mamallapuram), Tamil Nadu, India",
+      "material": "Carved stone / granite (photogrammetry surface)",
+      "sourceDerivedFacts": {
+        "historicalPeriod": "Pallava architectural heritage tradition (exact monument date unverified in scan)",
+        "geographicProvenance": "Mahabalipuram (Mamallapuram), Tamil Nadu, India",
+        "material": "Carved stone / granite (photogrammetry surface)"
+      },
+      "explanatoryText": {
+        "description": {
+          "en": "Photogrammetry scan of a seated Tamil Simha Yazhi (mythical guardian lion-like figure) carved from stone at Mahabalipuram, displaying weathered historical surface contours.",
+          "ta": "தமிழ் சிம்ம யாழி கற்சிற்பம் (மாமல்லபுரம்) — கோயில் வாயில் மற்றும் மண்டபங்களில் காணப்படும் புராணக் காவல் சிங்க வடிவத்தின் முப்பரிமாணப் பதிவு."
+        },
+        "culturalSignificance": "Simha Yazhi sculptures serve as auspicious guardian motifs symbolizing strength and protection across Tamil temple architecture."
+      },
+      "sourceAndCreator": {
+        "platform": "Sketchfab",
+        "originalTitle": "Photogrammetry of Tamil -Simma Yazhi",
+        "creator": "Harex-Studio",
+        "creatorUrl": "https://sketchfab.com/HAREX-STUDIO",
+        "url": "https://sketchfab.com/3d-models/photogrammetry-of-tamil-simma-yazhi-d6e483e0dced4c0fafff33f406d49e73",
+        "license": "CC BY-NC 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
+      },
+      "license": "CC BY-NC 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "\"Photogrammetry of Tamil -Simma Yazhi\" by Harex-Studio (https://sketchfab.com/3d-models/photogrammetry-of-tamil-simma-yazhi-d6e483e0dced4c0fafff33f406d49e73), licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). Modified: converted legacy SpecularGlossiness material to PBR metallicRoughness, scaled 3.15m -> 1.55m height, WebP + Draco optimized.",
+      "modificationHistory": [
+        "Upgraded legacy KHR_materials_pbrSpecularGlossiness material to standard Three.js PBR metallicRoughness",
+        "Normalized height 3.15m -> 1.55m and snapped base minY to 0.000",
+        "Compressed textures <= 1024px WebP and applied Draco compression (5.22 MB -> 1.42 MB)"
+      ],
+      "confidence": "Medium",
+      "worldPosition": [
+        80.6,
+        0.28,
+        14.3
+      ],
+      "optimizedFilePath": "/assets/museum/imported-optimized/photogrammetry_of_tamil_-simma_yazhi.glb"
+    },
+    "arch_coins_2d_001": {
+      "type": "2d-exhibit",
+      "artifactId": "arch_coins_2d_001",
+      "name": "Ancient Indian Coins and Numismatics (Kushan Gold Dinar of Huvishka)",
+      "tamilTitle": "பண்டைய இந்திய நாணயவியல் (குஷான மன்னர் ஹுவிஷ்கரின் தங்க தினாரா நாணயம்)",
+      "category": "Coins & Numismatics (2D)",
+      "gallery": "Archaeology and Bronze Gallery",
+      "galleryId": "archaeology-bronze",
+      "locationWithinGallery": "South Wall Numismatics Bay (above Ancient Coin Showcase)",
+      "historicalPeriod": "c. 106–149 CE (Kushan Empire, Mathura region)",
+      "geographicProvenance": "India (Mathura, Kushan period; CMA Acc. 1999.227)",
+      "material": "Struck gold coin (obverse & reverse museum plate); diameter 2.2 cm",
+      "sourceDerivedFacts": {
+        "historicalPeriod": "c. 106–149 CE (Kushan Empire, Mathura region)",
+        "geographicProvenance": "India (Mathura, Kushan period; CMA Acc. 1999.227)",
+        "material": "Struck gold coin (obverse & reverse museum plate); diameter 2.2 cm"
+      },
+      "explanatoryText": {
+        "description": {
+          "en": "High-resolution obverse and reverse museum photograph of a struck gold dinar of Kushan ruler Huvishka from Mathura (c. 106–149 CE), illustrating how ancient Indian coinage preserves portraits, scripts, royal emblems (tamga), metallurgy, and cross-regional trade links.",
+          "ta": "வட இந்தியாவின் மதுரா பகுதியில் குஷான மன்னர் ஹுவிஷ்கர் காலத்தில் (கி.பி. 106–149) வெளியிடப்பட்ட தங்க தினாரா நாணயத்தின் முன்புறம் மற்றும் பின்புறம். பண்டைய இந்திய நாணயவியல் அரச இலச்சினைகள், எழுத்து வடிவங்கள், உலோகவியல் மற்றும் வணிகத் தொடர்புகளுக்கு முக்கிய வரலாற்றுச் சான்றாக விளங்குகிறது."
+        },
+        "culturalSignificance": "Complements the glass coin vitrines below by explaining iconographic symbolism, die-striking craft, and how numismatics helps date Indian dynasties alongside punch-marked, Satavahana, Roman trade, and Chola coinage.",
+        "importantFacts": [
+          "Diameter: 2.2 cm (7/8 in.); struck in gold during Huvishka's reign in northern India.",
+          "Obverse portrays the crowned bust of the monarch holding a sceptre surrounded by a Greek-script Bactrian legend.",
+          "Reverse pairs a standing deity motif with a pearl border and dynastic royal monogram (tamga).",
+          "Preserved in The Cleveland Museum of Art Open Access Collection (Anonymous Gift, 1999.227)."
+        ],
+        "importantFactsTa": [
+          "விட்டம்: 2.2 செ.மீ.; கி.பி. 106–149 காலகட்டத்தில் மதுரா பகுதியில் வெளியிடப்பட்ட தங்க நாணயம்.",
+          "முன்புறத்தில் கிரீடம் அணிந்து செங்கோல் ஏந்திய மன்னர் ஹுவிஷ்கரின் உருவம் மற்றும் சுற்றெழுத்துகள் உள்ளன.",
+          "பின்புறத்தில் தெய்வ உருவம், முத்து வட்ட விளிம்பு மற்றும் குஷான அரச முத்திரை (தம்கா) பொறிக்கப்பட்டுள்ளது.",
+          "கிளீவ்லேண்ட் கலை அருங்காட்சியகத்தின் CC0 திறந்த அணுகல் தொகுப்பிலிருந்து (1999.227) பெறப்பட்டது."
+        ]
+      },
+      "sourceAndCreator": {
+        "platform": "The Cleveland Museum of Art (Open Access)",
+        "originalTitle": "Coin (Obverse & Reverse, c. 106–149 CE, Mathura, Kushan period)",
+        "creator": "The Cleveland Museum of Art (Anonymous Gift)",
+        "url": "https://clevelandart.org/art/1999.227",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Coin, c. 106–149 CE. India, Mathura, Kushan period. The Cleveland Museum of Art, Anonymous Gift, 1999.227 (CC0 1.0). Resized to 1400x702 WebP and 512x257 thumbnail.",
+      "thumbnailPath": "/assets/museum/archaeology-bronze/exhibits/arch_coins_huvishka_thumb.webp",
+      "fullImagePath": "/assets/museum/archaeology-bronze/exhibits/arch_coins_huvishka.webp",
+      "worldPosition": [
+        21.0,
+        1.95,
+        -50.25
+      ],
+      "keywords": [
+        "coin",
+        "coins",
+        "numismatics",
+        "gold dinar",
+        "kushan",
+        "huvishka",
+        "mathura",
+        "ancient currency",
+        "archaeology"
+      ]
+    },
+    "arch_casting_2d_001": {
+      "type": "2d-exhibit",
+      "artifactId": "arch_casting_2d_001",
+      "name": "Traditional Lost-Wax Bronze Casting (Madhuchishta Vidhana)",
+      "tamilTitle": "பாரம்பரிய மெழுகு இழப்பு வெண்கல வார்ப்பு முறை (மதுசிஷ்ட விதானம்)",
+      "category": "Metalworking & Casting (2D)",
+      "gallery": "Archaeology and Bronze Gallery",
+      "galleryId": "archaeology-bronze",
+      "locationWithinGallery": "North Wall Bronze Craft Panel (Frame #16)",
+      "historicalPeriod": "Living Tamil Sthapati Craft Tradition (Swamimalai Lineage)",
+      "geographicProvenance": "Swamimalai, Thanjavur district, Tamil Nadu, India",
+      "material": "Beeswax & resin model, Kaveri alluvial clay mould, molten bronze (Panchaloha)",
+      "sourceDerivedFacts": {
+        "historicalPeriod": "Living Tamil Sthapati Craft Tradition (Swamimalai Lineage)",
+        "geographicProvenance": "Swamimalai, Thanjavur district, Tamil Nadu, India",
+        "material": "Beeswax & resin model, Kaveri alluvial clay mould, molten bronze (Panchaloha)"
+      },
+      "explanatoryText": {
+        "description": {
+          "en": "Documentary workshop photograph from Swamimalai, Tamil Nadu showing a sthapati shaping a beeswax sculpture over heated tools before clay investment. In Indian bronze craft (Madhuchishta Vidhana / cire perdue), each wax original is encased in clay, melted out, and replaced by molten alloy so every bronze statue is unique.",
+          "ta": "தமிழ்நாட்டின் சுவாமிமலையில் பாரம்பரிய ஸ்தபதி ஒருவர் தேன்மெழுகு மற்றும் குங்கிலியம் கொண்டு சிலை வடிவமைக்கும் காட்சி. 'மதுசிஷ்ட விதானம்' எனப்படும் மெழுகு இழப்பு வார்ப்பு முறையில், மெழுகு உருவத்தின் மீது காவிரி களிமண் பூசி, சூடேற்றி மெழுகை வெளியேற்றியபின் உருகிய பஞ்சலோக வெண்கலம் ஊற்றப்பட்டு ஒவ்வொரு சிற்பமும் தனித்துவமாக உருவாக்கப்படுகிறது."
+        },
+        "culturalSignificance": "Explains the four metallurgical stages—wax modeling, clay moulding, dewaxing & pouring, and manual chasing—behind the Chola-style Somaskanda and Nataraja bronze sculptures exhibited in this hall.",
+        "importantFacts": [
+          "Stage 1 — Wax Model (Karu): Solid or core-supported figurine sculpted in blended beeswax and dammar resin using canonical proportions.",
+          "Stage 2 — Clay Mould: Layered Kaveri alluvial clay coats reinforce the wax model while preserving pouring sprues and air vents.",
+          "Stage 3 — Dewaxing & Casting: Baking the mould drains out the melted wax ('lost wax') and molten bronze alloy is poured into the cavity.",
+          "Stage 4 — Breaking & Chasing: Cracking open the baked clay shell reveals a one-of-a-kind bronze cast refined with fine steel chisels."
+        ],
+        "importantFactsTa": [
+          "நிலை 1 — மெழுகு மாதிரி (கரு): தேன்மெழுகு மற்றும் குங்கிலியக் கலவையால் அளவு விதிகளின்படி சிற்பம் வடிவமைக்கப்படும்.",
+          "நிலை 2 — களிமண் பூச்சு: காவிரிக் களிமண் பல அடுக்குகளாகப் பூசப்பட்டு உருகிய உலோகம் ஊற்றும் துளைகள் விடப்படும்.",
+          "நிலை 3 — மெழுகு நீக்கம் & வார்ப்பு: அச்சைச் சூடாக்கி மெழுகை உருக்கி வெளியேற்றியபின் உருகிய பஞ்சலோகக் கலவை ஊற்றப்படும்.",
+          "நிலை 4 — செதுக்குதல் & மெருகூட்டல்: மண் அச்சு உடைக்கப்பட்டு சிற்பம் உளியால் செதுக்கி மெருகூட்டப்படும்."
+        ]
+      },
+      "sourceAndCreator": {
+        "platform": "Wikimedia Commons",
+        "originalTitle": "Panchaloha-Lost-wax casting-Swamimalai-WUS-03162.jpg",
+        "creator": "Rainer Halama",
+        "url": "https://commons.wikimedia.org/wiki/File:Panchaloha-Lost-wax_casting-Swamimalai-WUS-03162.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "\"Panchaloha-Lost-wax casting-Swamimalai-WUS-03162.jpg\" by Rainer Halama (Wikimedia Commons), licensed under CC BY-SA 4.0. Modified: resized to 1400x933 WebP and 512x341 thumbnail.",
+      "thumbnailPath": "/assets/museum/archaeology-bronze/exhibits/arch_lost_wax_swamimalai_thumb.webp",
+      "fullImagePath": "/assets/museum/archaeology-bronze/exhibits/arch_lost_wax_swamimalai.webp",
+      "worldPosition": [
+        22.65,
+        1.48,
+        -74.08
+      ],
+      "keywords": [
+        "lost wax",
+        "cire perdue",
+        "madhuchishta vidhana",
+        "swamimalai",
+        "panchaloha",
+        "bronze casting",
+        "metallurgy",
+        "sthapati"
+      ]
+    },
+    "cult_temple_arch_2d_001": {
+      "type": "2d-exhibit",
+      "artifactId": "cult_temple_arch_2d_001",
+      "name": "South Indian Dravida Temple Architecture (Madurai Meenakshi Gopuram)",
+      "tamilTitle": "தென்னிந்திய திராவிடக் கோயில் கட்டிடக்கலை (மதுரை மீனாட்சியம்மன் கோபுரம்)",
+      "category": "Temple Architecture (2D)",
+      "gallery": "Cultural Heritage Gallery",
+      "galleryId": "cultural-heritage",
+      "locationWithinGallery": "East Wall Heritage Bay (South Wing Clear Span)",
+      "historicalPeriod": "Dravida Architectural Tradition (Madurai Temple Complex, Pandya–Nayaka phases)",
+      "geographicProvenance": "Madurai, Tamil Nadu, India",
+      "material": "Carved granite basement (adhishthana) with multi-tiered brick-and-stucco gopuram",
+      "sourceDerivedFacts": {
+        "historicalPeriod": "Dravida Architectural Tradition (Madurai Temple Complex, Pandya–Nayaka phases)",
+        "geographicProvenance": "Madurai, Tamil Nadu, India",
+        "material": "Carved granite basement (adhishthana) with multi-tiered brick-and-stucco gopuram"
+      },
+      "explanatoryText": {
+        "description": {
+          "en": "Architectural photograph of a towering polychrome gateway gopuram of the Meenakshi Amman Temple in Madurai, Tamil Nadu. Dravida temple complexes articulate sacred geometry through outer gateway gopurams, pillared mandapas, and inner sanctum vimanas.",
+          "ta": "தமிழ்நாட்டின் மதுரை மீனாட்சியம்மன் கோயிலின் வண்ணமயமான பல அடுக்கு ராஜகோபுரம். தென்னிந்திய திராவிடக் கோயில் கட்டிடக்கலையில் கருவறைக்கு மேலுள்ள விமானம், தூண்கள் நிறைந்த மண்டபங்கள் மற்றும் பிரகார வாயில்களில் உயர்ந்து நிற்கும் கோபுரங்கள் ஆகியவை முக்கிய கூறுகளாகும்."
+        },
+        "culturalSignificance": "Illustrates how gateway gopurams, columned mandapas, and terraced sanctum towers structure South Indian civic-sacred architecture alongside the Mahabalipuram granite wall exhibit.",
+        "importantFacts": [
+          "Gopuram vs. Vimana: Towering rectangular gopurams crown temple enclosure gateways, whereas the vimana rises directly above the inner sanctum.",
+          "Lower granite plinths (adhishthana) frame monumental doorways supporting tapering brick-and-lime-stucco stories (talas).",
+          "Topped by a barrel-vaulted sala shikhara roof aligned with gilded kalasa finials.",
+          "Polychrome tiers present sculpted narratives integrating architecture, mythology, and Tamil workshop traditions."
+        ],
+        "importantFactsTa": [
+          "கோபுரம் மற்றும் விமானம்: கோபுரங்கள் வெளிச்சுற்று வாயில்களிலும், விமானம் கருவறையின் மீதும் அமைக்கப்படும்.",
+          "கீழ்த்தளம் உறுதியான கருங்கற்களால் கட்டப்பட்டு, மேல் அடுக்குகள் செங்கல் மற்றும் சுண்ணாம்புச் சுதை சிற்பங்களால் அலங்கரிக்கப்படுகின்றன.",
+          "உச்சியில் சாலா விமான வடிவக் கூரையும் வரிசையான கலசங்களும் அமைந்துள்ளன.",
+          "மண்டபங்கள் வழியே பக்தர்கள் மற்றும் திருவிழா ஊர்வலங்கள் உட்சுற்றுக்குச் செல்லும் வகையில் திட்டமிடப்பட்டது."
+        ]
+      },
+      "sourceAndCreator": {
+        "platform": "Wikimedia Commons",
+        "originalTitle": "Gopurams of the Madurai Meenakshi Temple, Madurai, Tamil Nadu, India (2010).jpg",
+        "creator": "Maitreyo Bhattacharjee",
+        "url": "https://commons.wikimedia.org/wiki/File:Gopurams_of_the_Madurai_Meenakshi_Temple,_Madurai,_Tamil_Nadu,_India_(2010).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "\"Gopurams of the Madurai Meenakshi Temple, Madurai, Tamil Nadu, India (2010).jpg\" by Maitreyo Bhattacharjee (Wikimedia Commons), licensed under CC BY-SA 4.0. Modified: resized to 1050x1400 WebP and 384x512 thumbnail.",
+      "thumbnailPath": "/assets/museum/cultural-heritage/exhibits/cult_meenakshi_gopuram_thumb.webp",
+      "fullImagePath": "/assets/museum/cultural-heritage/exhibits/cult_meenakshi_gopuram.webp",
+      "worldPosition": [
+        83.3,
+        1.92,
+        7.0
+      ],
+      "keywords": [
+        "temple architecture",
+        "dravida",
+        "gopuram",
+        "vimana",
+        "mandapa",
+        "meenakshi",
+        "madurai",
+        "tamil nadu",
+        "heritage"
+      ]
+    },
+    "cult_craftsmanship_2d_001": {
+      "type": "2d-exhibit",
+      "artifactId": "cult_craftsmanship_2d_001",
+      "name": "Traditional South Indian Stone Craftsmanship (Airavatesvara Temple Pillar, Darasuram)",
+      "tamilTitle": "பாரம்பரியத் தென்னிந்தியக் கற்சிற்பக் கலை (தாராசுரம் ஐராவதேஸ்வரர் கோயில் தூண்)",
+      "category": "Stone & Temple Craft (2D)",
+      "gallery": "Cultural Heritage Gallery",
+      "galleryId": "cultural-heritage",
+      "locationWithinGallery": "West Wall Heritage Bay (South Wing Clear Span)",
+      "historicalPeriod": "12th century CE (Later Chola period, reign of Rajaraja Chola II)",
+      "geographicProvenance": "Darasuram (near Kumbakonam), Thanjavur district, Tamil Nadu, India",
+      "material": "Hand-carved crystalline granite (high-relief pillar and mandapa wall)",
+      "sourceDerivedFacts": {
+        "historicalPeriod": "12th century CE (Later Chola period, reign of Rajaraja Chola II)",
+        "geographicProvenance": "Darasuram (near Kumbakonam), Thanjavur district, Tamil Nadu, India",
+        "material": "Hand-carved crystalline granite (high-relief pillar and mandapa wall)"
+      },
+      "explanatoryText": {
+        "description": {
+          "en": "Detailed heritage photograph of a carved granite pillar and mandapa wall inside the 12th-century Chola Airavatesvara Temple at Darasuram. Recognized for jewel-like micro-carving in tough granite, artisans layered square ornamental panels, foliate scrolls, and architectural niches into structural columns.",
+          "ta": "கி.பி. 12-ஆம் நூற்றாண்டைச் சேர்ந்த தாராசுரம் ஐராவதேஸ்வரர் கோயிலில் (இரண்டாம் இராஜராஜ சோழன் காலம்) கடினமான கருங்கல்லில் நுட்பமாகச் செதுக்கப்பட்ட மண்டபத் தூண் மற்றும் சுவர்ச் சிற்பங்கள். சோழர் காலக் கற்சிற்பக் கலையின் நுண்ணிய வேலைப்பாட்டிற்கு இது சிறந்த சான்றாகும்."
+        },
+        "culturalSignificance": "Complements the earlier Pallava granite Simha Yazhi and Mahabalipuram reliefs by showcasing 12th-century Chola mandapa stone-carving technique and geometric pillar ornamentation.",
+        "importantFacts": [
+          "Airavatesvara Temple at Darasuram is part of the UNESCO World Heritage 'Great Living Chola Temples'.",
+          "Chola artisans carved hard granite without soft-stone shortcuts, achieving fine miniature reliefs using iron chisels and stone abrasives.",
+          "Pillars balance load-bearing geometry with ornamental square cuboids (saduram), faceted bands (kattu), and bracket capitals.",
+          "Every relief niche integrates narrative iconography, floral creepers, and classical architectural mouldings."
+        ],
+        "importantFactsTa": [
+          "தாராசுரம் ஐராவதேஸ்வரர் கோயில் யுனெஸ்கோ உலகப் பாரம்பரியச் சின்னமான 'மாபெரும் வாழும் சோழர் கோயில்கள்' தொகுப்பில் ஒன்றாகும்.",
+          "கடினமான கருங்கல்லிலும் அணிகலன்களைப் போன்று நுட்பமான புடைப்புச் சிற்பங்களைச் செதுக்கும் திறன் இங்கு வெளிப்படுகிறது.",
+          "சதுரம், கட்டு மற்றும் போதிகை போன்ற பாரம்பரியத் தூண் கூறுகளில் சிற்பத் தொகுதிகள் செதுக்கப்பட்டுள்ளன.",
+          "சோழர் கால மண்டபக் கட்டிடக்கலை மற்றும் கற்சிற்ப மரபின் உச்சகட்ட வளர்ச்சியை இது பிரதிபலிக்கிறது."
+        ]
+      },
+      "sourceAndCreator": {
+        "platform": "Wikimedia Commons",
+        "originalTitle": "A Dravidian architecture Pillar in Airavatesvara Temple, Darasuram @ Thanjavur district..JPG",
+        "creator": "KARTY JazZ",
+        "url": "https://commons.wikimedia.org/wiki/File:A_Dravidian_architecture_Pillar_in_Airavatesvara_Temple,_Darasuram_@_Thanjavur_district..JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "\"A Dravidian architecture Pillar in Airavatesvara Temple, Darasuram @ Thanjavur district..JPG\" by KARTY JazZ (Wikimedia Commons), licensed under CC BY-SA 4.0. Modified: resized to 1400x933 WebP and 512x341 thumbnail.",
+      "thumbnailPath": "/assets/museum/cultural-heritage/exhibits/cult_airavatesvara_pillar_thumb.webp",
+      "fullImagePath": "/assets/museum/cultural-heritage/exhibits/cult_airavatesvara_pillar.webp",
+      "worldPosition": [
+        71.46,
+        1.9,
+        7.0
+      ],
+      "keywords": [
+        "stone carving",
+        "craftsmanship",
+        "pillar",
+        "airavatesvara",
+        "darasuram",
+        "chola",
+        "granite",
+        "relief"
+      ]
+    }
+  }
+}

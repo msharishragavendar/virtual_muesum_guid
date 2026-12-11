@@ -1,0 +1,342 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-09",
+  "integrationStatus": "PENDING_USER_APPROVAL",
+  "mainGalleryPreservedExhibit": {
+    "artifactId": "main_nataraja_1930_331",
+    "displayName": "Nataraja, Shiva as the Lord of Dance (Cleveland Museum of Art 1930.331)",
+    "gallery": "Main Gallery",
+    "worldPosition": [
+      0,
+      1.072,
+      -62.2
+    ],
+    "modelPath": "/assets/museum/main-gallery/models/nataraja_cleveland_1930_331.glb",
+    "status": "PRESERVED_IN_PLACE_DO_NOT_MODIFY"
+  },
+  "artifacts": [
+    {
+      "artifactId": "arch_buddha_001",
+      "displayName": "Buddha in Bhumisparsha Mudra (Earth-Touching Gesture)",
+      "originalFilename": "buddha_earth-touching_gesture.glb",
+      "proposedGallery": "Archaeology and Bronze Gallery",
+      "proposedPlacement": {
+        "zone": "North Wall Stone/Bronze Sculpture Alcove (`[1]`)",
+        "worldPosition": [
+          17.7,
+          0.36,
+          -72.48
+        ],
+        "pedestalNote": "Fits cleanly on north alcove plinth (or South-West bronze pedestal `[5]` at 16.60, 1.01, -57.60 scaled ~0.85m); clearly labeled with verified Southeast Asian (Thailand, 15th c.) museum provenance.",
+        "facingDirection": "South (+Z)"
+      },
+      "sourceUrl": "https://sketchfab.com/3d-models/buddha-earth-touching-gesture-566c8991164041219b007a89fd0b4c91",
+      "creator": "Geoffrey Marchal (https://sketchfab.com/geoffreymarchal)",
+      "license": "CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)",
+      "historicalPeriod": "15th century CE — Thailand (National Museum of Denmark, Copenhagen collection)",
+      "culturalDescription": "Seated meditative Buddha touching the earth in Bhumisparsha Mudra (witnessing enlightenment). Verified comparative Buddhist scan from the National Museum of Denmark (15th-century Thai origin — labeled honestly without misattributing to Chennai/India).",
+      "originalDimensionsMeters": [
+        10913.9567,
+        20864.7734,
+        6811.095
+      ],
+      "optimizedDimensionsMeters": [
+        0.5492,
+        1.05,
+        0.3398
+      ],
+      "originalFilePath": "/assets/museum/imported-originals/buddha_earth-touching_gesture.glb",
+      "optimizedFilePath": "/assets/museum/imported-optimized/buddha_earth-touching_gesture.glb",
+      "originalSizeMB": 12.78,
+      "optimizedSizeMB": 0.99,
+      "originalTriangleCount": 395712,
+      "optimizedTriangleCount": 69997,
+      "optimizationStatus": "OPTIMIZED",
+      "suitableForMuseum": true,
+      "suitabilityNote": "Approved candidate pending placement approval",
+      "identityAndProvenanceConfidence": "High",
+      "notes": "Decimated 395,712 -> 69,997 tris; corrected massive 20,865m raw scale & 13km offset origin down to 1.05m at (0,0,0); 12.78 MB -> 0.99 MB; CC BY-NC-SA 4.0."
+    },
+    {
+      "artifactId": "arch_pottery_001",
+      "displayName": "Traditional Indian Earthenware Vessel Ensemble (5 Vessels)",
+      "originalFilename": "indian_pottery.glb",
+      "proposedGallery": "Archaeology and Bronze Gallery",
+      "proposedPlacement": {
+        "zone": "South Vitrine Bay 5 (Pottery Showcase)",
+        "worldPosition": [
+          27.55,
+          0.86,
+          -51.85
+        ],
+        "pedestalNote": "Sits cleanly inside the 2.20 x 1.00 m glass showcase velvet deck at y=0.86 along South wall.",
+        "facingDirection": "North (-Z)"
+      },
+      "sourceUrl": "https://sketchfab.com/3d-models/indian-pottery-6b2ff84f95184c69a1690e818e41a126",
+      "creator": "Adarsh Sahu (https://sketchfab.com/Adarshsahu)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "historicalPeriod": "Unverified archaeological period (Indian earthenware typology)",
+      "culturalDescription": "Five-vessel wheel-thrown Indian terracotta and earthenware ceramic ensemble representing varied globular storage and domestic pot profiles.",
+      "originalDimensionsMeters": [
+        1.2109,
+        0.4535,
+        0.8319
+      ],
+      "optimizedDimensionsMeters": [
+        0.96,
+        0.3595,
+        0.6595
+      ],
+      "originalFilePath": "/assets/museum/imported-originals/indian_pottery.glb",
+      "optimizedFilePath": "/assets/museum/imported-optimized/indian_pottery.glb",
+      "originalSizeMB": 8.82,
+      "optimizedSizeMB": 0.98,
+      "originalTriangleCount": 33640,
+      "optimizedTriangleCount": 33640,
+      "optimizationStatus": "OPTIMIZED",
+      "suitableForMuseum": true,
+      "suitabilityNote": "Approved candidate pending placement approval",
+      "identityAndProvenanceConfidence": "Medium",
+      "notes": "33,640 tris preserved intact; slightly scaled to 0.96m ensemble span; compressed 8 uncompressed PNGs via WebP + Draco reducing 8.82 MB -> 0.98 MB."
+    },
+    {
+      "artifactId": "hold_japan_buddha_001",
+      "displayName": "Japanese Standing Buddha Statue (Hold / Excluded)",
+      "originalFilename": "japan_statue_buddha_stand.glb",
+      "proposedGallery": "Hold for Review (Not Recommended for Integration)",
+      "proposedPlacement": null,
+      "sourceUrl": "https://sketchfab.com/3d-models/japan-statue-buddha-stand-885f01a9d1ca4ddc918216f885d5bb1a",
+      "creator": "dartp (https://sketchfab.com/dartp)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "historicalPeriod": "Unverified (stylized game asset)",
+      "culturalDescription": "Low-poly hand-painted stylized Japanese standing Buddha (1,534 triangles, KHR_materials_unlit, 5.07m tall). Outside Indian / Government Museum Chennai curatorial scope.",
+      "originalDimensionsMeters": [
+        1.7429,
+        5.0653,
+        1.8417
+      ],
+      "optimizedDimensionsMeters": null,
+      "originalFilePath": "/assets/museum/imported-originals/japan_statue_buddha_stand.glb",
+      "optimizedFilePath": null,
+      "originalSizeMB": 1.22,
+      "optimizedSizeMB": null,
+      "originalTriangleCount": 1534,
+      "optimizedTriangleCount": null,
+      "optimizationStatus": "HELD_EXCLUDED",
+      "suitableForMuseum": false,
+      "suitabilityNote": "DO NOT USE — Non-Indian cultural context and stylized low-poly unlit game shader.",
+      "identityAndProvenanceConfidence": "Unknown",
+      "notes": "Kept untouched in imported-originals/ only; no optimized copy generated."
+    },
+    {
+      "artifactId": "cult_mahabalipuram_wall_001",
+      "displayName": "Mahabalipuram Carved Stone Temple Wall Relief",
+      "originalFilename": "photogrammetry_of_mahabalipuram_temple_wall.glb",
+      "proposedGallery": "Cultural Heritage Gallery",
+      "proposedPlacement": {
+        "zone": "Cultural Heritage Hall — East/West Wall Bay or Architectural Heritage Zone",
+        "worldPosition": [
+          83.4,
+          1.35,
+          -10.5
+        ],
+        "pedestalNote": "Mount flush against East interior wall (or free-standing low heritage plinth) scaled to 3.20 x 0.92 x 0.29 m facing West (-X).",
+        "facingDirection": "West (-X)"
+      },
+      "sourceUrl": "https://sketchfab.com/3d-models/photogrammetry-of-mahabalipuram-temple-wall-801e36b73d6b49078d8914cb3cb0b73d",
+      "creator": "Harex-Studio (https://sketchfab.com/HAREX-STUDIO)",
+      "license": "CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)",
+      "historicalPeriod": "Pallava architectural heritage (Mahabalipuram / Mamallapuram, Tamil Nadu; exact temple wall section unverified)",
+      "culturalDescription": "Photogrammetry scan of Pallava-era carved stone relief panels along a temple enclosure wall at Mahabalipuram (Mamallapuram), Tamil Nadu.",
+      "originalDimensionsMeters": [
+        8.6939,
+        2.5015,
+        0.7914
+      ],
+      "optimizedDimensionsMeters": [
+        3.2,
+        0.9208,
+        0.2912
+      ],
+      "originalFilePath": "/assets/museum/imported-originals/photogrammetry_of_mahabalipuram_temple_wall.glb",
+      "optimizedFilePath": "/assets/museum/imported-optimized/photogrammetry_of_mahabalipuram_temple_wall.glb",
+      "originalSizeMB": 4.09,
+      "optimizedSizeMB": 1.09,
+      "originalTriangleCount": 15313,
+      "optimizedTriangleCount": 15313,
+      "optimizationStatus": "OPTIMIZED",
+      "suitableForMuseum": true,
+      "suitabilityNote": "Approved candidate pending placement approval",
+      "identityAndProvenanceConfidence": "Medium",
+      "notes": "Upgraded legacy KHR_materials_pbrSpecularGlossiness -> standard Three.js PBR metallicRoughness; normalized scale 8.69m -> 3.20m; compressed 4.09 MB -> 1.09 MB; CC BY-NC 4.0."
+    },
+    {
+      "artifactId": "cult_simma_yazhi_001",
+      "displayName": "Tamil Simha Yazhi Stone Sculpture (Mahabalipuram)",
+      "originalFilename": "photogrammetry_of_tamil_-simma_yazhi.glb",
+      "proposedGallery": "Cultural Heritage Gallery",
+      "proposedPlacement": {
+        "zone": "Cultural Heritage South Entrance Feature Pedestal / Heritage Alcove",
+        "worldPosition": [
+          74.5,
+          0,
+          12
+        ],
+        "pedestalNote": "Stand on low stone base along Cultural Heritage South approach corridor (floor y=0.00, clear width 12.6m) or alcove facing aisle.",
+        "facingDirection": "East (+X) / South (+Z)"
+      },
+      "sourceUrl": "https://sketchfab.com/3d-models/photogrammetry-of-tamil-simma-yazhi-d6e483e0dced4c0fafff33f406d49e73",
+      "creator": "Harex-Studio (https://sketchfab.com/HAREX-STUDIO)",
+      "license": "CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)",
+      "historicalPeriod": "Pallava architectural heritage (Mahabalipuram / Mamallapuram, Tamil Nadu; exact monument spot unverified)",
+      "culturalDescription": "Photogrammetry scan of a weathered carved granite Simha Yazhi (mythical guardian lion) sculpture characteristic of Tamil Pallava temple architecture at Mahabalipuram.",
+      "originalDimensionsMeters": [
+        2.0697,
+        3.1452,
+        1.5147
+      ],
+      "optimizedDimensionsMeters": [
+        1.02,
+        1.55,
+        0.7465
+      ],
+      "originalFilePath": "/assets/museum/imported-originals/photogrammetry_of_tamil_-simma_yazhi.glb",
+      "optimizedFilePath": "/assets/museum/imported-optimized/photogrammetry_of_tamil_-simma_yazhi.glb",
+      "originalSizeMB": 5.22,
+      "optimizedSizeMB": 1.42,
+      "originalTriangleCount": 27624,
+      "optimizedTriangleCount": 27624,
+      "optimizationStatus": "OPTIMIZED",
+      "suitableForMuseum": true,
+      "suitabilityNote": "Approved candidate pending placement approval",
+      "identityAndProvenanceConfidence": "Medium",
+      "notes": "Upgraded legacy KHR_materials_pbrSpecularGlossiness -> standard Three.js PBR metallicRoughness; scaled 3.15m -> 1.55m; compressed 5.22 MB -> 1.42 MB; CC BY-NC 4.0."
+    },
+    {
+      "artifactId": "arch_somaskanda_001",
+      "displayName": "Somaskanda (Shiva, Uma and Skanda)",
+      "originalFilename": "somaskanda_14th_or_15th_c_ce.glb",
+      "proposedGallery": "Archaeology and Bronze Gallery",
+      "proposedPlacement": {
+        "zone": "Bronze Sculpture Pedestal North-West (`[0]`)",
+        "worldPosition": [
+          16.6,
+          1.01,
+          -66.8
+        ],
+        "pedestalNote": "Fits comfortably on existing 0.86 x 0.86 m bronze pedestal top at y=1.01 with dedicated infoboard.",
+        "facingDirection": "South (+Z)"
+      },
+      "sourceUrl": "https://sketchfab.com/3d-models/somaskanda-14th-or-15th-c-ce-c4377b0209764be4a3baa10969d6cd01",
+      "creator": "Minneapolis Institute of Art (https://sketchfab.com/artsmia)",
+      "license": "CC0-1.0 (http://creativecommons.org/publicdomain/zero/1.0/)",
+      "historicalPeriod": "14th or 15th century CE (South India; Minneapolis Institute of Art collection)",
+      "culturalDescription": "Bronze Somaskanda group depicting Shiva seated with Uma (Parvati) and child Skanda between them on a rectangular stepped bhadrapeetha base. Museum photogrammetry scan (Mia).",
+      "originalDimensionsMeters": [
+        0.6703,
+        0.6104,
+        0.3388
+      ],
+      "optimizedDimensionsMeters": [
+        0.7138,
+        0.65,
+        0.3608
+      ],
+      "originalFilePath": "/assets/museum/imported-originals/somaskanda_14th_or_15th_c_ce.glb",
+      "optimizedFilePath": "/assets/museum/imported-optimized/somaskanda_14th_or_15th_c_ce.glb",
+      "originalSizeMB": 7.34,
+      "optimizedSizeMB": 0.87,
+      "originalTriangleCount": 100000,
+      "optimizedTriangleCount": 67998,
+      "optimizationStatus": "OPTIMIZED",
+      "suitableForMuseum": true,
+      "suitabilityNote": "Approved candidate pending placement approval",
+      "identityAndProvenanceConfidence": "High",
+      "notes": "Decimated 100,000 -> 67,998 tris; corrected -3.65m offset pivot to flush bottom-center (0,0,0); file size reduced 7.34 MB -> 0.87 MB; CC0 Public Domain."
+    },
+    {
+      "artifactId": "arch_copper_bowl_001",
+      "displayName": "Aged Copper Bowl",
+      "originalFilename": "teacupbowl_copper_01.glb",
+      "proposedGallery": "Archaeology and Bronze Gallery",
+      "proposedPlacement": {
+        "zone": "South Vitrine Bay 3 / Bay 4 (Metalcraft / Small Finds)",
+        "worldPosition": [
+          20.3,
+          0.86,
+          -51.9
+        ],
+        "pedestalNote": "Sits inside South glass showcase at realistic 0.16m bowl width.",
+        "facingDirection": "North (-Z)"
+      },
+      "sourceUrl": "https://sketchfab.com/3d-models/teacupbowl-copper-01-dccaa4be4aa8461d9c99e8257adc36fe",
+      "creator": "jeff_severson (https://sketchfab.com/jeff_severson)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "historicalPeriod": "Unverified (3D prop asset: \"Ancient battered copper teapot prop for real-time game engines\")",
+      "culturalDescription": "Aged flared copper vessel prop. Curatorial note: source metadata describes this asset as a real-time game prop rather than a scanned historical Indian archaeological bowl; flagged for curator review.",
+      "originalDimensionsMeters": [
+        22.779,
+        11.3396,
+        22.7581
+      ],
+      "optimizedDimensionsMeters": [
+        0.16,
+        0.0797,
+        0.1599
+      ],
+      "originalFilePath": "/assets/museum/imported-originals/teacupbowl_copper_01.glb",
+      "optimizedFilePath": "/assets/museum/imported-optimized/teacupbowl_copper_01.glb",
+      "originalSizeMB": 2.74,
+      "optimizedSizeMB": 0.11,
+      "originalTriangleCount": 2112,
+      "optimizedTriangleCount": 2112,
+      "optimizationStatus": "OPTIMIZED",
+      "suitableForMuseum": false,
+      "suitabilityNote": "Prepared optimized scale (22.78m -> 0.16m) & size (2.74 MB -> 0.11 MB), but recommended for cautious review / replacement if strict museum-scan authenticity is required.",
+      "identityAndProvenanceConfidence": "Unknown",
+      "notes": "Fixed extreme 22.78m scale down to 0.16m; 2,112 tris; 2.74 MB -> 0.11 MB."
+    },
+    {
+      "artifactId": "arch_nataraja_001",
+      "displayName": "Shiva Nataraja (Lord of the Dance)",
+      "originalFilename": "vm_god_shiva__nataraja_final.glb",
+      "proposedGallery": "Archaeology and Bronze Gallery",
+      "proposedPlacement": {
+        "zone": "Dedicated Bronze Sculpture Display Area (separate from Main Gallery)",
+        "worldPosition": [
+          21,
+          1,
+          -62.2
+        ],
+        "pedestalNote": "Central Rotunda Bronze Pedestal (`granite` centerpiece at x=21.00, y=1.00, z=-62.20; or North-East Bronze Pedestal `[1]` at x=25.40, y=1.01, z=-66.80 with dedicated plaque). Wait: verify glass case height y=0.85..1.90 if placed on central granite base, or mount on open North-East pedestal `25.40, 1.01, -66.80`.",
+        "facingDirection": "West (-X) / South (+Z) toward main visitor circulation path"
+      },
+      "sourceUrl": "https://sketchfab.com/3d-models/vm-god-shiva--nataraja-final-5bbf11ac0fea4ea9a432731e7cf245f3",
+      "creator": "Vijay Saini (https://sketchfab.com/Vijay_Kumar_Saini)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "historicalPeriod": "Unverified provenance (stylistic motif: Chola bronze Shiva Nataraja; digital model artist interpretation)",
+      "culturalDescription": "Contemporary 3D digital bronze sculpture depicting Shiva Nataraja with four arms, jatamakuta crown, flying locks, Apasmara dwarf base, and full flaming Prabhavali aureole. Preserved strictly separate from Main Gallery’s Cleveland 1930.331 Nataraja.",
+      "originalDimensionsMeters": [
+        0.1925,
+        0.25,
+        0.1092
+      ],
+      "optimizedDimensionsMeters": [
+        0.8075,
+        1.0498,
+        0.4591
+      ],
+      "originalFilePath": "/assets/museum/imported-originals/vm_god_shiva__nataraja_final.glb",
+      "optimizedFilePath": "/assets/museum/imported-optimized/vm_god_shiva__nataraja_final.glb",
+      "originalSizeMB": 45.85,
+      "optimizedSizeMB": 1.07,
+      "originalTriangleCount": 1042629,
+      "optimizedTriangleCount": 74991,
+      "optimizationStatus": "OPTIMIZED",
+      "suitableForMuseum": true,
+      "suitabilityNote": "Approved candidate pending placement approval",
+      "identityAndProvenanceConfidence": "Medium",
+      "notes": "Decimated 1,042,629 -> 74,991 tris; scaled from 0.25m miniature to 1.05m gallery display height; file size reduced 45.85 MB -> 1.07 MB."
+    }
+  ]
+}

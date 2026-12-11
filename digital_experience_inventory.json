@@ -1,0 +1,70 @@
+{
+  "gallery": "Digital Experience Gallery (mod_digital_experience)",
+  "boundsWorld": {
+    "min": [
+      -24.1,
+      0,
+      -74.2
+    ],
+    "max": [
+      -8.1,
+      6.0,
+      -50.2
+    ]
+  },
+  "new3DModelsAdded": 0,
+  "zonesImplemented": 5,
+  "reusedStationsAndScreens": [
+    {
+      "zoneId": "timeline",
+      "zoneName": "Zone 1: Interactive Museum Timeline",
+      "screenTexture": "/assets/museum/digital-experience/screens/scr_timeline.webp",
+      "glbNodes": [
+        "North_Video_Wall_78/scr_timeline (West video wall [-24.03, 2.50, -56.80])",
+        "Wall_Monitor_timeline_75/scr_timeline (North theater monitor [-13.70, 2.30, -74.13])",
+        "Media_Credenza_83/scr_timeline (West credenza [-23.73, 1.15, -70.40])",
+        "Central_Information_Station_18/scr_timeline (Central kiosk [-17.10, 2.25, -62.89])"
+      ]
+    },
+    {
+      "zoneId": "heritage-map",
+      "zoneName": "Zone 2: Interactive Indian Heritage Map",
+      "screenTexture": "/assets/museum/digital-experience/screens/scr_map.webp",
+      "glbNodes": [
+        "North_Video_Wall_79/scr_map (West video wall [-24.03, 2.50, -67.60])",
+        "Wall_Monitor_map_76/scr_map (North theater monitor [-12.00, 2.30, -74.13])",
+        "Central_Information_Station_18/scr_map (Central kiosk [-17.79, 2.25, -62.20])"
+      ]
+    },
+    {
+      "zoneId": "quiz",
+      "zoneName": "Zone 3: Museum Learning & Knowledge Quiz",
+      "screenTexture": "/assets/museum/digital-experience/screens/scr_quiz.webp",
+      "glbNodes": [
+        "Learning_Big_Screen_59/scr_learning (Tiered learning theater [-19.40, 2.30, -74.13])",
+        "Learning_Tablet_63..73/scr_tablet (6 learning counter tablets [-14.40..-9.90, 1.29, -73.49])"
+      ]
+    },
+    {
+      "zoneId": "explorer",
+      "zoneName": "Zone 4: Digital Artifact Exploration",
+      "screenTexture": "/assets/museum/digital-experience/screens/scr_explorer.webp",
+      "glbNodes": [
+        "Touch_Kiosk_23..28/scr_kiosk (6 standing touch kiosks across room)",
+        "Wall_Monitor_kiosk_77/scr_kiosk (North theater monitor [-10.30, 2.30, -74.13])",
+        "Digital_Exhibit_Panel_bronze_55 / pottery_56 / coin_57 (South wall display screens)",
+        "Touch_Table_3dview*_34,40,46 & Wall_Screen_3dview*_36,42,48 (3 hologram interactive bays)"
+      ]
+    },
+    {
+      "zoneId": "ai-assistant",
+      "zoneName": "Zone 5: AI Museum Assistant Experience",
+      "screenTexture": "/assets/museum/digital-experience/screens/scr_ai.webp",
+      "glbNodes": [
+        "AI_Assistant_Kiosk_29/scr_ai (Entrance AI assistant pylon [-9.69, 1.50, -58.26])",
+        "Central_Information_Station_18/scr_welcome (Central hub main greeting screen)",
+        "Digital_Guide_Dock_32/scr_welcome (Entrance guide dock)"
+      ]
+    }
+  ]
+}

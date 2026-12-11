@@ -1,0 +1,308 @@
+{
+  "schemaVersion": "2.0.0",
+  "updatedAt": "2026-12-09",
+  "mainGalleryPreserved": {
+    "artifactId": "main_nataraja_1930_331",
+    "displayName": "Nataraja, Shiva as the Lord of Dance (Cleveland Museum of Art 1930.331)",
+    "gallery": "Main Gallery",
+    "worldPosition": [
+      0,
+      1.072,
+      -62.2
+    ],
+    "modelPath": "/assets/museum/main-gallery/models/nataraja_cleveland_1930_331.glb",
+    "status": "PRESERVED_IN_PLACE_DO_NOT_MODIFY"
+  },
+  "archaeologyAndCulturalHeritageIntegrated": [
+    {
+      "artifactId": "arch_nataraja_001",
+      "galleryId": "archaeology-bronze",
+      "optimizedModelPath": "/assets/museum/imported-optimized/vm_god_shiva__nataraja_final.glb",
+      "plaqueTexturePath": "/assets/museum/archaeology-bronze/labels/arch_nataraja_001.jpg",
+      "placement": {
+        "position": [
+          21,
+          1.002,
+          -62.2
+        ],
+        "rotationY": -1.5707963267948966,
+        "runtimeScale": 0.82,
+        "renderedDimensionsMeters": [
+          0.66,
+          0.86,
+          0.38
+        ],
+        "facingDirection": "West (-X) toward Archaeology entrance",
+        "filterOriginalRegion": {
+          "meshNames": [
+            "bronze"
+          ],
+          "min": [
+            20.1,
+            0.8,
+            -63.8
+          ],
+          "max": [
+            21.9,
+            3.6,
+            -60.6
+          ]
+        },
+        "pedestalType": "Existing Central Granite Dais & Glass Vitrine (top y=1.00, ceiling y=1.90)",
+        "plaquePosition": [
+          18.32,
+          0,
+          -62.2
+        ],
+        "plaqueRotationY": -1.5707963267948966
+      },
+      "license": "CC BY 4.0",
+      "attribution": "\"VM God Shiva_ Nataraja Final\" by Vijay Saini (https://sketchfab.com/3d-models/vm-god-shiva--nataraja-final-5bbf11ac0fea4ea9a432731e7cf245f3), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Modified: decimated 1,042,629 -> 74,991 triangles, scaled, WebP + Draco optimized."
+    },
+    {
+      "artifactId": "arch_somaskanda_001",
+      "galleryId": "archaeology-bronze",
+      "optimizedModelPath": "/assets/museum/imported-optimized/somaskanda_14th_or_15th_c_ce.glb",
+      "plaqueTexturePath": "/assets/museum/archaeology-bronze/labels/arch_somaskanda_001.jpg",
+      "placement": {
+        "position": [
+          16.6,
+          1.012,
+          -66.8
+        ],
+        "rotationY": 0,
+        "runtimeScale": 1,
+        "renderedDimensionsMeters": [
+          0.71,
+          0.65,
+          0.36
+        ],
+        "facingDirection": "South (+Z)",
+        "filterOriginalRegion": {
+          "meshNames": [
+            "bronze"
+          ],
+          "min": [
+            15.9,
+            1,
+            -67.5
+          ],
+          "max": [
+            17.3,
+            2.7,
+            -66.1
+          ]
+        },
+        "pedestalType": "Existing North-West Bronze Pedestal (0.86 x 0.86 m, top y=1.01)",
+        "plaquePosition": [
+          16.6,
+          0,
+          -65.95
+        ],
+        "plaqueRotationY": 0
+      },
+      "license": "CC0 1.0",
+      "attribution": "\"Somaskanda, 14th or 15th C CE\" by Minneapolis Institute of Art (https://sketchfab.com/3d-models/somaskanda-14th-or-15th-c-ce-c4377b0209764be4a3baa10969d6cd01), dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Modified: origin centered, decimated 100,000 -> 67,998 triangles, WebP + Draco compressed."
+    },
+    {
+      "artifactId": "arch_buddha_001",
+      "galleryId": "archaeology-bronze",
+      "optimizedModelPath": "/assets/museum/imported-optimized/buddha_earth-touching_gesture.glb",
+      "plaqueTexturePath": "/assets/museum/archaeology-bronze/labels/arch_buddha_001.jpg",
+      "placement": {
+        "position": [
+          17.7,
+          0.78,
+          -72.48
+        ],
+        "rotationY": 0,
+        "runtimeScale": 1,
+        "renderedDimensionsMeters": [
+          0.55,
+          1.05,
+          0.34
+        ],
+        "facingDirection": "South (+Z)",
+        "filterOriginalRegion": {
+          "meshNames": [
+            "stone"
+          ],
+          "min": [
+            16.75,
+            0.35,
+            -73
+          ],
+          "max": [
+            18.65,
+            2.7,
+            -71.9
+          ]
+        },
+        "pedestalType": "Custom dark granite riser (0.78 x 0.42 x 0.56 m) atop existing North Alcove plinth (y=0.36..0.78)",
+        "customPedestal": {
+          "position": [
+            17.7,
+            0.57,
+            -72.48
+          ],
+          "size": [
+            0.78,
+            0.42,
+            0.56
+          ]
+        },
+        "plaquePosition": [
+          17.7,
+          0,
+          -71.15
+        ],
+        "plaqueRotationY": 0
+      },
+      "license": "CC BY-NC-SA 4.0",
+      "attribution": "Adapted from \"Buddha earth-touching gesture\" by Geoffrey Marchal (https://sketchfab.com/3d-models/buddha-earth-touching-gesture-566c8991164041219b007a89fd0b4c91), originally scanning a 15th-century Thai bronze in the National Museum of Denmark. Licensed under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). This adapted/optimized GLB is shared under the same CC BY-NC-SA 4.0 non-commercial share-alike terms."
+    },
+    {
+      "artifactId": "arch_pottery_001",
+      "galleryId": "archaeology-bronze",
+      "optimizedModelPath": "/assets/museum/imported-optimized/indian_pottery.glb",
+      "plaqueTexturePath": "/assets/museum/archaeology-bronze/labels/arch_pottery_001.jpg",
+      "placement": {
+        "position": [
+          27.55,
+          0.865,
+          -51.88
+        ],
+        "rotationY": 3.141592653589793,
+        "runtimeScale": 1,
+        "renderedDimensionsMeters": [
+          0.96,
+          0.36,
+          0.66
+        ],
+        "facingDirection": "North (-Z) toward gallery aisle",
+        "filterOriginalRegion": {
+          "meshNames": [
+            "terracotta",
+            "blackware",
+            "stone"
+          ],
+          "min": [
+            26.5,
+            0.85,
+            -52.35
+          ],
+          "max": [
+            28.7,
+            1.45,
+            -51.35
+          ]
+        },
+        "pedestalType": "Existing South Vitrine Bay 5 Velvet Deck inside glass case (x=26.47..28.73, y=0.86..1.92)",
+        "plaquePosition": [
+          27.55,
+          0,
+          -52.95
+        ],
+        "plaqueRotationY": 3.141592653589793
+      },
+      "license": "CC BY 4.0",
+      "attribution": "\"Indian Pottery\" by Adarsh Sahu (https://sketchfab.com/3d-models/indian-pottery-6b2ff84f95184c69a1690e818e41a126), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Modified: normalized ensemble width to 0.96m, WebP textures <= 1024px and Draco compressed."
+    },
+    {
+      "artifactId": "cult_mahabalipuram_wall_001",
+      "galleryId": "cultural-heritage",
+      "optimizedModelPath": "/assets/museum/imported-optimized/photogrammetry_of_mahabalipuram_temple_wall.glb",
+      "plaqueTexturePath": "/assets/museum/cultural-heritage/labels/cult_mahabalipuram_wall_001.jpg",
+      "placement": {
+        "position": [
+          83.22,
+          1.15,
+          -8.2
+        ],
+        "rotationY": -1.5707963267948966,
+        "runtimeScale": 1,
+        "renderedDimensionsMeters": [
+          0.29,
+          0.92,
+          3.2
+        ],
+        "facingDirection": "West (-X) into open aisle",
+        "filterOriginalRegion": null,
+        "pedestalType": "Custom weathered stone display ledge (0.36 x 1.15 x 3.30 m) flush against clear East wall segment (x=83.38)",
+        "customPedestal": {
+          "position": [
+            83.2,
+            0.575,
+            -8.2
+          ],
+          "size": [
+            0.36,
+            1.15,
+            3.3
+          ]
+        },
+        "plaquePosition": [
+          82.35,
+          0,
+          -8.2
+        ],
+        "plaqueRotationY": -1.5707963267948966
+      },
+      "license": "CC BY-NC 4.0",
+      "attribution": "\"Photogrammetry of mahabalipuram temple wall\" by Harex-Studio (https://sketchfab.com/3d-models/photogrammetry-of-mahabalipuram-temple-wall-801e36b73d6b49078d8914cb3cb0b73d), licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). Modified: converted legacy SpecularGlossiness material to PBR metallicRoughness, normalized 8.69m -> 3.20m width, WebP + Draco optimized."
+    },
+    {
+      "artifactId": "cult_simma_yazhi_001",
+      "galleryId": "cultural-heritage",
+      "optimizedModelPath": "/assets/museum/imported-optimized/photogrammetry_of_tamil_-simma_yazhi.glb",
+      "plaqueTexturePath": "/assets/museum/cultural-heritage/labels/cult_simma_yazhi_001.jpg",
+      "placement": {
+        "position": [
+          80.6,
+          0.28,
+          14.3
+        ],
+        "rotationY": 3.141592653589793,
+        "runtimeScale": 1,
+        "renderedDimensionsMeters": [
+          1.02,
+          1.55,
+          0.75
+        ],
+        "facingDirection": "North (-Z) along East Textiles aisle",
+        "filterOriginalRegion": null,
+        "pedestalType": "Custom low dark granite pedestal (1.16 x 0.28 x 0.88 m, y=0..0.28) leaving >4m clearance to textile stands",
+        "customPedestal": {
+          "position": [
+            80.6,
+            0.14,
+            14.3
+          ],
+          "size": [
+            1.16,
+            0.28,
+            0.88
+          ]
+        },
+        "plaquePosition": [
+          80.6,
+          0,
+          13.2
+        ],
+        "plaqueRotationY": 3.141592653589793
+      },
+      "license": "CC BY-NC 4.0",
+      "attribution": "\"Photogrammetry of Tamil -Simma Yazhi\" by Harex-Studio (https://sketchfab.com/3d-models/photogrammetry-of-tamil-simma-yazhi-d6e483e0dced4c0fafff33f406d49e73), licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). Modified: converted legacy SpecularGlossiness material to PBR metallicRoughness, scaled 3.15m -> 1.55m height, WebP + Draco optimized."
+    }
+  ],
+  "excludedModels": [
+    {
+      "filename": "japan_statue_buddha_stand.glb",
+      "reason": "DO NOT USE — Non-Indian cultural context and stylized low-poly unlit game shader."
+    },
+    {
+      "filename": "teacupbowl_copper_01.glb",
+      "reason": "Prepared optimized scale (22.78m -> 0.16m) & size (2.74 MB -> 0.11 MB), but recommended for cautious review / replacement if strict museum-scan authenticity is required."
+    }
+  ]
+}

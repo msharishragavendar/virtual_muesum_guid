@@ -1,0 +1,60 @@
+{
+  "galleryId": "archaeology-bronze",
+  "exhibits2DDocuments": [
+    {
+      "id": "arch_coins_2d_001",
+      "galleryId": "archaeology-bronze",
+      "galleryName": "Archaeology and Bronze Gallery",
+      "category": "Coins & Numismatics (2D)",
+      "title": "Ancient Indian Coins and Numismatics (Kushan Gold Dinar of Huvishka)",
+      "tamilTitle": "பண்டைய இந்திய நாணயவியல் (குஷான மன்னர் ஹுவிஷ்கரின் தங்க தினாரா நாணயம்)",
+      "historicalPeriod": "c. 106–149 CE (Kushan Empire, Mathura region)",
+      "material": "Struck gold coin (obverse & reverse museum plate); diameter 2.2 cm",
+      "englishContent": "High-resolution obverse and reverse museum photograph of a struck gold dinar of Kushan ruler Huvishka from Mathura (c. 106–149 CE), illustrating how ancient Indian coinage preserves portraits, scripts, royal emblems (tamga), metallurgy, and cross-regional trade links. Complements the glass coin vitrines below by explaining iconographic symbolism, die-striking craft, and how numismatics helps date Indian dynasties alongside punch-marked, Satavahana, Roman trade, and Chola coinage. Facts: Diameter: 2.2 cm (7/8 in.); struck in gold during Huvishka's reign in northern India. Obverse portrays the crowned bust of the monarch holding a sceptre surrounded by a Greek-script Bactrian legend. Reverse pairs a standing deity motif with a pearl border and dynastic royal monogram (tamga). Preserved in The Cleveland Museum of Art Open Access Collection (Anonymous Gift, 1999.227).",
+      "tamilContent": "வட இந்தியாவின் மதுரா பகுதியில் குஷான மன்னர் ஹுவிஷ்கர் காலத்தில் (கி.பி. 106–149) வெளியிடப்பட்ட தங்க தினாரா நாணயத்தின் முன்புறம் மற்றும் பின்புறம். பண்டைய இந்திய நாணயவியல் அரச இலச்சினைகள், எழுத்து வடிவங்கள், உலோகவியல் மற்றும் வணிகத் தொடர்புகளுக்கு முக்கிய வரலாற்றுச் சான்றாக விளங்குகிறது. விட்டம்: 2.2 செ.மீ.; கி.பி. 106–149 காலகட்டத்தில் மதுரா பகுதியில் வெளியிடப்பட்ட தங்க நாணயம். முன்புறத்தில் கிரீடம் அணிந்து செங்கோல் ஏந்திய மன்னர் ஹுவிஷ்கரின் உருவம் மற்றும் சுற்றெழுத்துகள் உள்ளன. பின்புறத்தில் தெய்வ உருவம், முத்து வட்ட விளிம்பு மற்றும் குஷான அரச முத்திரை (தம்கா) பொறிக்கப்பட்டுள்ளது. கிளீவ்லேண்ட் கலை அருங்காட்சியகத்தின் CC0 திறந்த அணுகல் தொகுப்பிலிருந்து (1999.227) பெறப்பட்டது.",
+      "imagePath": "/assets/museum/archaeology-bronze/exhibits/arch_coins_huvishka.webp",
+      "thumbnailPath": "/assets/museum/archaeology-bronze/exhibits/arch_coins_huvishka_thumb.webp",
+      "sourceUrl": "https://clevelandart.org/art/1999.227",
+      "license": "CC0 1.0",
+      "attribution": "Coin, c. 106–149 CE. India, Mathura, Kushan period. The Cleveland Museum of Art, Anonymous Gift, 1999.227 (CC0 1.0). Resized to 1400x702 WebP and 512x257 thumbnail.",
+      "keywords": [
+        "coin",
+        "coins",
+        "numismatics",
+        "gold dinar",
+        "kushan",
+        "huvishka",
+        "mathura",
+        "ancient currency",
+        "archaeology"
+      ]
+    },
+    {
+      "id": "arch_casting_2d_001",
+      "galleryId": "archaeology-bronze",
+      "galleryName": "Archaeology and Bronze Gallery",
+      "category": "Metalworking & Casting (2D)",
+      "title": "Traditional Lost-Wax Bronze Casting (Madhuchishta Vidhana)",
+      "tamilTitle": "பாரம்பரிய மெழுகு இழப்பு வெண்கல வார்ப்பு முறை (மதுசிஷ்ட விதானம்)",
+      "historicalPeriod": "Living Tamil Sthapati Craft Tradition (Swamimalai Lineage)",
+      "material": "Beeswax & resin model, Kaveri alluvial clay mould, molten bronze (Panchaloha)",
+      "englishContent": "Documentary workshop photograph from Swamimalai, Tamil Nadu showing a sthapati shaping a beeswax sculpture over heated tools before clay investment. In Indian bronze craft (Madhuchishta Vidhana / cire perdue), each wax original is encased in clay, melted out, and replaced by molten alloy so every bronze statue is unique. Explains the four metallurgical stages—wax modeling, clay moulding, dewaxing & pouring, and manual chasing—behind the Chola-style Somaskanda and Nataraja bronze sculptures exhibited in this hall. Facts: Stage 1 — Wax Model (Karu): Solid or core-supported figurine sculpted in blended beeswax and dammar resin using canonical proportions. Stage 2 — Clay Mould: Layered Kaveri alluvial clay coats reinforce the wax model while preserving pouring sprues and air vents. Stage 3 — Dewaxing & Casting: Baking the mould drains out the melted wax ('lost wax') and molten bronze alloy is poured into the cavity. Stage 4 — Breaking & Chasing: Cracking open the baked clay shell reveals a one-of-a-kind bronze cast refined with fine steel chisels.",
+      "tamilContent": "தமிழ்நாட்டின் சுவாமிமலையில் பாரம்பரிய ஸ்தபதி ஒருவர் தேன்மெழுகு மற்றும் குங்கிலியம் கொண்டு சிலை வடிவமைக்கும் காட்சி. 'மதுசிஷ்ட விதானம்' எனப்படும் மெழுகு இழப்பு வார்ப்பு முறையில், மெழுகு உருவத்தின் மீது காவிரி களிமண் பூசி, சூடேற்றி மெழுகை வெளியேற்றியபின் உருகிய பஞ்சலோக வெண்கலம் ஊற்றப்பட்டு ஒவ்வொரு சிற்பமும் தனித்துவமாக உருவாக்கப்படுகிறது. நிலை 1 — மெழுகு மாதிரி (கரு): தேன்மெழுகு மற்றும் குங்கிலியக் கலவையால் அளவு விதிகளின்படி சிற்பம் வடிவமைக்கப்படும். நிலை 2 — களிமண் பூச்சு: காவிரிக் களிமண் பல அடுக்குகளாகப் பூசப்பட்டு உருகிய உலோகம் ஊற்றும் துளைகள் விடப்படும். நிலை 3 — மெழுகு நீக்கம் & வார்ப்பு: அச்சைச் சூடாக்கி மெழுகை உருக்கி வெளியேற்றியபின் உருகிய பஞ்சலோகக் கலவை ஊற்றப்படும். நிலை 4 — செதுக்குதல் & மெருகூட்டல்: மண் அச்சு உடைக்கப்பட்டு சிற்பம் உளியால் செதுக்கி மெருகூட்டப்படும்.",
+      "imagePath": "/assets/museum/archaeology-bronze/exhibits/arch_lost_wax_swamimalai.webp",
+      "thumbnailPath": "/assets/museum/archaeology-bronze/exhibits/arch_lost_wax_swamimalai_thumb.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panchaloha-Lost-wax_casting-Swamimalai-WUS-03162.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "\"Panchaloha-Lost-wax casting-Swamimalai-WUS-03162.jpg\" by Rainer Halama (Wikimedia Commons), licensed under CC BY-SA 4.0. Modified: resized to 1400x933 WebP and 512x341 thumbnail.",
+      "keywords": [
+        "lost wax",
+        "cire perdue",
+        "madhuchishta vidhana",
+        "swamimalai",
+        "panchaloha",
+        "bronze casting",
+        "metallurgy",
+        "sthapati"
+      ]
+    }
+  ]
+}

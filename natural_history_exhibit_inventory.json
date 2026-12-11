@@ -1,0 +1,654 @@
+{
+  "gallery": "Natural History Gallery (mod_natural_history)",
+  "totalExhibits": 28,
+  "new3DModelsAdded": 0,
+  "totalFullWebPMB": 3.978,
+  "totalThumbWebPMB": 0.876,
+  "reusedExistingStructures": [
+    "wq_panel_geotime_W_2.6_3.0#1",
+    "wq_panel_geotime_W_-2.6_3.0#1",
+    "wq_panel_hotspots_S_-5.2_3.0#1",
+    "wq_panel_evolution_S_5.2_3.0#1",
+    "wq_panel_evolution_E_-2.6_3.0#1",
+    "wq_panel_hotspots_E_2.6_3.0#1",
+    "cab_min (Minerals & Geode vitrine below NE wall frames)",
+    "cab_rock (Rocks vitrine below NW wall frames)",
+    "cab_bird (Avian cabinet below West-North fossil frames)",
+    "cab_ins (Invertebrate cabinet below West-South evolution frames)",
+    "cab_rep (Reptile cabinet below South-East process frames)",
+    "cab_aq (Aquatic cabinet below South-West earth-process frames)",
+    "All 14 natural-history info_board_* pedestals wired to click handlers"
+  ],
+  "exhibits": [
+    {
+      "exhibitId": "nh_fossil_dinosaur",
+      "zoneId": "prehistoric-fossils",
+      "zoneName": "Zone 1: Prehistoric Life & Fossils",
+      "title": "Dinosaur Fossil Skeleton (Giraffatitan brancai)",
+      "mountType": "wall-frame",
+      "placement": {
+        "type": "wall-frame",
+        "position": [
+          46.02,
+          3.55,
+          -15.42
+        ],
+        "rotationY": 1.5707963267948966,
+        "width": 0.92,
+        "height": 0.92
+      },
+      "fullImage": "/assets/museum/natural-history/fossils/nh_fossil_dinosaur.webp",
+      "thumbImage": "/assets/museum/natural-history/fossils/nh_fossil_dinosaur_thumb.webp",
+      "fullBytes": 376514,
+      "thumbBytes": 85830,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABrachiosaurus_brancai_Berlin_1.jpg"
+    },
+    {
+      "exhibitId": "nh_fossil_ammonite",
+      "zoneId": "prehistoric-fossils",
+      "zoneName": "Zone 1: Prehistoric Life & Fossils",
+      "title": "Ammonite Fossil Shell (Placenticeras / Ammolite)",
+      "mountType": "wall-frame",
+      "placement": {
+        "type": "wall-frame",
+        "position": [
+          46.02,
+          3.55,
+          -14.3
+        ],
+        "rotationY": 1.5707963267948966,
+        "width": 0.92,
+        "height": 0.677
+      },
+      "fullImage": "/assets/museum/natural-history/fossils/nh_fossil_ammonite.webp",
+      "thumbImage": "/assets/museum/natural-history/fossils/nh_fossil_ammonite_thumb.webp",
+      "fullBytes": 180286,
+      "thumbBytes": 30650,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAmmolite_from_Placenticeras_fossil_ammonite%2C_Alberta.jpg"
+    },
+    {
+      "exhibitId": "nh_fossil_trilobite",
+      "zoneId": "prehistoric-fossils",
+      "zoneName": "Zone 1: Prehistoric Life & Fossils",
+      "title": "Devonian Trilobite Fossil (Phacops sp.)",
+      "mountType": "wall-frame",
+      "placement": {
+        "type": "wall-frame",
+        "position": [
+          46.02,
+          3.55,
+          -13.18
+        ],
+        "rotationY": 1.5707963267948966,
+        "width": 0.92,
+        "height": 0.922
+      },
+      "fullImage": "/assets/museum/natural-history/fossils/nh_fossil_trilobite.webp",
+      "thumbImage": "/assets/museum/natural-history/fossils/nh_fossil_trilobite_thumb.webp",
+      "fullBytes": 213304,
+      "thumbBytes": 52062,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMuseo_storia_naturale_Gagliole_-_Trilobite_phacops_Devoniano.jpg"
+    },
+    {
+      "exhibitId": "nh_chart_geotime_01",
+      "zoneId": "prehistoric-fossils",
+      "zoneName": "Zone 1: Prehistoric Life & Fossils",
+      "title": "Geological Time Scale & Earth's Eras",
+      "mountType": "existing-panel",
+      "placement": {
+        "type": "existing-panel",
+        "existingMeshName": "wq_panel_geotime_W_2.6_3.0#1"
+      },
+      "fullImage": "/assets/museum/natural-history/fossils/nh_chart_geotime_01.webp",
+      "thumbImage": "/assets/museum/natural-history/fossils/nh_chart_geotime_01_thumb.webp",
+      "fullBytes": 41138,
+      "thumbBytes": 10518,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://stratigraphy.org/chart"
+    },
+    {
+      "exhibitId": "nh_chart_fossil_formation_01",
+      "zoneId": "prehistoric-fossils",
+      "zoneName": "Zone 1: Prehistoric Life & Fossils",
+      "title": "How Fossils Form (Taphonomy & Permineralization)",
+      "mountType": "existing-panel",
+      "placement": {
+        "type": "existing-panel",
+        "existingMeshName": "wq_panel_geotime_W_-2.6_3.0#1"
+      },
+      "fullImage": "/assets/museum/natural-history/fossils/nh_chart_fossil_formation_01.webp",
+      "thumbImage": "/assets/museum/natural-history/fossils/nh_chart_fossil_formation_01_thumb.webp",
+      "fullBytes": 44924,
+      "thumbBytes": 11388,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://govtmuseumchennai.org"
+    },
+    {
+      "exhibitId": "nh_mineral_quartz",
+      "zoneId": "minerals-geology",
+      "zoneName": "Zone 2: Mineral & Geological Collection",
+      "title": "Quartz Crystal Cluster (SiO₂)",
+      "mountType": "wall-frame",
+      "placement": {
+        "type": "wall-frame",
+        "position": [
+          57.4,
+          4.18,
+          -16.95
+        ],
+        "rotationY": 0,
+        "width": 0.72,
+        "height": 0.671
+      },
+      "fullImage": "/assets/museum/natural-history/minerals/nh_mineral_quartz.webp",
+      "thumbImage": "/assets/museum/natural-history/minerals/nh_mineral_quartz_thumb.webp",
+      "fullBytes": 45202,
+      "thumbBytes": 14904,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AQuartz-rhqtz-18a.jpg"
+    },
+    {
+      "exhibitId": "nh_mineral_amethyst",
+      "zoneId": "minerals-geology",
+      "zoneName": "Zone 2: Mineral & Geological Collection",
+      "title": "Amethyst Cathedrals & Geode Crystals (SiO₂)",
+      "mountType": "wall-frame",
+      "placement": {
+        "type": "wall-frame",
+        "position": [
+          58.25,
+          4.18,
+          -16.95
+        ],
+        "rotationY": 0,
+        "width": 0.72,
+        "height": 0.48
+      },
+      "fullImage": "/assets/museum/natural-history/minerals/nh_mineral_amethyst.webp",
+      "thumbImage": "/assets/museum/natural-history/minerals/nh_mineral_amethyst_thumb.webp",
+      "fullBytes": 163098,
+      "thumbBytes": 28360,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAmethyst_and_drusy_quartz_cathedrals_in_Crystal_Mountain_Museum.jpg"
+    },
+    {
+      "exhibitId": "nh_mineral_ruby",
+      "zoneId": "minerals-geology",
+      "zoneName": "Zone 2: Mineral & Geological Collection",
+      "title": "Ruby in Zoisite Matrix (Corundum, Al₂O₃)",
+      "mountType": "wall-frame",
+      "placement": {
+        "type": "wall-frame",
+        "position": [
+          59.1,
+          4.18,
+          -16.95
+        ],
+        "rotationY": 0,
+        "width": 0.72,
+        "height": 0.478
+      },
+      "fullImage": "/assets/museum/natural-history/minerals/nh_mineral_ruby.webp",
+      "thumbImage": "/assets/museum/natural-history/minerals/nh_mineral_ruby_thumb.webp",
+      "fullBytes": 220512,
+      "thumbBytes": 47590,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACorundum%2C_zoisite%2C_pargasite.jpg"
+    },
+    {
+      "exhibitId": "nh_mineral_sapphire",
+      "zoneId": "minerals-geology",
+      "zoneName": "Zone 2: Mineral & Geological Collection",
+      "title": "Sapphire Crystal Specimen (Corundum, Al₂O₃)",
+      "mountType": "wall-frame",
+      "placement": {
+        "type": "wall-frame",
+        "position": [
+          57.62,
+          3.05,
+          -16.95
+        ],
+        "rotationY": 0,
+        "width": 0.94,
+        "height": 0.698
+      },
+      "fullImage": "/assets/museum/natural-history/minerals/nh_mineral_sapphire.webp",
+      "thumbImage": "/assets/museum/natural-history/minerals/nh_mineral_sapphire_thumb.webp",
+      "fullBytes": 241428,
+      "thumbBytes": 49574,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASapphire_%28GeoDIL_number_-_1021%29.jpg"
+    },
+    {
+      "exhibitId": "nh_mineral_emerald",
+      "zoneId": "minerals-geology",
+      "zoneName": "Zone 2: Mineral & Geological Collection",
+      "title": "Emerald Crystal in Quartz Matrix (Beryl, Be₃Al₂Si₆O₁₈)",
+      "mountType": "wall-frame",
+      "placement": {
+        "type": "wall-frame",
+        "position": [
+          58.88,
+          3.05,
+          -16.95
+        ],
+        "rotationY": 0,
+        "width": 0.659,
+        "height": 0.8
+      },
+      "fullImage": "/assets/museum/natural-history/minerals/nh_mineral_emerald.webp",
+      "thumbImage": "/assets/museum/natural-history/minerals/nh_mineral_emerald_thumb.webp",
+      "fullBytes": 51148,
+      "thumbBytes": 10322,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABeryl-Quartz-Emerald-Zambia-33mm_0885.jpg"
+    },
+    {
+      "exhibitId": "nh_rock_granite",
+      "zoneId": "minerals-geology",
+      "zoneName": "Zone 2: Mineral & Geological Collection",
+      "title": "Alkalic Granite (Coarse-Grained Igneous Rock)",
+      "mountType": "wall-frame",
+      "placement": {
+        "type": "wall-frame",
+        "position": [
+          47.06,
+          3.45,
+          -16.95
+        ],
+        "rotationY": 0,
+        "width": 1.08,
+        "height": 0.717
+      },
+      "fullImage": "/assets/museum/natural-history/minerals/nh_rock_granite.webp",
+      "thumbImage": "/assets/museum/natural-history/minerals/nh_rock_granite_thumb.webp",
+      "fullBytes": 168354,
+      "thumbBytes": 35516,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAlkalic_granite_%28GeoDIL_number_-_22%29.jpg"
+    },
+    {
+      "exhibitId": "nh_rock_marble",
+      "zoneId": "minerals-geology",
+      "zoneName": "Zone 2: Mineral & Geological Collection",
+      "title": "Marble Specimen (Metamorphic Carbonate Rock)",
+      "mountType": "wall-frame",
+      "placement": {
+        "type": "wall-frame",
+        "position": [
+          48.36,
+          3.45,
+          -16.95
+        ],
+        "rotationY": 0,
+        "width": 1.08,
+        "height": 0.791
+      },
+      "fullImage": "/assets/museum/natural-history/minerals/nh_rock_marble.webp",
+      "thumbImage": "/assets/museum/natural-history/minerals/nh_rock_marble_thumb.webp",
+      "fullBytes": 247528,
+      "thumbBytes": 51112,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABrown_marble_%28GeoDIL_number_-_508%29.jpg"
+    },
+    {
+      "exhibitId": "nh_wildlife_elephant",
+      "zoneId": "wildlife-biodiversity",
+      "zoneName": "Zone 3: Wildlife & Biodiversity",
+      "title": "Indian Elephant (Elephas maximus indicus)",
+      "mountType": "wall-frame",
+      "placement": {
+        "type": "wall-frame",
+        "position": [
+          59.94,
+          3.1,
+          3.72
+        ],
+        "rotationY": -1.5707963267948966,
+        "width": 0.641,
+        "height": 0.96
+      },
+      "fullImage": "/assets/museum/natural-history/wildlife/nh_wildlife_elephant.webp",
+      "thumbImage": "/assets/museum/natural-history/wildlife/nh_wildlife_elephant_thumb.webp",
+      "fullBytes": 237696,
+      "thumbBytes": 52604,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AElephant_Female_and_Calf_Mudumalai_Mar21_DSC01384.jpg"
+    },
+    {
+      "exhibitId": "nh_wildlife_tiger",
+      "zoneId": "wildlife-biodiversity",
+      "zoneName": "Zone 3: Wildlife & Biodiversity",
+      "title": "Bengal Tiger (Panthera tigris tigris)",
+      "mountType": "wall-frame",
+      "placement": {
+        "type": "wall-frame",
+        "position": [
+          59.94,
+          1.88,
+          3.72
+        ],
+        "rotationY": -1.5707963267948966,
+        "width": 0.8,
+        "height": 0.533
+      },
+      "fullImage": "/assets/museum/natural-history/wildlife/nh_wildlife_tiger.webp",
+      "thumbImage": "/assets/museum/natural-history/wildlife/nh_wildlife_tiger_thumb.webp",
+      "fullBytes": 290246,
+      "thumbBytes": 60256,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABengal_tiger_%28Panthera_tigris_tigris%29%2C_Bandhavgarh_National_Park.jpg"
+    },
+    {
+      "exhibitId": "nh_wildlife_peacock",
+      "zoneId": "wildlife-biodiversity",
+      "zoneName": "Zone 3: Wildlife & Biodiversity",
+      "title": "Indian Peafowl / Peacock (Pavo cristatus)",
+      "mountType": "wall-frame",
+      "placement": {
+        "type": "wall-frame",
+        "position": [
+          59.94,
+          3.1,
+          4.68
+        ],
+        "rotationY": -1.5707963267948966,
+        "width": 0.8,
+        "height": 0.531
+      },
+      "fullImage": "/assets/museum/natural-history/wildlife/nh_wildlife_peacock.webp",
+      "thumbImage": "/assets/museum/natural-history/wildlife/nh_wildlife_peacock_thumb.webp",
+      "fullBytes": 375732,
+      "thumbBytes": 77362,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AIndian_Peacock_Plumage.jpg"
+    },
+    {
+      "exhibitId": "nh_wildlife_rhino",
+      "zoneId": "wildlife-biodiversity",
+      "zoneName": "Zone 3: Wildlife & Biodiversity",
+      "title": "Greater One-Horned Indian Rhinoceros (Rhinoceros unicornis)",
+      "mountType": "wall-frame",
+      "placement": {
+        "type": "wall-frame",
+        "position": [
+          59.94,
+          1.88,
+          4.68
+        ],
+        "rotationY": -1.5707963267948966,
+        "width": 0.8,
+        "height": 0.533
+      },
+      "fullImage": "/assets/museum/natural-history/wildlife/nh_wildlife_rhino.webp",
+      "thumbImage": "/assets/museum/natural-history/wildlife/nh_wildlife_rhino_thumb.webp",
+      "fullBytes": 256710,
+      "thumbBytes": 53812,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AIndian_rhinoceros_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_01.jpg"
+    },
+    {
+      "exhibitId": "nh_wildlife_macaque",
+      "zoneId": "wildlife-biodiversity",
+      "zoneName": "Zone 3: Wildlife & Biodiversity",
+      "title": "Lion-Tailed Macaque (Macaca silenus)",
+      "mountType": "wall-frame",
+      "placement": {
+        "type": "wall-frame",
+        "position": [
+          59.94,
+          3.1,
+          5.64
+        ],
+        "rotationY": -1.5707963267948966,
+        "width": 0.632,
+        "height": 0.96
+      },
+      "fullImage": "/assets/museum/natural-history/wildlife/nh_wildlife_macaque.webp",
+      "thumbImage": "/assets/museum/natural-history/wildlife/nh_wildlife_macaque_thumb.webp",
+      "fullBytes": 61888,
+      "thumbBytes": 16912,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALion-tailed_macaque_%28Macaca_silenus%29_in_tree.jpg"
+    },
+    {
+      "exhibitId": "nh_wildlife_gharial",
+      "zoneId": "wildlife-biodiversity",
+      "zoneName": "Zone 3: Wildlife & Biodiversity",
+      "title": "Indian Gharial (Gavialis gangeticus)",
+      "mountType": "wall-frame",
+      "placement": {
+        "type": "wall-frame",
+        "position": [
+          59.94,
+          1.88,
+          5.64
+        ],
+        "rotationY": -1.5707963267948966,
+        "width": 0.8,
+        "height": 0.497
+      },
+      "fullImage": "/assets/museum/natural-history/wildlife/nh_wildlife_gharial.webp",
+      "thumbImage": "/assets/museum/natural-history/wildlife/nh_wildlife_gharial_thumb.webp",
+      "fullBytes": 172728,
+      "thumbBytes": 21740,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AIndian_Gharial.jpg"
+    },
+    {
+      "exhibitId": "nh_chart_biodiversity_01",
+      "zoneId": "wildlife-biodiversity",
+      "zoneName": "Zone 3: Wildlife & Biodiversity",
+      "title": "Biodiversity Hotspots & IUCN Conservation in India",
+      "mountType": "existing-panel",
+      "placement": {
+        "type": "existing-panel",
+        "existingMeshName": "wq_panel_hotspots_E_2.6_3.0#1"
+      },
+      "fullImage": "/assets/museum/natural-history/wildlife/nh_chart_biodiversity_01.webp",
+      "thumbImage": "/assets/museum/natural-history/wildlife/nh_chart_biodiversity_01_thumb.webp",
+      "fullBytes": 72170,
+      "thumbBytes": 21018,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://www.iucnredlist.org/"
+    },
+    {
+      "exhibitId": "nh_chart_classification_01",
+      "zoneId": "evolution-diversity",
+      "zoneName": "Zone 4: Evolution & Biological Diversity",
+      "title": "Classification of Living Organisms: Vertebrates & Invertebrates",
+      "mountType": "existing-panel",
+      "placement": {
+        "type": "existing-panel",
+        "existingMeshName": "wq_panel_evolution_S_5.2_3.0#1"
+      },
+      "fullImage": "/assets/museum/natural-history/evolution/nh_chart_classification_01.webp",
+      "thumbImage": "/assets/museum/natural-history/evolution/nh_chart_classification_01_thumb.webp",
+      "fullBytes": 73228,
+      "thumbBytes": 20066,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://www.nhm.ac.uk/"
+    },
+    {
+      "exhibitId": "nh_chart_natural_selection_01",
+      "zoneId": "evolution-diversity",
+      "zoneName": "Zone 4: Evolution & Biological Diversity",
+      "title": "Evolutionary Timeline, Adaptation & Natural Selection",
+      "mountType": "existing-panel",
+      "placement": {
+        "type": "existing-panel",
+        "existingMeshName": "wq_panel_evolution_E_-2.6_3.0#1"
+      },
+      "fullImage": "/assets/museum/natural-history/evolution/nh_chart_natural_selection_01.webp",
+      "thumbImage": "/assets/museum/natural-history/evolution/nh_chart_natural_selection_01_thumb.webp",
+      "fullBytes": 65286,
+      "thumbBytes": 18858,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://evolution.berkeley.edu/"
+    },
+    {
+      "exhibitId": "nh_evo_darwins_finches",
+      "zoneId": "evolution-diversity",
+      "zoneName": "Zone 4: Evolution & Biological Diversity",
+      "title": "Adaptive Radiation: Darwin's Finches (John Gould Plate)",
+      "mountType": "wall-frame",
+      "placement": {
+        "type": "wall-frame",
+        "position": [
+          46.02,
+          3.55,
+          3.52
+        ],
+        "rotationY": 1.5707963267948966,
+        "width": 1.18,
+        "height": 0.89
+      },
+      "fullImage": "/assets/museum/natural-history/evolution/nh_evo_darwins_finches.webp",
+      "thumbImage": "/assets/museum/natural-history/evolution/nh_evo_darwins_finches_thumb.webp",
+      "fullBytes": 128878,
+      "thumbBytes": 32088,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADarwin%27s_finches_by_Gould.jpg"
+    },
+    {
+      "exhibitId": "nh_evo_butterflies",
+      "zoneId": "evolution-diversity",
+      "zoneName": "Zone 4: Evolution & Biological Diversity",
+      "title": "Common Banded Peacock Butterfly (Papilio crino)",
+      "mountType": "wall-frame",
+      "placement": {
+        "type": "wall-frame",
+        "position": [
+          46.02,
+          3.55,
+          5.05
+        ],
+        "rotationY": 1.5707963267948966,
+        "width": 1.18,
+        "height": 0.786
+      },
+      "fullImage": "/assets/museum/natural-history/evolution/nh_evo_butterflies.webp",
+      "thumbImage": "/assets/museum/natural-history/evolution/nh_evo_butterflies_thumb.webp",
+      "fullBytes": 156018,
+      "thumbBytes": 38076,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACommon_banded_peacock_%28Papilio_crino%29_underside.jpg"
+    },
+    {
+      "exhibitId": "nh_chart_tectonics_volcano_01",
+      "zoneId": "earth-processes",
+      "zoneName": "Zone 5: Earth & Natural Processes",
+      "title": "Plate Tectonics, Volcanoes & Earthquakes",
+      "mountType": "existing-panel",
+      "placement": {
+        "type": "existing-panel",
+        "existingMeshName": "wq_panel_hotspots_S_-5.2_3.0#1"
+      },
+      "fullImage": "/assets/museum/natural-history/earth-science/nh_chart_tectonics_volcano_01.webp",
+      "thumbImage": "/assets/museum/natural-history/earth-science/nh_chart_tectonics_volcano_01_thumb.webp",
+      "fullBytes": 57102,
+      "thumbBytes": 16146,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://www.usgs.gov/programs/earthquake-hazards"
+    },
+    {
+      "exhibitId": "nh_earth_volcano",
+      "zoneId": "earth-processes",
+      "zoneName": "Zone 5: Earth & Natural Processes",
+      "title": "Active Stratovolcano Eruption (Mount Etna, 2007)",
+      "mountType": "wall-frame",
+      "placement": {
+        "type": "wall-frame",
+        "position": [
+          47.06,
+          3.45,
+          6.95
+        ],
+        "rotationY": 3.141592653589793,
+        "width": 1.08,
+        "height": 0.797
+      },
+      "fullImage": "/assets/museum/natural-history/earth-science/nh_earth_volcano.webp",
+      "thumbImage": "/assets/museum/natural-history/earth-science/nh_earth_volcano_thumb.webp",
+      "fullBytes": 42152,
+      "thumbBytes": 4398,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEtna_-_Paroxysm_at_South_East_Crater%2C_4th_september_2007.JPG"
+    },
+    {
+      "exhibitId": "nh_earth_plate_tectonics",
+      "zoneId": "earth-processes",
+      "zoneName": "Zone 5: Earth & Natural Processes",
+      "title": "Major Tectonic Plates & Global Boundaries (USGS)",
+      "mountType": "wall-frame",
+      "placement": {
+        "type": "wall-frame",
+        "position": [
+          48.36,
+          3.45,
+          6.95
+        ],
+        "rotationY": 3.141592653589793,
+        "width": 1.08,
+        "height": 0.738
+      },
+      "fullImage": "/assets/museum/natural-history/earth-science/nh_earth_plate_tectonics.webp",
+      "thumbImage": "/assets/museum/natural-history/earth-science/nh_earth_plate_tectonics_thumb.webp",
+      "fullBytes": 81922,
+      "thumbBytes": 26004,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APlates_tect2_en.svg"
+    },
+    {
+      "exhibitId": "nh_chart_rock_cycle_01",
+      "zoneId": "earth-processes",
+      "zoneName": "Zone 5: Earth & Natural Processes",
+      "title": "The Rock Cycle & Rock vs. Mineral Comparison",
+      "mountType": "wall-frame",
+      "placement": {
+        "type": "wall-frame",
+        "position": [
+          57.62,
+          3.45,
+          6.95
+        ],
+        "rotationY": 3.141592653589793,
+        "width": 1.12,
+        "height": 0.84
+      },
+      "fullImage": "/assets/museum/natural-history/earth-science/nh_chart_rock_cycle_01.webp",
+      "thumbImage": "/assets/museum/natural-history/earth-science/nh_chart_rock_cycle_01_thumb.webp",
+      "fullBytes": 54708,
+      "thumbBytes": 16188,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://www.usgs.gov/"
+    },
+    {
+      "exhibitId": "nh_chart_water_cycle_01",
+      "zoneId": "earth-processes",
+      "zoneName": "Zone 5: Earth & Natural Processes",
+      "title": "Water Cycle, Weathering & Landscape Erosion",
+      "mountType": "wall-frame",
+      "placement": {
+        "type": "wall-frame",
+        "position": [
+          58.92,
+          3.45,
+          6.95
+        ],
+        "rotationY": 3.141592653589793,
+        "width": 1.12,
+        "height": 0.84
+      },
+      "fullImage": "/assets/museum/natural-history/earth-science/nh_chart_water_cycle_01.webp",
+      "thumbImage": "/assets/museum/natural-history/earth-science/nh_chart_water_cycle_01_thumb.webp",
+      "fullBytes": 51616,
+      "thumbBytes": 15166,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://www.usgs.gov/special-topics/water-science-school"
+    }
+  ]
+}

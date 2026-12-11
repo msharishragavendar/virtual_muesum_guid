@@ -1,0 +1,185 @@
+{
+  "module": "mod_museum_facilities",
+  "worldBounds": {
+    "min": [
+      -51.4,
+      -0.1,
+      32.25
+    ],
+    "max": [
+      -4.6,
+      6.5,
+      63.75
+    ]
+  },
+  "meshCount": 49,
+  "interactiveBoardSurfaces": [
+    {
+      "name": "mapboard",
+      "min": [
+        -37.3,
+        0.77,
+        38.83
+      ],
+      "max": [
+        -32.8,
+        3.13,
+        40.34
+      ],
+      "tris": 4,
+      "assignedFacilityId": "fac_reception_hub",
+      "upgradedTexture": "/assets/museum/museum-facilities/boards/mapboard.webp"
+    },
+    {
+      "name": "dirboard",
+      "min": [
+        -23.4,
+        1.2,
+        38.83
+      ],
+      "max": [
+        -21.0,
+        3.0,
+        38.83
+      ],
+      "tris": 2,
+      "assignedFacilityId": "fac_gallery_directory",
+      "upgradedTexture": "/assets/museum/museum-facilities/boards/dirboard.webp"
+    },
+    {
+      "name": "rates",
+      "min": [
+        -22.55,
+        1.5,
+        58.67
+      ],
+      "max": [
+        -21.05,
+        2.5,
+        58.67
+      ],
+      "tris": 2,
+      "assignedFacilityId": "fac_rates_advisory",
+      "upgradedTexture": "/assets/museum/museum-facilities/boards/rates.webp"
+    },
+    {
+      "name": "menuboard",
+      "min": [
+        -5.08,
+        2.35,
+        44.05
+      ],
+      "max": [
+        -5.08,
+        4.05,
+        47.45
+      ],
+      "tris": 2,
+      "assignedFacilityId": "fac_cafe_refreshments",
+      "upgradedTexture": "/assets/museum/museum-facilities/boards/menuboard.webp"
+    }
+  ],
+  "otherFacilityMeshes": [
+    {
+      "name": "tactile",
+      "min": [
+        -39.77,
+        0.0,
+        32.35
+      ],
+      "max": [
+        -26.2,
+        0.52,
+        58.25
+      ],
+      "tris": 492,
+      "assignedFacilityId": "fac_tactile_route"
+    },
+    {
+      "name": "signs",
+      "min": [
+        -47.4,
+        0.68,
+        33.31
+      ],
+      "max": [
+        -9.8,
+        5.53,
+        59.23
+      ],
+      "tris": 86,
+      "assignedFacilityId": "fac_pavilion_exits"
+    },
+    {
+      "name": "screen",
+      "min": [
+        -43.8,
+        1.05,
+        43.38
+      ],
+      "max": [
+        -6.28,
+        1.49,
+        57.54
+      ],
+      "tris": 120,
+      "assignedFacilityId": "fac_reception_hub"
+    },
+    {
+      "name": "leather",
+      "min": [
+        -43.77,
+        0.48,
+        32.3
+      ],
+      "max": [
+        -7.53,
+        1.0,
+        57.22
+      ],
+      "tris": 720,
+      "assignedFacilityId": "fac_lounge_seating"
+    },
+    {
+      "name": "bk0..bk4",
+      "min": [
+        -50.89,
+        0.11,
+        39.91
+      ],
+      "max": [
+        -31.86,
+        1.95,
+        54.57
+      ],
+      "tris": 2832,
+      "assignedFacilityId": "fac_bookshop_wing"
+    }
+  ],
+  "navigationNodesReused": [
+    "fac_south_approach",
+    "fac_south_door",
+    "fac_north_approach",
+    "fac_north_door",
+    "fac_lobby_north",
+    "fac_lobby_center",
+    "fac_lobby_east_ap",
+    "fac_lobby_south",
+    "fac_west_door",
+    "fac_bookshop",
+    "fac_east_door",
+    "fac_cafe",
+    "ext_ticket_west",
+    "ext_ticket_east",
+    "ext_promenade_south",
+    "ext_gate_arch"
+  ],
+  "unavailableIn3DModel": [
+    "Drinking Water Fountain / Refill Station",
+    "Cloakroom / Luggage Lockers",
+    "Visitor Vehicle Parking Area",
+    "Passenger Elevator / Lift",
+    "Dedicated Accessible Toilet Interior Stall",
+    "Dedicated First-Aid Medical Room"
+  ]
+}

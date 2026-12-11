@@ -1,0 +1,12 @@
+{
+  "model_name": "intfloat/multilingual-e5-small",
+  "dimensions": 384,
+  "max_length": 512,
+  "languages": [
+    "en",
+    "ta",
+    "multilingual-100"
+  ],
+  "normalization": "L2 (cosine similarity via IndexFlatIP)",
+  "offline_local_files_only": true
+}

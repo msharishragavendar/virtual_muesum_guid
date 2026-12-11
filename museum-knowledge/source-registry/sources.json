@@ -1,0 +1,663 @@
+{
+  "total_sources": 94,
+  "sources": [
+    {
+      "source_id": "src_001",
+      "title": "Navaneeta Krishna (Tanjore School)",
+      "creator_or_institution": "Unknown artist (Tanjore School)",
+      "url": "https://commons.wikimedia.org/wiki/File:Navaneeta_Krishna_-_Google_Art_Project.jpg",
+      "licence": "Public domain (PD-Art)"
+    },
+    {
+      "source_id": "src_002",
+      "title": "Venugopala Krishna (Tanjore Glass Painting)",
+      "creator_or_institution": "Unknown artist (Tanjore tradition)",
+      "url": "https://commons.wikimedia.org/wiki/File:Venugopala_Tanjore_glass_painting.jpg",
+      "licence": "CC BY-SA 3.0"
+    },
+    {
+      "source_id": "src_003",
+      "title": "Portrait of Rani Bharani Thirunal Lakshmi Bayi of Travancore",
+      "creator_or_institution": "Raja Ravi Varma (1848–1906)",
+      "url": "https://commons.wikimedia.org/wiki/File:Rani_Bharani_Thirunal_Lakshmi_Bayi_of_Travancore_(1848%E2%80%931901).jpg",
+      "licence": "Public domain"
+    },
+    {
+      "source_id": "src_004",
+      "title": "Portrait of a Lady",
+      "creator_or_institution": "Raja Ravi Varma (1848–1906)",
+      "url": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma_-_Portrait_of_a_Lady_-_Google_Art_Project.jpg",
+      "licence": "Public domain (PD-Art)"
+    },
+    {
+      "source_id": "src_005",
+      "title": "Sairandhri (Draupadi in Virata’s Palace)",
+      "creator_or_institution": "Raja Ravi Varma (1848–1906)",
+      "url": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Sairandhri_(1891).jpg",
+      "licence": "Public domain"
+    },
+    {
+      "source_id": "src_006",
+      "title": "Brahma Seated on Hamsa (Mankot Pahari Miniature)",
+      "creator_or_institution": "Unknown artist (Mankot School, Pahari)",
+      "url": "https://commons.wikimedia.org/wiki/File:1720_CE_Brahma_on_hamsa,_Pahari_school_of_chitra,_Mankot_Himachal_Pradesh.jpg",
+      "licence": "Public domain"
+    },
+    {
+      "source_id": "src_007",
+      "title": "Goddess Saraswati",
+      "creator_or_institution": "Raja Ravi Varma (1848–1906)",
+      "url": "https://commons.wikimedia.org/wiki/File:Saraswati_by_Raja_Ravi_Varma.jpg",
+      "licence": "Public domain"
+    },
+    {
+      "source_id": "src_008",
+      "title": "Woman Holding a Fruit",
+      "creator_or_institution": "Raja Ravi Varma (1848–1906)",
+      "url": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma_-_Woman_Holding_a_Fruit_-_Google_Art_Project.jpg",
+      "licence": "Public domain (PD-Art)"
+    },
+    {
+      "source_id": "src_009",
+      "title": "Gajalakshmi in Tanjore Style",
+      "creator_or_institution": "Archana Devarkonda (attributed photographer/creator)",
+      "url": "https://commons.wikimedia.org/wiki/File:Gajalakshmi_in_Tanjore_Painting.png",
+      "licence": "Free Art License (FAL)"
+    },
+    {
+      "source_id": "src_010",
+      "title": "A Lady Gazing at Doves (Pahari Miniature)",
+      "creator_or_institution": "Anonymous Indian master (Guler / Pahari School)",
+      "url": "https://commons.wikimedia.org/wiki/File:A_Lady_Gazing_at_Doves.jpg",
+      "licence": "Public domain"
+    },
+    {
+      "source_id": "src_011",
+      "title": "Amaravati Stupa Limestone Relief — Purnaghata (Vase of Abundance)",
+      "creator_or_institution": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Govt_museum_chennai_Amaravati_stupam_1.jpg",
+      "licence": "CC BY-SA 4.0 (Photo: Richard Mortel)"
+    },
+    {
+      "source_id": "src_012",
+      "title": "Amaravati Stupa Limestone Drum Slab Relief",
+      "creator_or_institution": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:British_Museum_Asia_14.jpg",
+      "licence": "CC BY-SA 3.0 (Photo: Gryffindor)"
+    },
+    {
+      "source_id": "src_013",
+      "title": "Nataraja, Shiva as the Lord of Dance (Chola Bronze)",
+      "creator_or_institution": "Nataraja, Shiva as the Lord of Dance (Chola Bronze)",
+      "url": "https://clevelandart.org/art/1930.331",
+      "licence": "Open Reference"
+    },
+    {
+      "source_id": "src_014",
+      "title": "Seated Stone Sculpture",
+      "creator_or_institution": "Seated Stone Sculpture",
+      "url": "https://govtmuseumchennai.org",
+      "licence": "Open Reference"
+    },
+    {
+      "source_id": "src_015",
+      "title": "Tiered Brass Ceremonial Lamp",
+      "creator_or_institution": "Tiered Brass Ceremonial Lamp",
+      "url": "https://www.britannica.com/art/South-Indian-bronze",
+      "licence": "Open Reference"
+    },
+    {
+      "source_id": "src_016",
+      "title": "Terracotta Vessel Ensemble",
+      "creator_or_institution": "Terracotta Vessel Ensemble",
+      "url": "https://www.metmuseum.org/art/collection/search/38415",
+      "licence": "Open Reference"
+    },
+    {
+      "source_id": "src_017",
+      "title": "Four-Lion Stone Capital (Ashokan Motif)",
+      "creator_or_institution": "Four-Lion Stone Capital (Ashokan Motif)",
+      "url": "https://www.britannica.com/topic/Lion-Capital-of-Ashoka",
+      "licence": "Open Reference"
+    },
+    {
+      "source_id": "src_018",
+      "title": "Open Illuminated Manuscript Folio (Farhang-i Jahangiri Reference Texture)",
+      "creator_or_institution": "Archival Showcase: Illuminated Folio, Coins & Shield",
+      "url": "https://commons.wikimedia.org/wiki/File:India,_Mughal,_early_17th_century_-_An_Illuminated_Folio_from_the_Royal_Manuscript_of_the_Farhang-i_Jahangiri_(_-_2013.318.b_-_Cleveland_Museum_of_Art.jpg",
+      "licence": "Open Reference"
+    },
+    {
+      "source_id": "src_019",
+      "title": "VM God Shiva_ Nataraja Final",
+      "creator_or_institution": "Vijay Saini",
+      "url": "https://sketchfab.com/3d-models/vm-god-shiva--nataraja-final-5bbf11ac0fea4ea9a432731e7cf245f3",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "source_id": "src_020",
+      "title": "Somaskanda, 14th or 15th C CE",
+      "creator_or_institution": "Minneapolis Institute of Art",
+      "url": "https://sketchfab.com/3d-models/somaskanda-14th-or-15th-c-ce-c4377b0209764be4a3baa10969d6cd01",
+      "licence": "CC0 1.0"
+    },
+    {
+      "source_id": "src_021",
+      "title": "Buddha earth-touching gesture",
+      "creator_or_institution": "Geoffrey Marchal",
+      "url": "https://sketchfab.com/3d-models/buddha-earth-touching-gesture-566c8991164041219b007a89fd0b4c91",
+      "licence": "CC BY-NC-SA 4.0"
+    },
+    {
+      "source_id": "src_022",
+      "title": "Indian Pottery",
+      "creator_or_institution": "Adarsh Sahu",
+      "url": "https://sketchfab.com/3d-models/indian-pottery-6b2ff84f95184c69a1690e818e41a126",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "source_id": "src_023",
+      "title": "Coin (Obverse & Reverse, c. 106–149 CE, Mathura, Kushan period)",
+      "creator_or_institution": "The Cleveland Museum of Art (Anonymous Gift)",
+      "url": "https://clevelandart.org/art/1999.227",
+      "licence": "CC0 1.0"
+    },
+    {
+      "source_id": "src_024",
+      "title": "Panchaloha-Lost-wax casting-Swamimalai-WUS-03162.jpg",
+      "creator_or_institution": "Rainer Halama",
+      "url": "https://commons.wikimedia.org/wiki/File:Panchaloha-Lost-wax_casting-Swamimalai-WUS-03162.jpg",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "source_id": "src_025",
+      "title": "Photogrammetry of mahabalipuram temple wall",
+      "creator_or_institution": "Harex-Studio",
+      "url": "https://sketchfab.com/3d-models/photogrammetry-of-mahabalipuram-temple-wall-801e36b73d6b49078d8914cb3cb0b73d",
+      "licence": "CC BY-NC 4.0"
+    },
+    {
+      "source_id": "src_026",
+      "title": "Photogrammetry of Tamil -Simma Yazhi",
+      "creator_or_institution": "Harex-Studio",
+      "url": "https://sketchfab.com/3d-models/photogrammetry-of-tamil-simma-yazhi-d6e483e0dced4c0fafff33f406d49e73",
+      "licence": "CC BY-NC 4.0"
+    },
+    {
+      "source_id": "src_027",
+      "title": "Gopurams of the Madurai Meenakshi Temple, Madurai, Tamil Nadu, India (2010).jpg",
+      "creator_or_institution": "Maitreyo Bhattacharjee",
+      "url": "https://commons.wikimedia.org/wiki/File:Gopurams_of_the_Madurai_Meenakshi_Temple,_Madurai,_Tamil_Nadu,_India_(2010).jpg",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "source_id": "src_028",
+      "title": "A Dravidian architecture Pillar in Airavatesvara Temple, Darasuram @ Thanjavur district..JPG",
+      "creator_or_institution": "KARTY JazZ",
+      "url": "https://commons.wikimedia.org/wiki/File:A_Dravidian_architecture_Pillar_in_Airavatesvara_Temple,_Darasuram_@_Thanjavur_district..JPG",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "source_id": "src_029",
+      "title": "Dinosaur Fossil Skeleton (Giraffatitan brancai)",
+      "creator_or_institution": "H. Raab (User:Vesta)",
+      "url": "https://commons.wikimedia.org/wiki/File%3ABrachiosaurus_brancai_Berlin_1.jpg",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "source_id": "src_030",
+      "title": "Ammonite Fossil Shell (Placenticeras / Ammolite)",
+      "creator_or_institution": "James St. John",
+      "url": "https://commons.wikimedia.org/wiki/File%3AAmmolite_from_Placenticeras_fossil_ammonite%2C_Alberta.jpg",
+      "licence": "CC BY 2.0"
+    },
+    {
+      "source_id": "src_031",
+      "title": "Devonian Trilobite Fossil (Phacops sp.)",
+      "creator_or_institution": "Natural History Museum of Gagliole",
+      "url": "https://commons.wikimedia.org/wiki/File%3AMuseo_storia_naturale_Gagliole_-_Trilobite_phacops_Devoniano.jpg",
+      "licence": "CC0"
+    },
+    {
+      "source_id": "src_032",
+      "title": "Geological Time Scale & Earth's Eras",
+      "creator_or_institution": "Virtual Museum Curatorial & Visualization Team (ICS Standard Reference)",
+      "url": "https://stratigraphy.org/chart",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "source_id": "src_033",
+      "title": "Quartz Crystal Cluster (SiO₂)",
+      "creator_or_institution": "Robert M. Lavinsky",
+      "url": "https://commons.wikimedia.org/wiki/File%3AQuartz-rhqtz-18a.jpg",
+      "licence": "CC BY-SA 3.0"
+    },
+    {
+      "source_id": "src_034",
+      "title": "Amethyst Cathedrals & Geode Crystals (SiO₂)",
+      "creator_or_institution": "Pseudopanax at English Wikipedia",
+      "url": "https://commons.wikimedia.org/wiki/File%3AAmethyst_and_drusy_quartz_cathedrals_in_Crystal_Mountain_Museum.jpg",
+      "licence": "Public domain"
+    },
+    {
+      "source_id": "src_035",
+      "title": "Ruby in Zoisite Matrix (Corundum, Al₂O₃)",
+      "creator_or_institution": "Géry PARENT",
+      "url": "https://commons.wikimedia.org/wiki/File%3ACorundum%2C_zoisite%2C_pargasite.jpg",
+      "licence": "Public domain"
+    },
+    {
+      "source_id": "src_036",
+      "title": "Sapphire Crystal Specimen (Corundum, Al₂O₃)",
+      "creator_or_institution": "Darla Sondrol",
+      "url": "https://commons.wikimedia.org/wiki/File%3ASapphire_%28GeoDIL_number_-_1021%29.jpg",
+      "licence": "CC0"
+    },
+    {
+      "source_id": "src_037",
+      "title": "Emerald Crystal in Quartz Matrix (Beryl, Be₃Al₂Si₆O₁₈)",
+      "creator_or_institution": "Robert M. Lavinsky",
+      "url": "https://commons.wikimedia.org/wiki/File%3ABeryl-Quartz-Emerald-Zambia-33mm_0885.jpg",
+      "licence": "CC BY-SA 3.0"
+    },
+    {
+      "source_id": "src_038",
+      "title": "Alkalic Granite (Coarse-Grained Igneous Rock)",
+      "creator_or_institution": "Dexter Perkins",
+      "url": "https://commons.wikimedia.org/wiki/File%3AAlkalic_granite_%28GeoDIL_number_-_22%29.jpg",
+      "licence": "CC0"
+    },
+    {
+      "source_id": "src_039",
+      "title": "Marble Specimen (Metamorphic Carbonate Rock)",
+      "creator_or_institution": "Nessa Eull",
+      "url": "https://commons.wikimedia.org/wiki/File%3ABrown_marble_%28GeoDIL_number_-_508%29.jpg",
+      "licence": "CC0"
+    },
+    {
+      "source_id": "src_040",
+      "title": "Indian Elephant (Elephas maximus indicus)",
+      "creator_or_institution": "Timothy A. Gonsalves",
+      "url": "https://commons.wikimedia.org/wiki/File%3AElephant_Female_and_Calf_Mudumalai_Mar21_DSC01384.jpg",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "source_id": "src_041",
+      "title": "Bengal Tiger (Panthera tigris tigris)",
+      "creator_or_institution": "Thomas Fuhrmann",
+      "url": "https://commons.wikimedia.org/wiki/File%3ABengal_tiger_%28Panthera_tigris_tigris%29%2C_Bandhavgarh_National_Park.jpg",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "source_id": "src_042",
+      "title": "Indian Peafowl / Peacock (Pavo cristatus)",
+      "creator_or_institution": "This Photograph was shot by Vidhya Narayanan.",
+      "url": "https://commons.wikimedia.org/wiki/File%3AIndian_Peacock_Plumage.jpg",
+      "licence": "CC BY-SA 3.0"
+    },
+    {
+      "source_id": "src_043",
+      "title": "Greater One-Horned Indian Rhinoceros (Rhinoceros unicornis)",
+      "creator_or_institution": "Tisha Mukherjee",
+      "url": "https://commons.wikimedia.org/wiki/File%3AIndian_rhinoceros_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_01.jpg",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "source_id": "src_044",
+      "title": "Lion-Tailed Macaque (Macaca silenus)",
+      "creator_or_institution": "Shino jacob koottanad",
+      "url": "https://commons.wikimedia.org/wiki/File%3ALion-tailed_macaque_%28Macaca_silenus%29_in_tree.jpg",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "source_id": "src_045",
+      "title": "Indian Gharial (Gavialis gangeticus)",
+      "creator_or_institution": "Ad031259",
+      "url": "https://commons.wikimedia.org/wiki/File%3AIndian_Gharial.jpg",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "source_id": "src_046",
+      "title": "Biodiversity Hotspots & IUCN Conservation in India",
+      "creator_or_institution": "Virtual Museum Curatorial & Visualization Team (IUCN Red List Data)",
+      "url": "https://www.iucnredlist.org/",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "source_id": "src_047",
+      "title": "Classification of Living Organisms: Vertebrates & Invertebrates",
+      "creator_or_institution": "Virtual Museum Curatorial & Visualization Team",
+      "url": "https://www.nhm.ac.uk/",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "source_id": "src_048",
+      "title": "Evolutionary Timeline, Adaptation & Natural Selection",
+      "creator_or_institution": "Virtual Museum Curatorial & Visualization Team",
+      "url": "https://evolution.berkeley.edu/",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "source_id": "src_049",
+      "title": "Adaptive Radiation: Darwin's Finches (John Gould Plate)",
+      "creator_or_institution": "John Gould (14.Sep.1804 - 3.Feb.1881)",
+      "url": "https://commons.wikimedia.org/wiki/File%3ADarwin%27s_finches_by_Gould.jpg",
+      "licence": "Public domain"
+    },
+    {
+      "source_id": "src_050",
+      "title": "Common Banded Peacock Butterfly (Papilio crino)",
+      "creator_or_institution": "Charles J. Sharp",
+      "url": "https://commons.wikimedia.org/wiki/File%3ACommon_banded_peacock_%28Papilio_crino%29_underside.jpg",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "source_id": "src_051",
+      "title": "Plate Tectonics, Volcanoes & Earthquakes",
+      "creator_or_institution": "Virtual Museum Curatorial & Visualization Team",
+      "url": "https://www.usgs.gov/programs/earthquake-hazards",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "source_id": "src_052",
+      "title": "Active Stratovolcano Eruption (Mount Etna, 2007)",
+      "creator_or_institution": "Bdsklo",
+      "url": "https://commons.wikimedia.org/wiki/File%3AEtna_-_Paroxysm_at_South_East_Crater%2C_4th_september_2007.JPG",
+      "licence": "CC BY-SA 3.0"
+    },
+    {
+      "source_id": "src_053",
+      "title": "Major Tectonic Plates & Global Boundaries (USGS)",
+      "creator_or_institution": "Map:USGS\nDescription:Scott Nash",
+      "url": "https://commons.wikimedia.org/wiki/File%3APlates_tect2_en.svg",
+      "licence": "Public domain"
+    },
+    {
+      "source_id": "src_054",
+      "title": "The Rock Cycle & Rock vs. Mineral Comparison",
+      "creator_or_institution": "Virtual Museum Curatorial & Visualization Team",
+      "url": "https://www.usgs.gov/",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "source_id": "src_055",
+      "title": "Water Cycle, Weathering & Landscape Erosion",
+      "creator_or_institution": "Virtual Museum Curatorial & Visualization Team",
+      "url": "https://www.usgs.gov/special-topics/water-science-school",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "source_id": "src_056",
+      "title": "Thanjavur (Tanjore) Painting — Krishna",
+      "creator_or_institution": "Thanjavur Traditional School (Tamil Nadu)",
+      "url": "https://commons.wikimedia.org/wiki/File%3AThanjavur_Painting.jpg",
+      "licence": "CC BY-SA 3.0"
+    },
+    {
+      "source_id": "src_057",
+      "title": "Mysore Traditional Painting (Palace Pavilion)",
+      "creator_or_institution": "Mysore Classical School (Karnataka)",
+      "url": "https://commons.wikimedia.org/wiki/File%3AReligious_Painting_from_Mysore_Palace.jpg",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "source_id": "src_058",
+      "title": "Madhubani (Mithila) Painting — Ornate Elephant",
+      "creator_or_institution": "Mithila Folk Tradition (Bihar)",
+      "url": "https://commons.wikimedia.org/wiki/File%3AMithila-Madhubani_Painting.jpg",
+      "licence": "CC0"
+    },
+    {
+      "source_id": "src_059",
+      "title": "Odisha Pattachitra Narrative Scroll",
+      "creator_or_institution": "Raghurajpur Chitrakar Tradition (Odisha)",
+      "url": "https://commons.wikimedia.org/wiki/File%3AOdisha_Pattachitra_DSCN1052_04.jpg",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "source_id": "src_060",
+      "title": "Kalamkari / Palampore Tree of Life Hanging",
+      "creator_or_institution": "Coromandel / Srikalahasti–Machilipatnam Kalamkari Tradition",
+      "url": "https://commons.wikimedia.org/wiki/File%3A%E5%8D%B0%E5%BA%A6_%E7%94%9F%E5%91%BD%E4%B9%8B%E6%A8%B9%E7%B4%8B%E7%B9%AA%E6%9F%93%E6%8E%9B%E9%A3%BE.png",
+      "licence": "Public domain"
+    },
+    {
+      "source_id": "src_061",
+      "title": "A Feast for Babur Hosted by Jahangir Mirza in Ghazni",
+      "creator_or_institution": "Basavana (Imperial Mughal Atelier, reign of Akbar)",
+      "url": "https://clevelandart.org/art/2013.300",
+      "licence": "CC0 1.0"
+    },
+    {
+      "source_id": "src_062",
+      "title": "Maharana Jagat Singh II Hunting at Nahar Magra",
+      "creator_or_institution": "Jugarsi, son of Jiva (Mewar Rajput School)",
+      "url": "https://clevelandart.org/art/1998.102",
+      "licence": "CC0 1.0"
+    },
+    {
+      "source_id": "src_063",
+      "title": "Krishna Awaiting Radha",
+      "creator_or_institution": "Northern India, Pahari Kingdoms (Kangra / Guler style)",
+      "url": "https://clevelandart.org/art/1936.685",
+      "licence": "CC0 1.0"
+    },
+    {
+      "source_id": "src_064",
+      "title": "A Prince Riding a Composite Elephant",
+      "creator_or_institution": "Golconda School, Deccan Sultanates",
+      "url": "https://clevelandart.org/art/2013.282",
+      "licence": "CC0 1.0"
+    },
+    {
+      "source_id": "src_065",
+      "title": "Shri Raga, from a Ragamala (Garland of Melodies)",
+      "creator_or_institution": "Rajasthani Court Atelier (Northwestern India)",
+      "url": "https://clevelandart.org/art/1931.451",
+      "licence": "CC0 1.0"
+    },
+    {
+      "source_id": "src_066",
+      "title": "Damayanti Vanavasa (Damayanti in Exile)",
+      "creator_or_institution": "Raja Ravi Varma (1848–1906)",
+      "url": "https://commons.wikimedia.org/wiki/File%3ARaja_Ravi_Varma%2C_Damayanti_Vanavasa.jpg",
+      "licence": "Public domain"
+    },
+    {
+      "source_id": "src_067",
+      "title": "Amrita Sher-Gil with 'South Indian Villagers Going to Market' (1937)",
+      "creator_or_institution": "Amrita Sher-Gil (1913–1941)",
+      "url": "https://commons.wikimedia.org/wiki/File%3AAmrita_Sher-Gil_painting_South_Indian_Villagers_Going_to_Market_1937_Simla.jpg",
+      "licence": "Public domain"
+    },
+    {
+      "source_id": "src_068",
+      "title": "The Victory of Buddha (1914)",
+      "creator_or_institution": "Abanindranath Tagore (1871–1951)",
+      "url": "https://commons.wikimedia.org/wiki/File%3AAbanindranath_Tagore_-_The_Victory_of_Buddha%2C_1914.jpg",
+      "licence": "Public domain"
+    },
+    {
+      "source_id": "src_069",
+      "title": "Untitled (Seated Cat)",
+      "creator_or_institution": "Jamini Roy (1887–1972)",
+      "url": "https://commons.wikimedia.org/wiki/File%3AUntitled_%28Cat%29_by_Jamini_Roy.jpg",
+      "licence": "CC BY-SA 2.0"
+    },
+    {
+      "source_id": "src_070",
+      "title": "Untitled Brush Study ('To M. Patel')",
+      "creator_or_institution": "Nandalal Bose (1882–1966)",
+      "url": "https://commons.wikimedia.org/wiki/File%3AUntitled_by_Nandalal_Bose.jpg",
+      "licence": "CC BY-SA 2.0"
+    },
+    {
+      "source_id": "src_071",
+      "title": "Meeting at the Staircase (Bengal School Modernism)",
+      "creator_or_institution": "Gaganendranath Tagore (1867–1938) — Bengal School Pioneer",
+      "url": "https://commons.wikimedia.org/wiki/File%3AGaganendranath_Tagore_-_Meeting_at_the_Staircase_-_Google_Art_Project.jpg",
+      "licence": "Public domain"
+    },
+    {
+      "source_id": "src_072",
+      "title": "A Human Face (Modern Indian Expressionism)",
+      "creator_or_institution": "Rabindranath Tagore (1861–1941)",
+      "url": "https://commons.wikimedia.org/wiki/File%3AA_human_face%2C_painting_by_Rabindranath_Tagore%2C_Indian_Museum%2C_Kolkata.jpg",
+      "licence": "Public domain"
+    },
+    {
+      "source_id": "src_073",
+      "title": "Burning of Lanka (South Indian–Bengal School Synthesis)",
+      "creator_or_institution": "K. Venkatappa (1886–1965) — Madras–Mysore–Bengal School",
+      "url": "https://commons.wikimedia.org/wiki/File%3ABurning_of_Lanka.jpg",
+      "licence": "Public domain"
+    },
+    {
+      "source_id": "src_074",
+      "title": "Chola Bronze Tradition: Shiva and Parvati",
+      "creator_or_institution": "South India, Tamil Nadu, Chola Period Bronze Guild",
+      "url": "https://clevelandart.org/art/1961.94",
+      "licence": "CC0 1.0"
+    },
+    {
+      "source_id": "src_075",
+      "title": "Indian Stone Sculpture Tradition: Bodhisattva Lokeshvara",
+      "creator_or_institution": "Eastern India, Bihar, Pala Dynasty Stone Guild",
+      "url": "https://clevelandart.org/art/1991.155",
+      "licence": "CC0 1.0"
+    },
+    {
+      "source_id": "src_076",
+      "title": "Ajanta Cave 1 Mural: Bodhisattva Padmapani",
+      "creator_or_institution": "Vakataka Court–Monastic Muralists (Ajanta Cave 1)",
+      "url": "https://commons.wikimedia.org/wiki/File%3ABodhisattva_Padmapani%2C_cave_1%2C_Ajanta%2C_India.jpg",
+      "licence": "Public domain"
+    },
+    {
+      "source_id": "src_077",
+      "title": "Brihadishvara Temple Vimana Walls (Thanjavur Architecture)",
+      "creator_or_institution": "Rajaraja Chola I Guild / Photographed by Capt. Linnaeus Tripe (1858)",
+      "url": "https://clevelandart.org/art/2020.210",
+      "licence": "CC0 1.0"
+    },
+    {
+      "source_id": "src_078",
+      "title": "Visitor Reception & Campus Orientation Desk",
+      "creator_or_institution": "Government Museum Chennai Official Reference",
+      "url": "https://govtmuseumchennai.org/",
+      "licence": "Academic Facility Reference"
+    },
+    {
+      "source_id": "src_079",
+      "title": "Indus Valley Civilization",
+      "creator_or_institution": "Archaeological Survey of India (ASI) / Britannica",
+      "url": "https://www.britannica.com/topic/Indus-civilization",
+      "licence": "Educational Curatorial Reference"
+    },
+    {
+      "source_id": "src_080",
+      "title": "Vedic Period",
+      "creator_or_institution": "Britannica — Vedic Period",
+      "url": "https://www.britannica.com/topic/Vedic-religion",
+      "licence": "Educational Curatorial Reference"
+    },
+    {
+      "source_id": "src_081",
+      "title": "Mauryan Empire",
+      "creator_or_institution": "UNESCO World Heritage — Sanchi & Mauryan Heritage",
+      "url": "https://whc.unesco.org/en/list/524",
+      "licence": "Educational Curatorial Reference"
+    },
+    {
+      "source_id": "src_082",
+      "title": "Gupta Period",
+      "creator_or_institution": "Britannica — Gupta Dynasty",
+      "url": "https://www.britannica.com/topic/Gupta-dynasty",
+      "licence": "Educational Curatorial Reference"
+    },
+    {
+      "source_id": "src_083",
+      "title": "Chola Period",
+      "creator_or_institution": "Government Museum Chennai / UNESCO Great Living Chola Temples",
+      "url": "https://whc.unesco.org/en/list/250",
+      "licence": "Educational Curatorial Reference"
+    },
+    {
+      "source_id": "src_084",
+      "title": "Vijayanagara Empire",
+      "creator_or_institution": "UNESCO World Heritage — Group of Monuments at Hampi",
+      "url": "https://whc.unesco.org/en/list/241",
+      "licence": "Educational Curatorial Reference"
+    },
+    {
+      "source_id": "src_085",
+      "title": "Mughal Period",
+      "creator_or_institution": "Cleveland Museum of Art / Britannica",
+      "url": "https://www.britannica.com/topic/Mughal-dynasty",
+      "licence": "Educational Curatorial Reference"
+    },
+    {
+      "source_id": "src_086",
+      "title": "Indian Independence",
+      "creator_or_institution": "Britannica — Indian Independence & Constitution",
+      "url": "https://www.britannica.com/place/India/History",
+      "licence": "Educational Curatorial Reference"
+    },
+    {
+      "source_id": "src_087",
+      "title": "Modern India",
+      "creator_or_institution": "Ministry of Culture, Government of India",
+      "url": "https://www.indiaculture.gov.in/",
+      "licence": "Educational Curatorial Reference"
+    },
+    {
+      "source_id": "src_088",
+      "title": "Harappa",
+      "creator_or_institution": "UNESCO / Heritage Reference",
+      "url": "https://www.britannica.com/place/Harappa",
+      "licence": "Educational Curatorial Reference"
+    },
+    {
+      "source_id": "src_089",
+      "title": "Mohenjo-daro",
+      "creator_or_institution": "UNESCO / Heritage Reference",
+      "url": "https://whc.unesco.org/en/list/138",
+      "licence": "Educational Curatorial Reference"
+    },
+    {
+      "source_id": "src_090",
+      "title": "Delhi Heritage Complex",
+      "creator_or_institution": "UNESCO / Heritage Reference",
+      "url": "https://whc.unesco.org/en/list/231",
+      "licence": "Educational Curatorial Reference"
+    },
+    {
+      "source_id": "src_091",
+      "title": "Ajanta Caves",
+      "creator_or_institution": "UNESCO / Heritage Reference",
+      "url": "https://whc.unesco.org/en/list/242",
+      "licence": "Educational Curatorial Reference"
+    },
+    {
+      "source_id": "src_092",
+      "title": "Ellora Caves",
+      "creator_or_institution": "UNESCO / Heritage Reference",
+      "url": "https://whc.unesco.org/en/list/243",
+      "licence": "Educational Curatorial Reference"
+    },
+    {
+      "source_id": "src_093",
+      "title": "Konark Sun Temple",
+      "creator_or_institution": "UNESCO / Heritage Reference",
+      "url": "https://whc.unesco.org/en/list/246",
+      "licence": "Educational Curatorial Reference"
+    },
+    {
+      "source_id": "src_094",
+      "title": "Mahabalipuram (Mamallapuram)",
+      "creator_or_institution": "UNESCO / Heritage Reference",
+      "url": "https://whc.unesco.org/en/list/249",
+      "licence": "Educational Curatorial Reference"
+    }
+  ]
+}

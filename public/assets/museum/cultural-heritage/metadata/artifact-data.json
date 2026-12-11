@@ -1,0 +1,317 @@
+{
+  "schemaVersion": "1.0.0",
+  "galleryId": "cultural-heritage",
+  "artifacts": [
+    {
+      "artifactId": "cult_mahabalipuram_wall_001",
+      "name": "Mahabalipuram Carved Stone Temple Wall Relief",
+      "category": "Stone Architectural Relief",
+      "galleryId": "cultural-heritage",
+      "galleryName": "Cultural Heritage Gallery",
+      "locationWithinGallery": "East Wall Heritage Relief Bay (z = -10.5..-6.0)",
+      "sourceDerivedFacts": {
+        "historicalPeriod": "Pallava architectural heritage tradition (exact monument date unverified in scan)",
+        "geographicProvenance": "Mahabalipuram (Mamallapuram), Tamil Nadu, India",
+        "material": "Carved granite / stone (photogrammetry surface)"
+      },
+      "description": {
+        "en": "Photogrammetry scan capturing a sculpted stone narrative frieze along a temple compound wall at Mahabalipuram (Mamallapuram), Tamil Nadu.",
+        "ta": "மாமல்லபுரம் கோயில் மதில்சுவர் கல் புடைப்புச் சிற்பம் — பல்லவக் கலை மரபிலான சுவர்ச் சிற்பத் தொகுதியின் முப்பரிமாணப் பதிவு (தொல்லியல் காலம்: பல்லவ மரபு; குறிப்பிட்ட கல்வெட்டு உறுதிசெய்யப்படவில்லை)."
+      },
+      "culturalSignificance": "Showcases the rock-cut narrative relief tradition of coastal Tamil Nadu (Mahabalipuram, UNESCO World Heritage site).",
+      "placement": {
+        "position": [
+          83.22,
+          1.15,
+          -8.2
+        ],
+        "rotationY": -1.5707963267948966,
+        "runtimeScale": 1,
+        "renderedDimensionsMeters": [
+          0.29,
+          0.92,
+          3.2
+        ],
+        "facingDirection": "West (-X) into open aisle",
+        "filterOriginalRegion": null,
+        "pedestalType": "Custom weathered stone display ledge (0.36 x 1.15 x 3.30 m) flush against clear East wall segment (x=83.38)",
+        "customPedestal": {
+          "position": [
+            83.2,
+            0.575,
+            -8.2
+          ],
+          "size": [
+            0.36,
+            1.15,
+            3.3
+          ]
+        },
+        "plaquePosition": [
+          82.35,
+          0,
+          -8.2
+        ],
+        "plaqueRotationY": -1.5707963267948966
+      },
+      "plaqueTexturePath": "/assets/museum/cultural-heritage/labels/cult_mahabalipuram_wall_001.jpg",
+      "modelSource": {
+        "platform": "Sketchfab",
+        "originalTitle": "Photogrammetry of mahabalipuram temple wall",
+        "creator": "Harex-Studio",
+        "creatorUrl": "https://sketchfab.com/HAREX-STUDIO",
+        "url": "https://sketchfab.com/3d-models/photogrammetry-of-mahabalipuram-temple-wall-801e36b73d6b49078d8914cb3cb0b73d",
+        "license": "CC BY-NC 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
+      },
+      "attribution": "\"Photogrammetry of mahabalipuram temple wall\" by Harex-Studio (https://sketchfab.com/3d-models/photogrammetry-of-mahabalipuram-temple-wall-801e36b73d6b49078d8914cb3cb0b73d), licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). Modified: converted legacy SpecularGlossiness material to PBR metallicRoughness, normalized 8.69m -> 3.20m width, WebP + Draco optimized.",
+      "modificationHistory": [
+        "Upgraded legacy KHR_materials_pbrSpecularGlossiness material to standard Three.js PBR metallicRoughness",
+        "Normalized width 8.69m -> 3.20m and snapped base minY to 0.000",
+        "Compressed textures <= 1024px WebP and applied Draco compression (4.09 MB -> 1.09 MB)"
+      ],
+      "originalFilename": "photogrammetry_of_mahabalipuram_temple_wall.glb",
+      "optimizedFilename": "photogrammetry_of_mahabalipuram_temple_wall.glb",
+      "originalFilePath": "/assets/museum/imported-originals/photogrammetry_of_mahabalipuram_temple_wall.glb",
+      "optimizedFilePath": "/assets/museum/imported-optimized/photogrammetry_of_mahabalipuram_temple_wall.glb",
+      "originalSizeMB": 4.09,
+      "optimizedSizeMB": 1.09,
+      "originalTriangleCount": 15313,
+      "optimizedTriangleCount": 15313,
+      "confidence": "Medium"
+    },
+    {
+      "artifactId": "cult_simma_yazhi_001",
+      "name": "Tamil Simha Yazhi Stone Sculpture (Mahabalipuram)",
+      "category": "Stone Temple Sculpture",
+      "galleryId": "cultural-heritage",
+      "galleryName": "Cultural Heritage Gallery",
+      "locationWithinGallery": "South Heritage Sculpture Feature Zone (East Textile Aisle South End)",
+      "sourceDerivedFacts": {
+        "historicalPeriod": "Pallava architectural heritage tradition (exact monument date unverified in scan)",
+        "geographicProvenance": "Mahabalipuram (Mamallapuram), Tamil Nadu, India",
+        "material": "Carved stone / granite (photogrammetry surface)"
+      },
+      "description": {
+        "en": "Photogrammetry scan of a seated Tamil Simha Yazhi (mythical guardian lion-like figure) carved from stone at Mahabalipuram, displaying weathered historical surface contours.",
+        "ta": "தமிழ் சிம்ம யாழி கற்சிற்பம் (மாமல்லபுரம்) — கோயில் வாயில் மற்றும் மண்டபங்களில் காணப்படும் புராணக் காவல் சிங்க வடிவத்தின் முப்பரிமாணப் பதிவு."
+      },
+      "culturalSignificance": "Simha Yazhi sculptures serve as auspicious guardian motifs symbolizing strength and protection across Tamil temple architecture.",
+      "placement": {
+        "position": [
+          80.6,
+          0.28,
+          14.3
+        ],
+        "rotationY": 3.141592653589793,
+        "runtimeScale": 1,
+        "renderedDimensionsMeters": [
+          1.02,
+          1.55,
+          0.75
+        ],
+        "facingDirection": "North (-Z) along East Textiles aisle",
+        "filterOriginalRegion": null,
+        "pedestalType": "Custom low dark granite pedestal (1.16 x 0.28 x 0.88 m, y=0..0.28) leaving >4m clearance to textile stands",
+        "customPedestal": {
+          "position": [
+            80.6,
+            0.14,
+            14.3
+          ],
+          "size": [
+            1.16,
+            0.28,
+            0.88
+          ]
+        },
+        "plaquePosition": [
+          80.6,
+          0,
+          13.2
+        ],
+        "plaqueRotationY": 3.141592653589793
+      },
+      "plaqueTexturePath": "/assets/museum/cultural-heritage/labels/cult_simma_yazhi_001.jpg",
+      "modelSource": {
+        "platform": "Sketchfab",
+        "originalTitle": "Photogrammetry of Tamil -Simma Yazhi",
+        "creator": "Harex-Studio",
+        "creatorUrl": "https://sketchfab.com/HAREX-STUDIO",
+        "url": "https://sketchfab.com/3d-models/photogrammetry-of-tamil-simma-yazhi-d6e483e0dced4c0fafff33f406d49e73",
+        "license": "CC BY-NC 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
+      },
+      "attribution": "\"Photogrammetry of Tamil -Simma Yazhi\" by Harex-Studio (https://sketchfab.com/3d-models/photogrammetry-of-tamil-simma-yazhi-d6e483e0dced4c0fafff33f406d49e73), licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). Modified: converted legacy SpecularGlossiness material to PBR metallicRoughness, scaled 3.15m -> 1.55m height, WebP + Draco optimized.",
+      "modificationHistory": [
+        "Upgraded legacy KHR_materials_pbrSpecularGlossiness material to standard Three.js PBR metallicRoughness",
+        "Normalized height 3.15m -> 1.55m and snapped base minY to 0.000",
+        "Compressed textures <= 1024px WebP and applied Draco compression (5.22 MB -> 1.42 MB)"
+      ],
+      "originalFilename": "photogrammetry_of_tamil_-simma_yazhi.glb",
+      "optimizedFilename": "photogrammetry_of_tamil_-simma_yazhi.glb",
+      "originalFilePath": "/assets/museum/imported-originals/photogrammetry_of_tamil_-simma_yazhi.glb",
+      "optimizedFilePath": "/assets/museum/imported-optimized/photogrammetry_of_tamil_-simma_yazhi.glb",
+      "originalSizeMB": 5.22,
+      "optimizedSizeMB": 1.42,
+      "originalTriangleCount": 27624,
+      "optimizedTriangleCount": 27624,
+      "confidence": "Medium"
+    }
+  ],
+  "exhibits2D": [
+    {
+      "artifactId": "cult_temple_arch_2d_001",
+      "galleryId": "cultural-heritage",
+      "galleryName": "Cultural Heritage Gallery",
+      "category": "Temple Architecture (2D)",
+      "name": "South Indian Dravida Temple Architecture (Madurai Meenakshi Gopuram)",
+      "tamilTitle": "தென்னிந்திய திராவிடக் கோயில் கட்டிடக்கலை (மதுரை மீனாட்சியம்மன் கோபுரம்)",
+      "locationWithinGallery": "East Wall Heritage Bay (South Wing Clear Span)",
+      "historicalPeriod": "Dravida Architectural Tradition (Madurai Temple Complex, Pandya–Nayaka phases)",
+      "geographicProvenance": "Madurai, Tamil Nadu, India",
+      "material": "Carved granite basement (adhishthana) with multi-tiered brick-and-stucco gopuram",
+      "fullImagePath": "/assets/museum/cultural-heritage/exhibits/cult_meenakshi_gopuram.webp",
+      "thumbnailPath": "/assets/museum/cultural-heritage/exhibits/cult_meenakshi_gopuram_thumb.webp",
+      "fullImageBytes": 294914,
+      "thumbImageBytes": 45928,
+      "fullDimensions": [
+        1050,
+        1400
+      ],
+      "thumbDimensions": [
+        384,
+        512
+      ],
+      "placement": {
+        "position": [
+          83.3,
+          1.92,
+          7.0
+        ],
+        "rotationY": -1.5707963267948966,
+        "panelSize": [
+          1.14,
+          1.52
+        ],
+        "facingDirection": "West (-X) across Heritage Textile Aisle"
+      },
+      "englishDescription": "Architectural photograph of a towering polychrome gateway gopuram of the Meenakshi Amman Temple in Madurai, Tamil Nadu. Dravida temple complexes articulate sacred geometry through outer gateway gopurams, pillared mandapas, and inner sanctum vimanas.",
+      "tamilDescription": "தமிழ்நாட்டின் மதுரை மீனாட்சியம்மன் கோயிலின் வண்ணமயமான பல அடுக்கு ராஜகோபுரம். தென்னிந்திய திராவிடக் கோயில் கட்டிடக்கலையில் கருவறைக்கு மேலுள்ள விமானம், தூண்கள் நிறைந்த மண்டபங்கள் மற்றும் பிரகார வாயில்களில் உயர்ந்து நிற்கும் கோபுரங்கள் ஆகியவை முக்கிய கூறுகளாகும்.",
+      "culturalSignificance": "Illustrates how gateway gopurams, columned mandapas, and terraced sanctum towers structure South Indian civic-sacred architecture alongside the Mahabalipuram granite wall exhibit.",
+      "importantFacts": [
+        "Gopuram vs. Vimana: Towering rectangular gopurams crown temple enclosure gateways, whereas the vimana rises directly above the inner sanctum.",
+        "Lower granite plinths (adhishthana) frame monumental doorways supporting tapering brick-and-lime-stucco stories (talas).",
+        "Topped by a barrel-vaulted sala shikhara roof aligned with gilded kalasa finials.",
+        "Polychrome tiers present sculpted narratives integrating architecture, mythology, and Tamil workshop traditions."
+      ],
+      "importantFactsTa": [
+        "கோபுரம் மற்றும் விமானம்: கோபுரங்கள் வெளிச்சுற்று வாயில்களிலும், விமானம் கருவறையின் மீதும் அமைக்கப்படும்.",
+        "கீழ்த்தளம் உறுதியான கருங்கற்களால் கட்டப்பட்டு, மேல் அடுக்குகள் செங்கல் மற்றும் சுண்ணாம்புச் சுதை சிற்பங்களால் அலங்கரிக்கப்படுகின்றன.",
+        "உச்சியில் சாலா விமான வடிவக் கூரையும் வரிசையான கலசங்களும் அமைந்துள்ளன.",
+        "மண்டபங்கள் வழியே பக்தர்கள் மற்றும் திருவிழா ஊர்வலங்கள் உட்சுற்றுக்குச் செல்லும் வகையில் திட்டமிடப்பட்டது."
+      ],
+      "source": {
+        "institution": "Wikimedia Commons",
+        "imageTitle": "Gopurams of the Madurai Meenakshi Temple, Madurai, Tamil Nadu, India (2010).jpg",
+        "creator": "Maitreyo Bhattacharjee",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gopurams_of_the_Madurai_Meenakshi_Temple,_Madurai,_Tamil_Nadu,_India_(2010).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "\"Gopurams of the Madurai Meenakshi Temple, Madurai, Tamil Nadu, India (2010).jpg\" by Maitreyo Bhattacharjee (Wikimedia Commons), licensed under CC BY-SA 4.0. Modified: resized to 1050x1400 WebP and 384x512 thumbnail."
+      },
+      "keywords": [
+        "temple architecture",
+        "dravida",
+        "gopuram",
+        "vimana",
+        "mandapa",
+        "meenakshi",
+        "madurai",
+        "tamil nadu",
+        "heritage"
+      ],
+      "relatedExhibits": [
+        "cult_mahabalipuram_wall_001",
+        "cult_craftsmanship_2d_001",
+        "cult_simma_yazhi_001"
+      ]
+    },
+    {
+      "artifactId": "cult_craftsmanship_2d_001",
+      "galleryId": "cultural-heritage",
+      "galleryName": "Cultural Heritage Gallery",
+      "category": "Stone & Temple Craft (2D)",
+      "name": "Traditional South Indian Stone Craftsmanship (Airavatesvara Temple Pillar, Darasuram)",
+      "tamilTitle": "பாரம்பரியத் தென்னிந்தியக் கற்சிற்பக் கலை (தாராசுரம் ஐராவதேஸ்வரர் கோயில் தூண்)",
+      "locationWithinGallery": "West Wall Heritage Bay (South Wing Clear Span)",
+      "historicalPeriod": "12th century CE (Later Chola period, reign of Rajaraja Chola II)",
+      "geographicProvenance": "Darasuram (near Kumbakonam), Thanjavur district, Tamil Nadu, India",
+      "material": "Hand-carved crystalline granite (high-relief pillar and mandapa wall)",
+      "fullImagePath": "/assets/museum/cultural-heritage/exhibits/cult_airavatesvara_pillar.webp",
+      "thumbnailPath": "/assets/museum/cultural-heritage/exhibits/cult_airavatesvara_pillar_thumb.webp",
+      "fullImageBytes": 260192,
+      "thumbImageBytes": 42462,
+      "fullDimensions": [
+        1400,
+        933
+      ],
+      "thumbDimensions": [
+        512,
+        341
+      ],
+      "placement": {
+        "position": [
+          71.46,
+          1.9,
+          7.0
+        ],
+        "rotationY": 1.5707963267948966,
+        "panelSize": [
+          1.56,
+          1.04
+        ],
+        "facingDirection": "East (+X) across Heritage Textile Aisle"
+      },
+      "englishDescription": "Detailed heritage photograph of a carved granite pillar and mandapa wall inside the 12th-century Chola Airavatesvara Temple at Darasuram. Recognized for jewel-like micro-carving in tough granite, artisans layered square ornamental panels, foliate scrolls, and architectural niches into structural columns.",
+      "tamilDescription": "கி.பி. 12-ஆம் நூற்றாண்டைச் சேர்ந்த தாராசுரம் ஐராவதேஸ்வரர் கோயிலில் (இரண்டாம் இராஜராஜ சோழன் காலம்) கடினமான கருங்கல்லில் நுட்பமாகச் செதுக்கப்பட்ட மண்டபத் தூண் மற்றும் சுவர்ச் சிற்பங்கள். சோழர் காலக் கற்சிற்பக் கலையின் நுண்ணிய வேலைப்பாட்டிற்கு இது சிறந்த சான்றாகும்.",
+      "culturalSignificance": "Complements the earlier Pallava granite Simha Yazhi and Mahabalipuram reliefs by showcasing 12th-century Chola mandapa stone-carving technique and geometric pillar ornamentation.",
+      "importantFacts": [
+        "Airavatesvara Temple at Darasuram is part of the UNESCO World Heritage 'Great Living Chola Temples'.",
+        "Chola artisans carved hard granite without soft-stone shortcuts, achieving fine miniature reliefs using iron chisels and stone abrasives.",
+        "Pillars balance load-bearing geometry with ornamental square cuboids (saduram), faceted bands (kattu), and bracket capitals.",
+        "Every relief niche integrates narrative iconography, floral creepers, and classical architectural mouldings."
+      ],
+      "importantFactsTa": [
+        "தாராசுரம் ஐராவதேஸ்வரர் கோயில் யுனெஸ்கோ உலகப் பாரம்பரியச் சின்னமான 'மாபெரும் வாழும் சோழர் கோயில்கள்' தொகுப்பில் ஒன்றாகும்.",
+        "கடினமான கருங்கல்லிலும் அணிகலன்களைப் போன்று நுட்பமான புடைப்புச் சிற்பங்களைச் செதுக்கும் திறன் இங்கு வெளிப்படுகிறது.",
+        "சதுரம், கட்டு மற்றும் போதிகை போன்ற பாரம்பரியத் தூண் கூறுகளில் சிற்பத் தொகுதிகள் செதுக்கப்பட்டுள்ளன.",
+        "சோழர் கால மண்டபக் கட்டிடக்கலை மற்றும் கற்சிற்ப மரபின் உச்சகட்ட வளர்ச்சியை இது பிரதிபலிக்கிறது."
+      ],
+      "source": {
+        "institution": "Wikimedia Commons",
+        "imageTitle": "A Dravidian architecture Pillar in Airavatesvara Temple, Darasuram @ Thanjavur district..JPG",
+        "creator": "KARTY JazZ",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Dravidian_architecture_Pillar_in_Airavatesvara_Temple,_Darasuram_@_Thanjavur_district..JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "\"A Dravidian architecture Pillar in Airavatesvara Temple, Darasuram @ Thanjavur district..JPG\" by KARTY JazZ (Wikimedia Commons), licensed under CC BY-SA 4.0. Modified: resized to 1400x933 WebP and 512x341 thumbnail."
+      },
+      "keywords": [
+        "stone carving",
+        "craftsmanship",
+        "pillar",
+        "airavatesvara",
+        "darasuram",
+        "chola",
+        "granite",
+        "relief"
+      ],
+      "relatedExhibits": [
+        "cult_temple_arch_2d_001",
+        "cult_mahabalipuram_wall_001",
+        "cult_simma_yazhi_001"
+      ]
+    }
+  ]
+}

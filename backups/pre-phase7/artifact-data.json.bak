@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "1.0.0",
+  "galleryId": "cultural-heritage",
+  "artifacts": [
+    {
+      "artifactId": "cult_mahabalipuram_wall_001",
+      "name": "Mahabalipuram Carved Stone Temple Wall Relief",
+      "category": "Stone Architectural Relief",
+      "galleryId": "cultural-heritage",
+      "galleryName": "Cultural Heritage Gallery",
+      "locationWithinGallery": "East Wall Heritage Relief Bay (z = -10.5..-6.0)",
+      "sourceDerivedFacts": {
+        "historicalPeriod": "Pallava architectural heritage tradition (exact monument date unverified in scan)",
+        "geographicProvenance": "Mahabalipuram (Mamallapuram), Tamil Nadu, India",
+        "material": "Carved granite / stone (photogrammetry surface)"
+      },
+      "description": {
+        "en": "Photogrammetry scan capturing a sculpted stone narrative frieze along a temple compound wall at Mahabalipuram (Mamallapuram), Tamil Nadu.",
+        "ta": "மாமல்லபுரம் கோயில் மதில்சுவர் கல் புடைப்புச் சிற்பம் — பல்லவக் கலை மரபிலான சுவர்ச் சிற்பத் தொகுதியின் முப்பரிமாணப் பதிவு (தொல்லியல் காலம்: பல்லவ மரபு; குறிப்பிட்ட கல்வெட்டு உறுதிசெய்யப்படவில்லை)."
+      },
+      "culturalSignificance": "Showcases the rock-cut narrative relief tradition of coastal Tamil Nadu (Mahabalipuram, UNESCO World Heritage site).",
+      "placement": {
+        "position": [
+          83.22,
+          1.15,
+          -8.2
+        ],
+        "rotationY": -1.5707963267948966,
+        "runtimeScale": 1,
+        "renderedDimensionsMeters": [
+          0.29,
+          0.92,
+          3.2
+        ],
+        "facingDirection": "West (-X) into open aisle",
+        "filterOriginalRegion": null,
+        "pedestalType": "Custom weathered stone display ledge (0.36 x 1.15 x 3.30 m) flush against clear East wall segment (x=83.38)",
+        "customPedestal": {
+          "position": [
+            83.2,
+            0.575,
+            -8.2
+          ],
+          "size": [
+            0.36,
+            1.15,
+            3.3
+          ]
+        },
+        "plaquePosition": [
+          82.35,
+          0,
+          -8.2
+        ],
+        "plaqueRotationY": -1.5707963267948966
+      },
+      "plaqueTexturePath": "/assets/museum/cultural-heritage/labels/cult_mahabalipuram_wall_001.jpg",
+      "modelSource": {
+        "platform": "Sketchfab",
+        "originalTitle": "Photogrammetry of mahabalipuram temple wall",
+        "creator": "Harex-Studio",
+        "creatorUrl": "https://sketchfab.com/HAREX-STUDIO",
+        "url": "https://sketchfab.com/3d-models/photogrammetry-of-mahabalipuram-temple-wall-801e36b73d6b49078d8914cb3cb0b73d",
+        "license": "CC BY-NC 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
+      },
+      "attribution": "\"Photogrammetry of mahabalipuram temple wall\" by Harex-Studio (https://sketchfab.com/3d-models/photogrammetry-of-mahabalipuram-temple-wall-801e36b73d6b49078d8914cb3cb0b73d), licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). Modified: converted legacy SpecularGlossiness material to PBR metallicRoughness, normalized 8.69m -> 3.20m width, WebP + Draco optimized.",
+      "modificationHistory": [
+        "Upgraded legacy KHR_materials_pbrSpecularGlossiness material to standard Three.js PBR metallicRoughness",
+        "Normalized width 8.69m -> 3.20m and snapped base minY to 0.000",
+        "Compressed textures <= 1024px WebP and applied Draco compression (4.09 MB -> 1.09 MB)"
+      ],
+      "originalFilename": "photogrammetry_of_mahabalipuram_temple_wall.glb",
+      "optimizedFilename": "photogrammetry_of_mahabalipuram_temple_wall.glb",
+      "originalFilePath": "/assets/museum/imported-originals/photogrammetry_of_mahabalipuram_temple_wall.glb",
+      "optimizedFilePath": "/assets/museum/imported-optimized/photogrammetry_of_mahabalipuram_temple_wall.glb",
+      "originalSizeMB": 4.09,
+      "optimizedSizeMB": 1.09,
+      "originalTriangleCount": 15313,
+      "optimizedTriangleCount": 15313,
+      "confidence": "Medium"
+    },
+    {
+      "artifactId": "cult_simma_yazhi_001",
+      "name": "Tamil Simha Yazhi Stone Sculpture (Mahabalipuram)",
+      "category": "Stone Temple Sculpture",
+      "galleryId": "cultural-heritage",
+      "galleryName": "Cultural Heritage Gallery",
+      "locationWithinGallery": "South Heritage Sculpture Feature Zone (East Textile Aisle South End)",
+      "sourceDerivedFacts": {
+        "historicalPeriod": "Pallava architectural heritage tradition (exact monument date unverified in scan)",
+        "geographicProvenance": "Mahabalipuram (Mamallapuram), Tamil Nadu, India",
+        "material": "Carved stone / granite (photogrammetry surface)"
+      },
+      "description": {
+        "en": "Photogrammetry scan of a seated Tamil Simha Yazhi (mythical guardian lion-like figure) carved from stone at Mahabalipuram, displaying weathered historical surface contours.",
+        "ta": "தமிழ் சிம்ம யாழி கற்சிற்பம் (மாமல்லபுரம்) — கோயில் வாயில் மற்றும் மண்டபங்களில் காணப்படும் புராணக் காவல் சிங்க வடிவத்தின் முப்பரிமாணப் பதிவு."
+      },
+      "culturalSignificance": "Simha Yazhi sculptures serve as auspicious guardian motifs symbolizing strength and protection across Tamil temple architecture.",
+      "placement": {
+        "position": [
+          80.6,
+          0.28,
+          14.3
+        ],
+        "rotationY": 3.141592653589793,
+        "runtimeScale": 1,
+        "renderedDimensionsMeters": [
+          1.02,
+          1.55,
+          0.75
+        ],
+        "facingDirection": "North (-Z) along East Textiles aisle",
+        "filterOriginalRegion": null,
+        "pedestalType": "Custom low dark granite pedestal (1.16 x 0.28 x 0.88 m, y=0..0.28) leaving >4m clearance to textile stands",
+        "customPedestal": {
+          "position": [
+            80.6,
+            0.14,
+            14.3
+          ],
+          "size": [
+            1.16,
+            0.28,
+            0.88
+          ]
+        },
+        "plaquePosition": [
+          80.6,
+          0,
+          13.2
+        ],
+        "plaqueRotationY": 3.141592653589793
+      },
+      "plaqueTexturePath": "/assets/museum/cultural-heritage/labels/cult_simma_yazhi_001.jpg",
+      "modelSource": {
+        "platform": "Sketchfab",
+        "originalTitle": "Photogrammetry of Tamil -Simma Yazhi",
+        "creator": "Harex-Studio",
+        "creatorUrl": "https://sketchfab.com/HAREX-STUDIO",
+        "url": "https://sketchfab.com/3d-models/photogrammetry-of-tamil-simma-yazhi-d6e483e0dced4c0fafff33f406d49e73",
+        "license": "CC BY-NC 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
+      },
+      "attribution": "\"Photogrammetry of Tamil -Simma Yazhi\" by Harex-Studio (https://sketchfab.com/3d-models/photogrammetry-of-tamil-simma-yazhi-d6e483e0dced4c0fafff33f406d49e73), licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). Modified: converted legacy SpecularGlossiness material to PBR metallicRoughness, scaled 3.15m -> 1.55m height, WebP + Draco optimized.",
+      "modificationHistory": [
+        "Upgraded legacy KHR_materials_pbrSpecularGlossiness material to standard Three.js PBR metallicRoughness",
+        "Normalized height 3.15m -> 1.55m and snapped base minY to 0.000",
+        "Compressed textures <= 1024px WebP and applied Draco compression (5.22 MB -> 1.42 MB)"
+      ],
+      "originalFilename": "photogrammetry_of_tamil_-simma_yazhi.glb",
+      "optimizedFilename": "photogrammetry_of_tamil_-simma_yazhi.glb",
+      "originalFilePath": "/assets/museum/imported-originals/photogrammetry_of_tamil_-simma_yazhi.glb",
+      "optimizedFilePath": "/assets/museum/imported-optimized/photogrammetry_of_tamil_-simma_yazhi.glb",
+      "originalSizeMB": 5.22,
+      "optimizedSizeMB": 1.42,
+      "originalTriangleCount": 27624,
+      "optimizedTriangleCount": 27624,
+      "confidence": "Medium"
+    }
+  ]
+}

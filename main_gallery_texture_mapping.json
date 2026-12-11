@@ -1,0 +1,300 @@
+{
+  "moduleName": "mod_main_gallery",
+  "mappingVersion": "1.0.0",
+  "uvConvention": {
+    "flipY": false,
+    "colorSpace": "srgb",
+    "notes": "GLTF planes have UV=(0,0) top-left and UV=(1,1) bottom-right, so runtime TextureLoader textures MUST set flipY = false and colorSpace = SRGBColorSpace."
+  },
+  "mappings": [
+    {
+      "meshName": "wallart_01_west_canvas",
+      "category": "painting",
+      "replacedOriginalMaterial": "art_* synthetic texture",
+      "newTexturePath": "/assets/museum/main-gallery/paintings/wallart_01_navaneeta_krishna.jpg",
+      "aspectRatio": 0.765,
+      "materialOverrides": {
+        "roughness": 0.65,
+        "metalness": 0.04
+      }
+    },
+    {
+      "meshName": "wallart_02_west_canvas",
+      "category": "painting",
+      "replacedOriginalMaterial": "art_* synthetic texture",
+      "newTexturePath": "/assets/museum/main-gallery/paintings/wallart_02_venugopala_tanjore.jpg",
+      "aspectRatio": 0.765,
+      "materialOverrides": {
+        "roughness": 0.65,
+        "metalness": 0.04
+      }
+    },
+    {
+      "meshName": "wallart_03_west_canvas",
+      "category": "painting",
+      "replacedOriginalMaterial": "art_* synthetic texture",
+      "newTexturePath": "/assets/museum/main-gallery/paintings/wallart_03_rani_lakshmi_bayi.jpg",
+      "aspectRatio": 0.765,
+      "materialOverrides": {
+        "roughness": 0.65,
+        "metalness": 0.04
+      }
+    },
+    {
+      "meshName": "wallart_04_west_canvas",
+      "category": "painting",
+      "replacedOriginalMaterial": "art_* synthetic texture",
+      "newTexturePath": "/assets/museum/main-gallery/paintings/wallart_04_portrait_lady_ravi_varma.jpg",
+      "aspectRatio": 0.765,
+      "materialOverrides": {
+        "roughness": 0.65,
+        "metalness": 0.04
+      }
+    },
+    {
+      "meshName": "wallart_05_east_canvas",
+      "category": "painting",
+      "replacedOriginalMaterial": "art_* synthetic texture",
+      "newTexturePath": "/assets/museum/main-gallery/paintings/wallart_05_sairandhri_ravi_varma.jpg",
+      "aspectRatio": 0.765,
+      "materialOverrides": {
+        "roughness": 0.65,
+        "metalness": 0.04
+      }
+    },
+    {
+      "meshName": "wallart_06_east_canvas",
+      "category": "painting",
+      "replacedOriginalMaterial": "art_* synthetic texture",
+      "newTexturePath": "/assets/museum/main-gallery/paintings/wallart_06_brahma_pahari.jpg",
+      "aspectRatio": 0.765,
+      "materialOverrides": {
+        "roughness": 0.65,
+        "metalness": 0.04
+      }
+    },
+    {
+      "meshName": "wallart_07_north_canvas",
+      "category": "painting",
+      "replacedOriginalMaterial": "art_* synthetic texture",
+      "newTexturePath": "/assets/museum/main-gallery/paintings/wallart_07_saraswati_ravi_varma.jpg",
+      "aspectRatio": 0.8,
+      "materialOverrides": {
+        "roughness": 0.65,
+        "metalness": 0.04
+      }
+    },
+    {
+      "meshName": "wallart_08_north_canvas",
+      "category": "painting",
+      "replacedOriginalMaterial": "art_* synthetic texture",
+      "newTexturePath": "/assets/museum/main-gallery/paintings/wallart_08_woman_fruit_ravi_varma.jpg",
+      "aspectRatio": 0.8,
+      "materialOverrides": {
+        "roughness": 0.65,
+        "metalness": 0.04
+      }
+    },
+    {
+      "meshName": "wallart_09_south_canvas",
+      "category": "painting",
+      "replacedOriginalMaterial": "art_* synthetic texture",
+      "newTexturePath": "/assets/museum/main-gallery/paintings/wallart_09_gajalakshmi_tanjore.jpg",
+      "aspectRatio": 0.8,
+      "materialOverrides": {
+        "roughness": 0.65,
+        "metalness": 0.04
+      }
+    },
+    {
+      "meshName": "wallart_10_south_canvas",
+      "category": "painting",
+      "replacedOriginalMaterial": "art_* synthetic texture",
+      "newTexturePath": "/assets/museum/main-gallery/paintings/wallart_10_lady_doves_pahari.jpg",
+      "aspectRatio": 0.8,
+      "materialOverrides": {
+        "roughness": 0.65,
+        "metalness": 0.04
+      }
+    },
+    {
+      "meshName": "relief_east_01",
+      "category": "relief",
+      "replacedOriginalMaterial": "stone_relief_panel schematic texture",
+      "newTexturePath": "/assets/museum/main-gallery/reliefs/relief_east_01_amaravati_chennai.jpg",
+      "aspectRatio": 0.701,
+      "materialOverrides": {
+        "roughness": 0.88,
+        "metalness": 0,
+        "bumpScale": 0.025
+      }
+    },
+    {
+      "meshName": "relief_east_02",
+      "category": "relief",
+      "replacedOriginalMaterial": "stone_relief_panel schematic texture",
+      "newTexturePath": "/assets/museum/main-gallery/reliefs/relief_east_02_amaravati_drum_slab.jpg",
+      "aspectRatio": 0.701,
+      "materialOverrides": {
+        "roughness": 0.88,
+        "metalness": 0,
+        "bumpScale": 0.025
+      }
+    },
+    {
+      "meshName": "infoboard_01_label",
+      "category": "information-board",
+      "pairedExhibitId": "exhibit_E01_obj0",
+      "replacedOriginalMaterial": "info_label_blank dummy bar texture",
+      "newTexturePath": "/assets/museum/main-gallery/labels/infoboard_01.jpg",
+      "aspectRatio": 1.395,
+      "materialOverrides": {
+        "roughness": 0.45,
+        "metalness": 0.02
+      }
+    },
+    {
+      "meshName": "infoboard_02_label",
+      "category": "information-board",
+      "pairedExhibitId": "exhibit_E02_obj0",
+      "replacedOriginalMaterial": "info_label_blank dummy bar texture",
+      "newTexturePath": "/assets/museum/main-gallery/labels/infoboard_02.jpg",
+      "aspectRatio": 1.395,
+      "materialOverrides": {
+        "roughness": 0.45,
+        "metalness": 0.02
+      }
+    },
+    {
+      "meshName": "infoboard_03_label",
+      "category": "information-board",
+      "pairedExhibitId": "exhibit_E03_obj0",
+      "replacedOriginalMaterial": "info_label_blank dummy bar texture",
+      "newTexturePath": "/assets/museum/main-gallery/labels/infoboard_03.jpg",
+      "aspectRatio": 1.395,
+      "materialOverrides": {
+        "roughness": 0.45,
+        "metalness": 0.02
+      }
+    },
+    {
+      "meshName": "infoboard_04_label",
+      "category": "information-board",
+      "pairedExhibitId": "exhibit_E04_obj0",
+      "replacedOriginalMaterial": "info_label_blank dummy bar texture",
+      "newTexturePath": "/assets/museum/main-gallery/labels/infoboard_04.jpg",
+      "aspectRatio": 1.395,
+      "materialOverrides": {
+        "roughness": 0.45,
+        "metalness": 0.02
+      }
+    },
+    {
+      "meshName": "infoboard_05_label",
+      "category": "information-board",
+      "pairedExhibitId": "exhibit_E05_obj0",
+      "replacedOriginalMaterial": "info_label_blank dummy bar texture",
+      "newTexturePath": "/assets/museum/main-gallery/labels/infoboard_05.jpg",
+      "aspectRatio": 1.395,
+      "materialOverrides": {
+        "roughness": 0.45,
+        "metalness": 0.02
+      }
+    },
+    {
+      "meshName": "infoboard_06_label",
+      "category": "information-board",
+      "pairedExhibitId": "exhibit_E06_obj0",
+      "replacedOriginalMaterial": "info_label_blank dummy bar texture",
+      "newTexturePath": "/assets/museum/main-gallery/labels/infoboard_06.jpg",
+      "aspectRatio": 1.395,
+      "materialOverrides": {
+        "roughness": 0.45,
+        "metalness": 0.02
+      }
+    },
+    {
+      "meshName": "infoboard_07_label",
+      "category": "information-board",
+      "pairedExhibitId": "exhibit_E07_obj0",
+      "replacedOriginalMaterial": "info_label_blank dummy bar texture",
+      "newTexturePath": "/assets/museum/main-gallery/labels/infoboard_07.jpg",
+      "aspectRatio": 1.395,
+      "materialOverrides": {
+        "roughness": 0.45,
+        "metalness": 0.02
+      }
+    },
+    {
+      "meshName": "infoboard_08_label",
+      "category": "information-board",
+      "pairedExhibitId": "exhibit_E08_obj0",
+      "replacedOriginalMaterial": "info_label_blank dummy bar texture",
+      "newTexturePath": "/assets/museum/main-gallery/labels/infoboard_08.jpg",
+      "aspectRatio": 1.395,
+      "materialOverrides": {
+        "roughness": 0.45,
+        "metalness": 0.02
+      }
+    },
+    {
+      "meshName": "infoboard_09_label",
+      "category": "information-board",
+      "pairedExhibitId": "exhibit_E09_obj0",
+      "replacedOriginalMaterial": "info_label_blank dummy bar texture",
+      "newTexturePath": "/assets/museum/main-gallery/labels/infoboard_09.jpg",
+      "aspectRatio": 1.395,
+      "materialOverrides": {
+        "roughness": 0.45,
+        "metalness": 0.02
+      }
+    },
+    {
+      "meshName": "infoboard_10_label",
+      "category": "information-board",
+      "pairedExhibitId": "exhibit_E10_composite",
+      "replacedOriginalMaterial": "info_label_blank dummy bar texture",
+      "newTexturePath": "/assets/museum/main-gallery/labels/infoboard_10.jpg",
+      "aspectRatio": 1.395,
+      "materialOverrides": {
+        "roughness": 0.45,
+        "metalness": 0.02
+      }
+    },
+    {
+      "meshName": "infoboard_11_label",
+      "category": "information-board",
+      "pairedExhibitId": "exhibit_E11_composite",
+      "replacedOriginalMaterial": "info_label_blank dummy bar texture",
+      "newTexturePath": "/assets/museum/main-gallery/labels/infoboard_11.jpg",
+      "aspectRatio": 1.395,
+      "materialOverrides": {
+        "roughness": 0.45,
+        "metalness": 0.02
+      }
+    },
+    {
+      "meshName": "infoboard_12_label",
+      "category": "information-board",
+      "pairedExhibitId": "exhibit_E12_obj0",
+      "replacedOriginalMaterial": "info_label_blank dummy bar texture",
+      "newTexturePath": "/assets/museum/main-gallery/labels/infoboard_12.jpg",
+      "aspectRatio": 1.395,
+      "materialOverrides": {
+        "roughness": 0.45,
+        "metalness": 0.02
+      }
+    },
+    {
+      "meshName": "exhibit_E10_obj0",
+      "category": "exhibit-manuscript",
+      "replacedOriginalMaterial": "manuscript_page dashed-line placeholder",
+      "newTexturePath": "/assets/museum/main-gallery/exhibits/exhibit_e10_manuscript_folio.jpg",
+      "aspectRatio": 0.69,
+      "materialOverrides": {
+        "roughness": 0.85,
+        "metalness": 0
+      }
+    }
+  ]
+}

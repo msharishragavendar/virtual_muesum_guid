@@ -1,0 +1,214 @@
+import { useState } from 'react';
+import type { DigLanguage } from './MuseumTimeline';
+import type { DigitalZoneId } from '../DigitalExperienceGallery';
+
+interface AIAssistantStationProps {
+  lang: DigLanguage;
+  onSwitchZone: (zone: DigitalZoneId) => void;
+  onNavigateToDestination?: (destId: string) => void;
+}
+
+interface SuggestedPrompt {
+  id: string;
+  questionEn: string;
+  questionTa: string;
+  answerEn: string;
+  answerTa: string;
+  actionLabelEn: string;
+  actionLabelTa: string;
+  navDestId?: string;
+  targetZone?: DigitalZoneId;
+}
+
+const SUGGESTED_PROMPTS: SuggestedPrompt[] = [
+  {
+    id: 'prompt_museum',
+    questionEn: 'Tell me about this museum.',
+    questionTa: 'இந்த அருங்காட்சியகத்தைப் பற்றி கூறுங்கள்.',
+    answerEn:
+      'Inspired by the Government Museum, Chennai (founded 1851), this connected 3D campus unites the Main Gallery, Archaeology & Bronze wing, Digital Experience Hub, Natural History wing, National Art Gallery, Cultural Heritage hall, and visitor plaza.',
+    answerTa:
+      '1851-இல் நிறுவப்பட்ட சென்னை அரசு அருங்காட்சியகத்தை முன்மாதிரியாகக் கொண்டு உருவாக்கப்பட்ட இம்மெய்நிகர் வளாகம் 6 இணைந்த கண்காட்சிக் கூடங்களைக் கொண்டுள்ளது.',
+    actionLabelEn: 'Open Heritage Map',
+    actionLabelTa: 'வரைபடத்தைத் திற',
+    targetZone: 'heritage-map',
+  },
+  {
+    id: 'prompt_nataraja',
+    questionEn: 'Explain the history of Nataraja.',
+    questionTa: 'நடராஜர் வெண்கலச் சிற்பத்தின் வரலாற்றை விளக்குங்கள்.',
+    answerEn:
+      'Displayed on the Main Gallery central plinth (Cleveland Museum of Art 1930.331, CC0) and complemented in Archaeology & Bronze (arch_nataraja_001), Chola lost-wax bronze Nataraja icons depict Shiva dancing the Ananda Tandava inside the cosmic Prabhavali flame ring.',
+    answerTa:
+      'சோழர் கால மெழுகு இழப்பு வார்ப்பு முறையிலான நடராஜர் சிற்பம் பிரபஞ்சச் சுடர் வட்டத்திற்குள் ஆனந்த தாண்டவத்தைக் காட்டுகிறது; முதன்மைக் கூடத்திலும் தொல்லியல் கூடத்திலும் காணலாம்.',
+    actionLabelEn: 'Navigate to Main Gallery',
+    actionLabelTa: 'முதன்மைக் கூடத்திற்குச் செல்க',
+    navDestId: 'dest-main-gallery',
+  },
+  {
+    id: 'prompt_nh',
+    questionEn: 'Show me the Natural History exhibits.',
+    questionTa: 'இயற்கை வரலாற்றுக் கூடக் காட்சிகளைக் காட்டுங்கள்.',
+    answerEn:
+      'Building 3 West hosts 28 interactive Natural History exhibits across 5 zones: Prehistoric Life & Fossils, Minerals & Rocks, Indian Wildlife & Conservation, Evolution & Classification, and Earth Processes.',
+    answerTa:
+      'இயற்கை வரலாற்றுக் கூடத்தில் தொல்லுயிர் படிவங்கள், கனிமங்கள், இந்திய வனவிலங்குகள், பரிணாமம் மற்றும் புவி செயல்முறைகள் என 5 பிரிவுகளில் 28 காட்சிகள் உள்ளன.',
+    actionLabelEn: 'Walk to Natural History Gallery',
+    actionLabelTa: 'இயற்கை வரலாற்றுக் கூடத்திற்குச் செல்க',
+    navDestId: 'dest-natural-history',
+  },
+  {
+    id: 'prompt_paintings',
+    questionEn: 'Where can I find Indian paintings?',
+    questionTa: 'இந்திய ஓவியங்களை எந்தக் கூடத்தில் காணலாம்?',
+    answerEn:
+      'Two galleries showcase authentic Indian painting traditions: the Main Gallery displays 10 Tanjore, Ravi Varma, and Pahari paintings, while the West-side National Art Gallery exhibits 24 works across Tanjore, Mysore, Madhubani, Pattachitra, Kalamkari, Miniature schools, and Bengal/Modern artists.',
+    answerTa:
+      'முதன்மைக் கூடத்தில் 10 ஓவியங்களும், தேசிய கலைக்கூடத்தில் (Building 2) தஞ்சாவூர், மைசூர், மதுபனி, கலம்காரி, நுண்ணோவியங்கள் மற்றும் புகழ்பெற்ற இந்திய ஓவியர்களின் 24 படைப்புகளும் உள்ளன.',
+    actionLabelEn: 'Walk to National Art Gallery',
+    actionLabelTa: 'தேசிய கலைக்கூடத்திற்குச் செல்க',
+    navDestId: 'dest-national-art',
+  },
+  {
+    id: 'prompt_tour',
+    questionEn: 'Plan a short museum tour.',
+    questionTa: 'குறுகிய அருங்காட்சியகச் சுற்றுலாவைத் திட்டமிடுங்கள்.',
+    answerEn:
+      'Recommended 15-minute route using Indoor Navigation: Start at Main Gallery (Nataraja & Amaravati reliefs) → Archaeology & Bronze wing (Somaskanda, Thai Buddha & Indian pottery) → Cross plaza to National Art Gallery → Finish at Cultural Heritage (Mahabalipuram stone reliefs).',
+    answerTa:
+      'பரிந்துரைக்கப்பட்ட சுற்றுலா: முதன்மைக் கூடம் (நடராஜர்) → தொல்லியல் & வெண்கலக் கூடம் → தேசிய கலைக்கூடம் → இயற்கை வரலாறு → பண்பாட்டு மரபுக் கூடம்.',
+    actionLabelEn: 'Browse Unified Artifact Explorer',
+    actionLabelTa: 'அனைத்து கலைப்பொருட்களையும் காண்க',
+    targetZone: 'explorer',
+  },
+  {
+    id: 'prompt_tamil',
+    questionEn: 'Explain an artifact in Tamil.',
+    questionTa: 'ஒரு கலைப்பொருளைத் தமிழில் விளக்குங்கள்.',
+    answerEn:
+      'சோமாஸ்கந்தர் (arch_somaskanda_001) — கி.பி. 14–15-ஆம் நூற்றாண்டு சோழ/விஜயநகர வெண்கலச் சிற்பம்: சிவன், உமையாள் பார்வதி மற்றும் குழந்தை ஸ்கந்தன் ஆகியோர் ஒரே பீடத்தில் வீற்றிருக்கும் கோலம். தமிழ் மற்றும் ஆங்கில விளக்கங்கள் ஒவ்வொரு தகவல் பலகையிலும் இணைக்கப்பட்டுள்ளன.',
+    answerTa:
+      'சோமாஸ்கந்தர் (arch_somaskanda_001) — கி.பி. 14–15-ஆம் நூற்றாண்டு வெண்கலச் சிற்பம்: சிவன், பார்வதி மற்றும் ஸ்கந்தன் ஒரே பீடத்தில் வீற்றிருக்கும் கோலம். அருங்காட்சியகத்தின் அனைத்துத் தகவல் பலகைகளிலும் தமிழ்-ஆங்கில விளக்கம் உள்ளது.',
+    actionLabelEn: 'Open Archaeology Gallery Route',
+    actionLabelTa: 'தொல்லியல் கூடத்திற்குச் செல்க',
+    navDestId: 'dest-archaeology-bronze',
+  },
+];
+
+export function AIAssistantStation({
+  lang,
+  onSwitchZone,
+  onNavigateToDestination,
+}: AIAssistantStationProps) {
+  const [selectedPromptId, setSelectedPromptId] = useState<string>('prompt_museum');
+  const isTa = lang === 'ta';
+  const activePrompt =
+    SUGGESTED_PROMPTS.find((p) => p.id === selectedPromptId) ?? SUGGESTED_PROMPTS[0];
+
+  return (
+    <div className="dig-panel">
+      <div className="dig-ai-banner">
+        <div>
+          <span className="dig-badge-teal">
+            {isTa
+              ? 'செயற்கை நுண்ணறிவு & RAG வழிகாட்டி நிலையம்'
+              : 'AI MUSEUM GUIDE & RAG INTEGRATION STATION'}
+          </span>
+          <h3>
+            {isTa
+              ? 'உங்கள் அருங்காட்சியக AI வழிகாட்டி என்ன செய்ய முடியும்?'
+              : 'Welcome to the AI-Powered Museum Assistant Hub'}
+          </h3>
+          <p className="dig-para" lang={isTa ? 'ta' : 'en'}>
+            {isTa
+              ? 'இந்த நிலையம் அருங்காட்சியகத்தின் RAG (Retrieval-Augmented Generation) அறிவுத் தொகுப்புடனும் (rag-index.json) உள்ளக வழிகாட்டுதல் அமைப்புடனும் இணைக்கப்பட்டுள்ளது. கீழே உள்ள மாதிரி வினாக்களைத் தேர்ந்தெடுத்துப் பரிசோதிக்கவும்:'
+              : 'All museum exhibits across Main Gallery, Archaeology & Bronze, Cultural Heritage, Natural History, National Art, and this Digital Hub share unified bilingual RAG indexes (`rag-index.json`) ready for conversational LLM + RAG queries. Select any sample visitor prompt below to preview grounded responses and jump directly into a gallery:'}
+          </p>
+        </div>
+        <div className="dig-rag-pill">
+          <strong>RAG Index Status:</strong> All 6 Gallery Indexes Active (EN / TA Ready)
+        </div>
+      </div>
+
+      <div className="dig-ai-grid">
+        {/* Left: Suggested Bilingual Visitor Questions */}
+        <div className="dig-ai-prompts" role="listbox" aria-label="Suggested AI prompts">
+          {SUGGESTED_PROMPTS.map((p) => (
+            <button
+              key={p.id}
+              type="button"
+              role="option"
+              aria-selected={p.id === activePrompt.id}
+              className={`dig-ai-prompt-btn ${
+                p.id === activePrompt.id ? 'active' : ''
+              }`}
+              onClick={() => setSelectedPromptId(p.id)}
+            >
+              <span className="dig-prompt-q" lang={isTa ? 'ta' : 'en'}>
+                “{isTa ? p.questionTa : p.questionEn}”
+              </span>
+              <span className="dig-prompt-alt" lang={isTa ? 'en' : 'ta'}>
+                {isTa ? p.questionEn : p.questionTa}
+              </span>
+            </button>
+          ))}
+        </div>
+
+        {/* Right: Grounded RAG Metadata Preview & Deep Link Action */}
+        <div className="dig-info-stack">
+          <section className="dig-subbox dig-ai-reply">
+            <h4>
+              {isTa
+                ? 'அருங்காட்சியகத் தரவு அடிப்படையிலான பதில்'
+                : 'Grounded Museum Knowledge Response'}
+            </h4>
+            <p lang={isTa ? 'ta' : 'en'}>
+              {isTa ? activePrompt.answerTa : activePrompt.answerEn}
+            </p>
+          </section>
+
+          <section className="dig-subbox">
+            <h4>{isTa ? 'இணை மொழிப் பதில் (English)' : 'தமிழ் பதில் (Tamil)'}</h4>
+            <p lang={isTa ? 'en' : 'ta'}>
+              {isTa ? activePrompt.answerEn : activePrompt.answerTa}
+            </p>
+          </section>
+
+          <div className="dig-ai-note">
+            {isTa
+              ? 'குறிப்பு: முழு LLM உரையாடல் பின்னணிச் சேவை அடுத்த கட்டத்தில் இந்த ஏற்கனவே உள்ள RAG அட்டவணைகளுடன் நேரடியாக இணையும்.'
+              : 'Integration Note: The museum chatbot / LLM RAG backend connects cleanly to these existing gallery RAG indexes without duplicating or altering exhibition metadata.'}
+          </div>
+
+          <div className="dig-ai-actions">
+            {activePrompt.navDestId && onNavigateToDestination && (
+              <button
+                type="button"
+                className="dig-action-btn"
+                onClick={() => onNavigateToDestination(activePrompt.navDestId!)}
+              >
+                {isTa ? activePrompt.actionLabelTa : activePrompt.actionLabelEn} →
+              </button>
+            )}
+            {activePrompt.targetZone && (
+              <button
+                type="button"
+                className="dig-action-btn"
+                onClick={() => onSwitchZone(activePrompt.targetZone!)}
+              >
+                {isTa ? activePrompt.actionLabelTa : activePrompt.actionLabelEn} →
+              </button>
+            )}
+            <button
+              type="button"
+              className="hud-pill-btn"
+              onClick={() => onSwitchZone('quiz')}
+            >
+              {isTa ? 'அறிவுப் போட்டியை முயற்சி செய்' : 'Try Museum Quiz →'}
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,29 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+.tmp_verify/
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Environment variables / Secrets
+.env
+.env.*
+!.env.example
+
+# Editor / OS clutter
+.DS_Store
+Thumbs.db
+*.log
+
+# Raw unoptimized backup GLB archive (runtime uses imported-optimized/ and public/models/complete_museum.glb)
+public/assets/museum/imported-originals/
+
